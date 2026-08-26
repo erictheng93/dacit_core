@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dacit_core VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-08-26 15:33+0000\n"
+"POT-Creation-Date: 2026-08-26 16:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: zh_TW\n"
@@ -1853,7 +1853,7 @@ msgstr "資源的列表，它的客戶端應用程式必須將使用者允許後
 
 #: erpnext/stock/doctype/warehouse/warehouse.json
 msgid "A logical Warehouse against which stock entries are made."
-msgstr "建立物料移動所依賴的邏輯倉庫。"
+msgstr "建立庫存異動所依賴的邏輯倉庫。"
 
 #: frappe/templates/emails/new_user.html:7
 #, python-brace-format
@@ -4339,7 +4339,7 @@ msgstr "銷售訂單明細"
 
 #: erpnext/stock/doctype/stock_entry_detail/stock_entry_detail.json
 msgid "Against Stock Entry"
-msgstr "源物料移動單"
+msgstr "源庫存異動單"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:349
 #, python-brace-format
@@ -10533,7 +10533,7 @@ msgstr "無法取消{0}。"
 
 #: erpnext/stock/doctype/item/item.py:992
 msgid "Cannot change Attributes after stock transaction. Make a new Item and transfer stock to the new Item"
-msgstr "已有物料移動交易後不能更改物料的屬性。請建立一個新物料並將庫存轉移到新物料"
+msgstr "已有庫存異動交易後不能更改物料的屬性。請建立一個新物料並將庫存轉移到新物料"
 
 #: erpnext/accounts/doctype/accounting_dimension/accounting_dimension.py:74
 msgid "Cannot change Reference Document Type."
@@ -14623,7 +14623,7 @@ msgstr "建立已儲存的過濾條件"
 #: erpnext/stock/dashboard/item_dashboard.js:283
 #: erpnext/stock/doctype/material_request/material_request.js:649
 msgid "Create Stock Entry"
-msgstr "新建物料移動"
+msgstr "新建庫存異動"
 
 #: erpnext/buying/doctype/request_for_quotation/request_for_quotation.js:181
 msgid "Create Supplier Quotation"
@@ -17012,7 +17012,7 @@ msgstr "預設單據編號規則"
 
 #: erpnext/setup/doctype/company/company.json
 msgid "Default Operating Cost Account"
-msgstr "預設額外費用科目(物料移動)"
+msgstr "預設額外費用科目(庫存異動)"
 
 #: frappe/email/doctype/email_account/email_account.json
 #: frappe/email/doctype/email_account/email_account.py:320
@@ -17653,7 +17653,7 @@ msgstr "完稅後交貨"
 
 #: erpnext/accounts/report/delivered_items_to_be_billed/delivered_items_to_be_billed.json
 msgid "Delivered Items To Be Billed"
-msgstr "待開票銷售出庫明細"
+msgstr "待開票送貨單明細"
 
 #: erpnext/accounts/doctype/pos_invoice_item/pos_invoice_item.json
 #: erpnext/accounts/doctype/sales_invoice_item/sales_invoice_item.json
@@ -17745,7 +17745,7 @@ msgstr "交付經理"
 #: erpnext/stock/workspace/stock/stock.json
 #: erpnext/workspace_sidebar/stock.json
 msgid "Delivery Note"
-msgstr "銷售出庫"
+msgstr "送貨單"
 
 #: erpnext/accounts/doctype/pos_invoice_item/pos_invoice_item.json
 #: erpnext/accounts/doctype/sales_invoice_item/sales_invoice_item.json
@@ -17754,11 +17754,11 @@ msgstr "銷售出庫"
 #: erpnext/stock/doctype/packing_slip_item/packing_slip_item.json
 #: erpnext/stock/doctype/purchase_receipt_item/purchase_receipt_item.json
 msgid "Delivery Note Item"
-msgstr "銷售出庫明細"
+msgstr "送貨單明細"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.json
 msgid "Delivery Note No"
-msgstr "銷售出庫號"
+msgstr "送貨單號"
 
 #: erpnext/stock/doctype/packing_slip_item/packing_slip_item.json
 msgid "Delivery Note Packed Item"
@@ -17769,17 +17769,17 @@ msgstr "交貨單打包物料"
 #: erpnext/stock/workspace/stock/stock.json
 #: erpnext/workspace_sidebar/stock.json
 msgid "Delivery Note Trends"
-msgstr "銷售出庫趨勢"
+msgstr "送貨單趨勢"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1457
 #, python-brace-format
 msgid "Delivery Note {0} is not submitted"
-msgstr "銷售出庫{0}未提交"
+msgstr "送貨單{0}未提交"
 
 #: erpnext/accounts/report/accounts_receivable/accounts_receivable.py:1246
 #: erpnext/stock/doctype/delivery_trip/delivery_trip.js:75
 msgid "Delivery Notes"
-msgstr "銷售出庫"
+msgstr "送貨單"
 
 #: erpnext/stock/doctype/delivery_trip/delivery_trip.py:95
 #, python-brace-format
@@ -20945,7 +20945,7 @@ msgstr "啟用密碼策略"
 
 #: erpnext/setup/doctype/company/company.json
 msgid "Enable Perpetual Inventory"
-msgstr "啟用永續盤存（物料移動實時生成會計憑證）"
+msgstr "啟用永續盤存（庫存異動實時生成會計憑證）"
 
 #: frappe/core/doctype/role_permission_for_page_and_report/role_permission_for_page_and_report.json
 msgid "Enable Prepared Report"
@@ -24192,7 +24192,7 @@ msgstr "對於'應用於其他'條件，欄位{0}為必填項"
 
 #: erpnext/stock/doctype/item_customer_detail/item_customer_detail.json
 msgid "For the convenience of customers, these codes can be used in print formats like Invoices and Delivery Notes"
-msgstr "為方便客戶，這些程式碼可以在列印格式(如發票和銷售出庫)中使用"
+msgstr "為方便客戶，這些程式碼可以在列印格式(如發票和送貨單)中使用"
 
 #: erpnext/public/js/controllers/transaction.js:1429
 #, python-brace-format
@@ -24573,7 +24573,7 @@ msgstr "交貨日自"
 
 #: erpnext/selling/doctype/installation_note/installation_note.js:59
 msgid "From Delivery Note"
-msgstr "源銷售出庫"
+msgstr "源送貨單"
 
 #: erpnext/bulk_transaction/doctype/bulk_transaction_log_detail/bulk_transaction_log_detail.json
 msgid "From Doctype"
@@ -27068,7 +27068,7 @@ msgstr "如果禁用了，這個角色將會從所有使用者中刪除。"
 
 #: erpnext/stock/doctype/pick_list/pick_list.json
 msgid "If enabled then system won't apply the pricing rule on the delivery note which will be create from the pick list"
-msgstr "如勾選從揀貨單下推的銷售出庫將不啟用動態定價規則"
+msgstr "如勾選從揀貨單下推的送貨單將不啟用動態定價規則"
 
 #: erpnext/stock/doctype/pick_list/pick_list.json
 msgid "If enabled then system won't override the picked qty / batches / serial numbers / warehouse."
@@ -27910,11 +27910,11 @@ msgstr "大寫金額（本幣）"
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
 msgid "In Words (Export) will be visible once you save the Delivery Note."
-msgstr "大寫金額（匯出）將在銷售出庫儲存後顯示。"
+msgstr "大寫金額（匯出）將在送貨單儲存後顯示。"
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
 msgid "In Words will be visible once you save the Delivery Note."
-msgstr "大寫金額將在銷售出庫儲存後顯示。"
+msgstr "大寫金額將在送貨單儲存後顯示。"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.json
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
@@ -28418,7 +28418,7 @@ msgstr "索引重新整理令牌"
 
 #: erpnext/stock/doctype/packing_slip/packing_slip.json
 msgid "Indicates that the package is a part of this delivery (Only Draft)"
-msgstr "該裝箱單是銷售出庫的一部分"
+msgstr "該裝箱單是送貨單的一部分"
 
 #: frappe/desk/doctype/kanban_board_column/kanban_board_column.json
 msgid "Indicator"
@@ -34019,7 +34019,7 @@ msgstr "從工單生成序列號/批號"
 #: erpnext/manufacturing/doctype/job_card/job_card.js:106
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.js:256
 msgid "Make Stock Entry"
-msgstr "建立物料移動"
+msgstr "建立庫存異動"
 
 #: erpnext/manufacturing/doctype/job_card/job_card.js:368
 msgid "Make Subcontracting PO"
@@ -34686,7 +34686,7 @@ msgstr "銷售訂單{2}中物料{1}的最大物流申請量為{0}"
 
 #: erpnext/stock/doctype/stock_entry_detail/stock_entry_detail.json
 msgid "Material Request used to make this Stock Entry"
-msgstr "建立此物料移動的物料需求"
+msgstr "建立此庫存異動的物料需求"
 
 #: erpnext/controllers/subcontracting_controller.py:1350
 #, python-brace-format
@@ -36778,7 +36778,7 @@ msgstr "業務員姓名"
 
 #: erpnext/stock/doctype/serial_no/serial_no.py:70
 msgid "New Serial No cannot have Warehouse. Warehouse must be set by Stock Entry or Purchase Receipt"
-msgstr "新序列號不能有倉庫，倉庫只能透過物料移動和採購入庫設定。"
+msgstr "新序列號不能有倉庫，倉庫只能透過庫存異動和採購入庫設定。"
 
 #: frappe/public/js/frappe/widgets/widget_dialog.js:60
 msgid "New Shortcut"
@@ -37125,7 +37125,7 @@ msgstr "無資料"
 #: erpnext/stock/doctype/delivery_trip/delivery_trip.js:146
 #, python-brace-format
 msgid "No Delivery Note selected for Customer {}"
-msgstr "沒有為客戶{}選擇銷售出庫"
+msgstr "沒有為客戶{}選擇送貨單"
 
 #: frappe/public/js/frappe/views/inbox/inbox_view.js:176
 msgid "No Email Account"
@@ -38826,7 +38826,7 @@ msgstr "在或之前"
 
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "On submission of the stock transaction, system will auto create the Serial and Batch Bundle based on the Serial No / Batch fields."
-msgstr "勾選後物料移動相關單據提交時系統會基於明細行中的批號與序列號自動建立序列號/批號主資料"
+msgstr "勾選後庫存異動相關單據提交時系統會基於明細行中的批號與序列號自動建立序列號/批號主資料"
 
 #: frappe/public/js/frappe/views/communication.js:1088
 #, python-brace-format
@@ -43608,7 +43608,7 @@ msgstr "請註明要替換的當前和新的物料清單"
 
 #: erpnext/selling/doctype/installation_note/installation_note.py:120
 msgid "Please pull items from Delivery Note"
-msgstr "請從銷售出庫獲選物料"
+msgstr "請從送貨單獲選物料"
 
 #: erpnext/stock/doctype/shipment/shipment.js:444
 msgid "Please rectify and try again."
@@ -43836,7 +43836,7 @@ msgstr "請先選擇客戶"
 
 #: erpnext/stock/doctype/packing_slip/packing_slip.js:16
 msgid "Please select a Delivery Note"
-msgstr "請先選擇銷售出庫"
+msgstr "請先選擇送貨單"
 
 #: frappe/public/js/form_builder/components/Field.vue:161
 msgid "Please select a DocType in options before setting filters"
@@ -50814,7 +50814,7 @@ msgstr "源單"
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
 msgid "Return Against Delivery Note"
-msgstr "源銷售出庫"
+msgstr "源送貨單"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json
 msgid "Return Against Purchase Invoice"
@@ -52299,7 +52299,7 @@ msgstr "行號{0}：分配金額{1}不能超過剩餘付款金額{2}"
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:1663
 #, python-brace-format
 msgid "Row {0}: As {1} is enabled, raw materials cannot be added to {2} entry. Use {3} entry to consume raw materials."
-msgstr "第 {0} 行：生產設定中已勾選 入庫成品原材料成本取自工單耗用，工單入庫中不允許倒扣原材料，請建立工單耗用物料移動消耗原材料"
+msgstr "第 {0} 行：生產設定中已勾選 入庫成品原材料成本取自工單耗用，工單入庫中不允許倒扣原材料，請建立工單耗用庫存異動消耗原材料"
 
 #: erpnext/stock/doctype/material_request/material_request.py:1052
 #, python-brace-format
@@ -55389,7 +55389,7 @@ msgstr "序列號{0}已掃描"
 #: erpnext/selling/doctype/installation_note/installation_note.py:94
 #, python-brace-format
 msgid "Serial No {0} does not belong to Delivery Note {1}"
-msgstr "序列號{0}不屬於銷售出庫{1}"
+msgstr "序列號{0}不屬於送貨單{1}"
 
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:321
 #, python-brace-format
@@ -56835,7 +56835,7 @@ msgstr "章節後，顯示換行符"
 
 #: erpnext/accounts/report/accounts_receivable/accounts_receivable.js:166
 msgid "Show Linked Delivery Notes"
-msgstr "顯示關聯的銷售出庫"
+msgstr "顯示關聯的送貨單"
 
 #: frappe/public/js/frappe/form/toolbar.js:428
 msgid "Show Links"
@@ -58389,19 +58389,19 @@ msgstr "工單 {0} 現有入庫單 {1} 總入庫數量已超工單數量，不�
 #: erpnext/workspace_sidebar/stock.json
 #: erpnext/workspace_sidebar/subcontracting.json
 msgid "Stock Entry"
-msgstr "物料移動"
+msgstr "庫存異動"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.json
 msgid "Stock Entry (Outward GIT)"
-msgstr "物料移動（在途發出）"
+msgstr "庫存異動（在途發出）"
 
 #: erpnext/stock/doctype/stock_entry_detail/stock_entry_detail.json
 msgid "Stock Entry Child"
-msgstr "物料移動明細"
+msgstr "庫存異動明細"
 
 #: erpnext/stock/doctype/stock_entry_detail/stock_entry_detail.json
 msgid "Stock Entry Detail"
-msgstr "物料移動明細"
+msgstr "庫存異動明細"
 
 #: erpnext/stock/doctype/landed_cost_item/landed_cost_item.json
 msgid "Stock Entry Item"
@@ -58410,12 +58410,12 @@ msgstr "庫存憑證物料"
 #: erpnext/stock/doctype/stock_entry/stock_entry.json
 #: erpnext/stock/doctype/stock_entry_type/stock_entry_type.json
 msgid "Stock Entry Type"
-msgstr "移動型別"
+msgstr "庫存異動類型"
 
 #: erpnext/stock/doctype/batch/batch.js:138
 #, python-brace-format
 msgid "Stock Entry {0} created"
-msgstr "物料移動{0}已建立"
+msgstr "庫存異動{0}已建立"
 
 #: erpnext/manufacturing/doctype/job_card/job_card.py:1614
 #, python-brace-format
@@ -58425,7 +58425,7 @@ msgstr "庫存分錄{0}已建立"
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:1335
 #, python-brace-format
 msgid "Stock Entry {0} is not submitted"
-msgstr "物料移動{0}不提交"
+msgstr "庫存異動{0}不提交"
 
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:83
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:142
@@ -58455,7 +58455,7 @@ msgstr "物料憑證"
 
 #: erpnext/stock/doctype/landed_cost_voucher/landed_cost_voucher.js:30
 msgid "Stock Ledger Entries and GL Entries are reposted for the selected Purchase Receipts"
-msgstr "會為所選採購入庫重新生成物料移動和會計總帳憑證"
+msgstr "會為所選採購入庫重新生成庫存異動和會計總帳憑證"
 
 #: erpnext/stock/doctype/stock_ledger_entry/stock_ledger_entry.json
 #: erpnext/stock/report/fifo_queue_vs_qty_after_transaction_comparison/fifo_queue_vs_qty_after_transaction_comparison.py:113
@@ -58529,7 +58529,7 @@ msgstr "倉庫經理"
 
 #: erpnext/stock/doctype/item/item_dashboard.py:34
 msgid "Stock Movement"
-msgstr "物料移動"
+msgstr "庫存異動"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.json
 msgid "Stock Partially Reserved"
@@ -62631,7 +62631,7 @@ msgstr "這是一個自動生成的回覆"
 #: erpnext/stock/doctype/item/item_dashboard.py:7
 #, python-brace-format
 msgid "This is based on stock movement. See {0} for details"
-msgstr "以上資料面板資訊基於物料移動。詳見{0}資訊"
+msgstr "以上資料面板資訊基於庫存異動。詳見{0}資訊"
 
 #: erpnext/projects/doctype/project/project_dashboard.py:7
 msgid "This is based on the Time Sheets created against this project"
@@ -63922,7 +63922,7 @@ msgstr "總完工數量"
 
 #: erpnext/projects/doctype/project/project.json
 msgid "Total Consumed Material Cost (via Stock Entry)"
-msgstr "總物料成本（物料移動）"
+msgstr "總物料成本（庫存異動）"
 
 #: erpnext/setup/doctype/sales_person/sales_person.js:17
 #, python-brace-format
@@ -65807,7 +65807,7 @@ msgstr "透過後臺程式基於原材料最新成本價/標價/採購價自動�
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.json
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
 msgid "Update Billed Amount in Delivery Note"
-msgstr "更新銷售出庫開票金額"
+msgstr "更新送貨單開票金額"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json
 msgid "Update Billed Amount in Purchase Order"
