@@ -28,6 +28,7 @@ TW_FIXES = [
     ("移動型別", "庫存異動類型"),   # Stock Entry Type，不含「物料移動」故須單獨處理
     ("銷售出庫", "送貨單"),         # Delivery Note
     ("物料移動", "庫存異動"),       # Stock Entry
+    ("型別", "類型"),               # 台灣商用單據語境用「類型」，「型別」多指程式語言的 type
 ]
 
 def tw_polish(text: str) -> str:

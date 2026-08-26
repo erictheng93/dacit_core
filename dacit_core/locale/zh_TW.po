@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dacit_core VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-08-26 16:08+0000\n"
+"POT-Creation-Date: 2026-08-26 16:13+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: zh_TW\n"
@@ -298,22 +298,22 @@ msgstr "不能為非庫存物料勾選'啟用序列號管理'"
 #: frappe/public/js/form_builder/store.js:206
 #, python-brace-format
 msgid "'In Global Search' is not allowed for field {0} of type {1}"
-msgstr "欄位型別{1}的欄位{0}不允許啟用'全域性搜尋'"
+msgstr "欄位類型{1}的欄位{0}不允許啟用'全域性搜尋'"
 
 #: frappe/core/doctype/doctype/doctype.py:1409
 #, python-brace-format
 msgid "'In Global Search' not allowed for type {0} in row {1}"
-msgstr "行{1}中的型別{0}不允許“全域性搜尋”"
+msgstr "行{1}中的類型{0}不允許“全域性搜尋”"
 
 #: frappe/public/js/form_builder/store.js:198
 #, python-brace-format
 msgid "'In List View' is not allowed for field {0} of type {1}"
-msgstr "欄位型別{1}的欄位{0}不允許顯示在'列表檢視'"
+msgstr "欄位類型{1}的欄位{0}不允許顯示在'列表檢視'"
 
 #: frappe/custom/doctype/customize_form/customize_form.py:368
 #, python-brace-format
 msgid "'In List View' not allowed for type {0} in row {1}"
-msgstr "行{1}中的型別{0}不允許選擇“在列表檢視中顯示”"
+msgstr "行{1}中的類型{0}不允許選擇“在列表檢視中顯示”"
 
 #: erpnext/stock/doctype/quality_inspection/quality_inspection.py:151
 #, python-brace-format
@@ -377,7 +377,7 @@ msgstr "'{0}' 不是有效的URL"
 #: frappe/core/doctype/doctype/doctype.py:1403
 #, python-brace-format
 msgid "'{0}' not allowed for type {1} in row {2}"
-msgstr "第{2}行型別{1}不允許使用'{0}'"
+msgstr "第{2}行類型{1}不允許使用'{0}'"
 
 #: erpnext/setup/doctype/company/company.py:307
 #: erpnext/setup/doctype/company/company.py:318
@@ -818,7 +818,7 @@ msgstr ""
 "<li>\n"
 "您可以在 \"<b>主題 \"</b>和<b>\"正文</b>\"欄位中使用 \"<a href=\"https://jinja.palletsprojects.com/en/2.11.x/\" target=\"_blank\">Jinja \"標記</a>來獲取動態值。\n"
 "</li><li>\n"
-"    該型別中的所有欄位均可在<b>doc</b>物件下使用，而郵件將傳送給的客戶的所有欄位均可在<b>客戶</b>物件下使用。\n"
+"    該類型中的所有欄位均可在<b>doc</b>物件下使用，而郵件將傳送給的客戶的所有欄位均可在<b>客戶</b>物件下使用。\n"
 "</li></ul>\n"
 "<h4>示例</h4>\n"
 "<!-- {% raw %} -->\n"
@@ -1154,7 +1154,7 @@ msgstr ""
 "\t<tbody>\n"
 "\t\t<tr>\n"
 "\t\t\t<td style=\"width: 30%;\"><code>doc.get_formatted(\"[fieldname]\", [parent_doc])</code></td>\n"
-"\t\t\t<td>獲取格式為日期、貨幣等的文件值。對於貨幣型別欄位，請傳遞父<code>doc</code>。</td>\n"
+"\t\t\t<td>獲取格式為日期、貨幣等的文件值。對於貨幣類型欄位，請傳遞父<code>doc</code>。</td>\n"
 "\t\t</tr>\n"
 "\t\t<tr>\n"
 "\t\t\t<td style=\"width: 30%;\"><code>frappe.db.get_value(\"[doctype]\", \"[name]\", \"fieldname\")</code></td>\n"
@@ -1183,7 +1183,7 @@ msgstr ""
 "\n"
 "<h4>如何獲取欄位名</h4>\n"
 "\n"
-"<p>您可以在模板中使用的欄位名是文件中的欄位。您可以透過設定 &gt; 自定義表單檢視並選擇文件型別（如銷售發票）來查詢任何文件的欄位。</p>\n"
+"<p>您可以在模板中使用的欄位名是文件中的欄位。您可以透過設定 &gt; 自定義表單檢視並選擇文件類型（如銷售發票）來查詢任何文件的欄位。</p>\n"
 "\n"
 "<h4>模板</h4>\n"
 "\n"
@@ -1217,7 +1217,7 @@ msgstr ""
 "\n"
 "<h4>如何獲取欄位名</h4>\n"
 "\n"
-"<p>您可以在合同模板中使用的欄位名稱是您建立模板的合同中的欄位。您可以透過設定 &gt; 自定義表單檢視並選擇文件型別（如合同）來查詢任何文件的欄位。</p>\n"
+"<p>您可以在合同模板中使用的欄位名稱是您建立模板的合同中的欄位。您可以透過設定 &gt; 自定義表單檢視並選擇文件類型（如合同）來查詢任何文件的欄位。</p>\n"
 "\n"
 "<h4>模板製作</h4>\n"
 "\n"
@@ -1288,7 +1288,7 @@ msgstr ""
 "\n"
 "<h4>如何獲取欄位名</h4>\n"
 "\n"
-"<p>您可以在電子郵件模板中使用的欄位名是傳送電子郵件的文件中的欄位。您可以透過設定 &gt; 自定義表單檢視並選擇文件型別（如銷售發票）來查詢任何文件的欄位。</p>\n"
+"<p>您可以在電子郵件模板中使用的欄位名是傳送電子郵件的文件中的欄位。您可以透過設定 &gt; 自定義表單檢視並選擇文件類型（如銷售發票）來查詢任何文件的欄位。</p>\n"
 "\n"
 "<h4>模板</h4>\n"
 "\n"
@@ -1322,7 +1322,7 @@ msgstr ""
 "\n"
 "<h4>如何獲取欄位名</h4>\n"
 "\n"
-"<p>您可以在合同模板中使用的欄位名稱是您建立模板的合同中的欄位。您可以透過設定 &gt; 自定義表單檢視並選擇文件型別（如合同）來查詢任何文件的欄位。</p>\n"
+"<p>您可以在合同模板中使用的欄位名稱是您建立模板的合同中的欄位。您可以透過設定 &gt; 自定義表單檢視並選擇文件類型（如合同）來查詢任何文件的欄位。</p>\n"
 "\n"
 "<h4>模板製作</h4>\n"
 "\n"
@@ -1465,7 +1465,7 @@ msgid ""
 "<p>If you create a separate webform every year to capture feedback from employees add a \n"
 " field named year in doctype and add a filter <b>year = 2023</b></p>\n"
 msgstr ""
-"<p>可為單一型別建立多個網路表單。為該網路表單新增特定篩選器，以便在提交後顯示正確的記錄。</p><p>例如</p>\n"
+"<p>可為單一類型建立多個網路表單。為該網路表單新增特定篩選器，以便在提交後顯示正確的記錄。</p><p>例如</p>\n"
 "<p>如果您每年都建立一個單獨的網路表格來收集員工的反饋意見，請在 doctype 中新增一個名為年份的 \n"
 " 欄位，並新增過濾器<b>年份 = 2023</b></p>\n"
 
@@ -1789,11 +1789,11 @@ msgstr "存在同名客戶組，請修改客戶名稱或重新命名客戶組"
 
 #: frappe/core/doctype/doctype/doctype.py:1078
 msgid "A DocType's name should start with a letter and can only consist of letters, numbers, spaces, underscores and hyphens"
-msgstr "文件型別名稱應以字母開頭，只能包含字母、數字、空格、下劃線和連字元"
+msgstr "文件類型名稱應以字母開頭，只能包含字母、數字、空格、下劃線和連字元"
 
 #: frappe/integrations/doctype/oauth_settings/oauth_settings.json
 msgid "A Frappe Framework instance can function as an OAuth Client, Resource, or Authorization server. This DocType contains settings related to all three."
-msgstr "Frappe Framework例項可作為OAuth客戶端、資源伺服器或授權伺服器執行。本文件型別包含與此三種角色相關的設定。"
+msgstr "Frappe Framework例項可作為OAuth客戶端、資源伺服器或授權伺服器執行。本文件類型包含與此三種角色相關的設定。"
 
 #: erpnext/manufacturing/doctype/workstation/workstation.js:73
 msgid "A Holiday List can be added to exclude counting these days for the Workstation."
@@ -2308,7 +2308,7 @@ msgstr "帳戶僅用於支付"
 #: erpnext/accounts/doctype/bank_account/bank_account.json
 #: erpnext/accounts/doctype/bank_account_subtype/bank_account_subtype.json
 msgid "Account Subtype"
-msgstr "帳戶子型別"
+msgstr "帳戶子類型"
 
 #: erpnext/accounts/doctype/account/account.json
 #: erpnext/accounts/doctype/account/account.py:207
@@ -2321,7 +2321,7 @@ msgstr "帳戶子型別"
 #: erpnext/accounts/report/account_balance/account_balance.js:34
 #: erpnext/setup/doctype/party_type/party_type.json
 msgid "Account Type"
-msgstr "科目型別"
+msgstr "科目類型"
 
 #: erpnext/stock/report/stock_and_account_value_comparison/stock_and_account_value_comparison.py:167
 msgid "Account Value"
@@ -2452,7 +2452,7 @@ msgstr "科目{0}狀態為失效。科目貨幣必須是{1}"
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:358
 #, python-brace-format
 msgid "Account {0} should be of type Expense"
-msgstr "科目{0}應為費用型別科目。"
+msgstr "科目{0}應為費用類型科目。"
 
 #: erpnext/accounts/doctype/account/account.py:153
 #, python-brace-format
@@ -2912,7 +2912,7 @@ msgstr "操作超時（秒）"
 
 #: frappe/core/doctype/doctype_action/doctype_action.json
 msgid "Action Type"
-msgstr "操作型別"
+msgstr "操作類型"
 
 #: erpnext/accounts/doctype/budget/budget.json
 msgid "Action if Accumulated Monthly Budget Exceeded on Actual"
@@ -3050,7 +3050,7 @@ msgstr "作業成本"
 #: erpnext/projects/doctype/activity_cost/activity_cost.py:51
 #, python-brace-format
 msgid "Activity Cost exists for Employee {0} against Activity Type - {1}"
-msgstr "員工{0}的作業型別 -  {1}成本已存在"
+msgstr "員工{0}的作業類型 -  {1}成本已存在"
 
 #: erpnext/projects/doctype/activity_type/activity_type.js:10
 msgid "Activity Cost per Employee"
@@ -3072,7 +3072,7 @@ msgstr "使用者操作日誌"
 #: erpnext/templates/pages/timelog_info.html:25
 #: erpnext/workspace_sidebar/projects.json
 msgid "Activity Type"
-msgstr "作業型別"
+msgstr "作業類型"
 
 #: erpnext/accounts/doctype/advance_taxes_and_charges/advance_taxes_and_charges.json
 #: erpnext/accounts/doctype/purchase_taxes_and_charges/purchase_taxes_and_charges.json
@@ -3737,7 +3737,7 @@ msgstr "已為使用者{0}新增供應商角色"
 #: frappe/core/doctype/log_settings/log_settings.py:81
 #, python-brace-format
 msgid "Added default log doctypes: {}"
-msgstr "已新增預設日誌文件型別: {}"
+msgstr "已新增預設日誌文件類型: {}"
 
 #: frappe/public/js/frappe/form/link_selector.js:188
 #: frappe/public/js/frappe/form/link_selector.js:210
@@ -3979,7 +3979,7 @@ msgstr "地址名稱是必填項。"
 
 #: frappe/contacts/doctype/address/address.json
 msgid "Address Type"
-msgstr "地址型別"
+msgstr "地址類型"
 
 #: erpnext/accounts/doctype/bank/bank.json
 #: erpnext/accounts/doctype/bank_account/bank_account.json
@@ -4027,11 +4027,11 @@ msgstr "在連結欄位中新增清除 (×) 按鈕，允許使用者快速移除
 
 #: frappe/custom/doctype/client_script/client_script.json
 msgid "Adds a custom client script to a DocType"
-msgstr "為文件型別新增自定義客戶端指令碼"
+msgstr "為文件類型新增自定義客戶端指令碼"
 
 #: frappe/custom/doctype/custom_field/custom_field.json
 msgid "Adds a custom field to a DocType"
-msgstr "為單據型別新增一個自定義欄位"
+msgstr "為單據類型新增一個自定義欄位"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.js:1179
 msgid "Adjustment Against"
@@ -4146,7 +4146,7 @@ msgstr "預付款憑證編號"
 #: erpnext/accounts/doctype/journal_entry_account/journal_entry_account.json
 #: erpnext/accounts/doctype/payment_entry_reference/payment_entry_reference.json
 msgid "Advance Voucher Type"
-msgstr "預付款憑證型別"
+msgstr "預付款憑證類型"
 
 #: erpnext/accounts/doctype/sales_invoice_advance/sales_invoice_advance.json
 msgid "Advance amount"
@@ -4281,7 +4281,7 @@ msgstr "單據編號"
 
 #: erpnext/selling/doctype/quotation_item/quotation_item.json
 msgid "Against Doctype"
-msgstr "單據型別"
+msgstr "單據類型"
 
 #: erpnext/selling/doctype/installation_note_item/installation_note_item.json
 msgid "Against Document Detail No"
@@ -4365,7 +4365,7 @@ msgstr "對銷憑證號"
 #: erpnext/accounts/report/general_ledger/general_ledger.py:805
 #: erpnext/accounts/report/payment_ledger/payment_ledger.py:183
 msgid "Against Voucher Type"
-msgstr "對銷憑證型別"
+msgstr "對銷憑證類型"
 
 #: erpnext/accounts/report/payment_period_based_on_invoice_date/payment_period_based_on_invoice_date.py:113
 #: erpnext/manufacturing/report/work_order_summary/work_order_summary.js:60
@@ -5083,7 +5083,7 @@ msgid ""
 "\n"
 "Does nothing if a workflow isn't set up."
 msgstr ""
-"即使文件型別已設定工作流程，也允許編輯。\n"
+"即使文件類型已設定工作流程，也允許編輯。\n"
 "\n"
 "如果未設定工作流程，則不執行任何操作。"
 
@@ -5206,7 +5206,7 @@ msgstr "主角色僅限'客戶'與'供應商'，請選擇其中一種"
 
 #: frappe/public/js/frappe/form/form.js:1319
 msgid "Allowing DocType, DocType. Be careful!"
-msgstr "修改核心單據型別：DocType 。請格外小心！"
+msgstr "修改核心單據類型：DocType 。請格外小心！"
 
 #: frappe/integrations/doctype/oauth_settings/oauth_settings.json
 msgid "Allows clients to fetch metadata from the <code>/.well-known/oauth-authorization-server</code> endpoint. Reference: <a href=\"https://datatracker.ietf.org/doc/html/rfc8414\">RFC8414</a>"
@@ -5734,7 +5734,7 @@ msgstr "可以使用任何基於字串的印表機語言。編寫原始命令需
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:103
 msgid "Apart from System Manager, roles with Set User Permissions right can set permissions for other users for that Document Type."
-msgstr "除系統管理員外，有“設定許可權”的角色可以為其他使用者設定某單據型別的許可權。"
+msgstr "除系統管理員外，有“設定許可權”的角色可以為其他使用者設定某單據類型的許可權。"
 
 #: frappe/core/doctype/system_settings/system_settings.json
 #: frappe/core/doctype/user/user.json
@@ -5812,7 +5812,7 @@ msgstr "輔助核算值"
 
 #: frappe/core/doctype/user_permission/user_permission_list.js:105
 msgid "Applicable Document Types"
-msgstr "適用單據型別"
+msgstr "適用單據類型"
 
 #: frappe/core/doctype/user_permission/user_permission.json
 msgid "Applicable For"
@@ -5931,7 +5931,7 @@ msgstr "應用於"
 
 #: frappe/core/doctype/permission_type/permission_type.json
 msgid "Applies To (DocType)"
-msgstr "適用於（單據型別）"
+msgstr "適用於（單據類型）"
 
 #: frappe/public/js/form_builder/components/Field.vue:99
 msgid "Apply"
@@ -6031,11 +6031,11 @@ msgstr "適用於"
 
 #: frappe/core/doctype/user_permission/user_permission.json
 msgid "Apply To All Document Types"
-msgstr "適用所有單據型別"
+msgstr "適用所有單據類型"
 
 #: frappe/core/doctype/user_type/user_type.json
 msgid "Apply User Permission On"
-msgstr "使用者許可權限制欄位（連結單據型別）"
+msgstr "使用者許可權限制欄位（連結單據類型）"
 
 #: frappe/website/doctype/web_form/web_form.json
 msgid "Apply document permissions"
@@ -6060,7 +6060,7 @@ msgstr "適用單據"
 
 #: frappe/core/doctype/user_permission/user_permission_list.js:75
 msgid "Apply to all Documents Types"
-msgstr "適用所有單據型別"
+msgstr "適用所有單據類型"
 
 #: frappe/model/workflow.py:343
 #, python-brace-format
@@ -6977,7 +6977,7 @@ msgstr "分派規則使用者"
 #: frappe/automation/doctype/assignment_rule/assignment_rule.py:55
 #, python-brace-format
 msgid "Assignment Rule is not allowed on document type {0}"
-msgstr "文件型別{0}不允許使用分配規則"
+msgstr "文件類型{0}不允許使用分配規則"
 
 #: frappe/automation/doctype/assignment_rule/assignment_rule.json
 msgid "Assignment Rules"
@@ -7039,7 +7039,7 @@ msgstr "Web表單欄位表中需要至少一個欄位"
 
 #: frappe/core/doctype/data_export/data_export.js:44
 msgid "At least one field of Parent Document Type is mandatory"
-msgstr "父文件型別必須至少有一個欄位"
+msgstr "父文件類型必須至少有一個欄位"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:1038
 msgid "At least one invoice has to be selected."
@@ -7069,7 +7069,7 @@ msgstr "必須指定至少一個倉庫"
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:905
 #, python-brace-format
 msgid "At row #{0}: the Difference Account must not be a Stock type account, please change the Account Type for the account {1} or select a different account"
-msgstr "第{0}行：差異科目不得為庫存型別科目，請修改科目{1}型別或選擇其他科目。"
+msgstr "第{0}行：差異科目不得為庫存類型科目，請修改科目{1}類型或選擇其他科目。"
 
 #: erpnext/manufacturing/doctype/routing/routing.py:50
 #, python-brace-format
@@ -7079,7 +7079,7 @@ msgstr "行{0}：序列ID{1}不能小於前一行的序列ID{2}"
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:916
 #, python-brace-format
 msgid "At row #{0}: you have selected the Difference Account {1}, which is a Cost of Goods Sold type account. Please select a different account"
-msgstr "第{0}行：所選差異科目{1}為銷售成本型別科目，請選擇其他科目。"
+msgstr "第{0}行：所選差異科目{1}為銷售成本類型科目，請選擇其他科目。"
 
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.py:1300
 #, python-brace-format
@@ -7180,7 +7180,7 @@ msgstr "附加檔案"
 
 #: frappe/core/doctype/file/file.json
 msgid "Attached To DocType"
-msgstr "關聯單據型別"
+msgstr "關聯單據類型"
 
 #: frappe/core/doctype/file/file.json
 msgid "Attached To Field"
@@ -8428,12 +8428,12 @@ msgstr "銀行帳號"
 #: erpnext/accounts/doctype/bank_account_subtype/bank_account_subtype.json
 #: erpnext/workspace_sidebar/banking.json
 msgid "Bank Account Subtype"
-msgstr "銀行戶頭子型別"
+msgstr "銀行戶頭子類型"
 
 #: erpnext/accounts/doctype/bank_account_type/bank_account_type.json
 #: erpnext/workspace_sidebar/banking.json
 msgid "Bank Account Type"
-msgstr "銀行戶頭型別"
+msgstr "銀行戶頭類型"
 
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.py:439
 #, python-brace-format
@@ -8512,7 +8512,7 @@ msgstr "銀行擔保號"
 
 #: erpnext/accounts/doctype/bank_guarantee/bank_guarantee.json
 msgid "Bank Guarantee Type"
-msgstr "銀行擔保型別"
+msgstr "銀行擔保類型"
 
 #: erpnext/accounts/doctype/bank/bank.json
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json
@@ -8662,7 +8662,7 @@ msgstr "條碼"
 
 #: erpnext/stock/doctype/item_barcode/item_barcode.json
 msgid "Barcode Type"
-msgstr "條碼型別"
+msgstr "條碼類型"
 
 #: erpnext/stock/doctype/item/item.py:527
 #, python-brace-format
@@ -9434,7 +9434,7 @@ msgstr "兩者"
 
 #: frappe/printing/page/print_format_builder/print_format_builder.js:128
 msgid "Both DocType and Name required"
-msgstr "需同時指定文件型別和名稱"
+msgstr "需同時指定文件類型和名稱"
 
 #: erpnext/setup/doctype/supplier_group/supplier_group.py:57
 #, python-brace-format
@@ -10158,7 +10158,7 @@ msgstr "行動召喚網址"
 
 #: erpnext/telephony/doctype/telephony_call_type/telephony_call_type.json
 msgid "Call Type"
-msgstr "通話型別"
+msgstr "通話類型"
 
 #: erpnext/telephony/doctype/call_log/call_log.js:8
 msgid "Callback"
@@ -10270,15 +10270,15 @@ msgstr "按憑證分類後不能根據憑證號過濾"
 #: frappe/custom/doctype/custom_field/custom_field.py:416
 #, python-brace-format
 msgid "Can not rename as column {0} is already present on DocType."
-msgstr "無法重新命名，因為列{0}已存在於文件型別中。"
+msgstr "無法重新命名，因為列{0}已存在於文件類型中。"
 
 #: frappe/core/doctype/doctype/doctype.py:1207
 msgid "Can only change to/from Autoincrement naming rule when there is no data in the doctype"
-msgstr "僅在單據型別無資料時修改自增編號"
+msgstr "僅在單據類型無資料時修改自增編號"
 
 #: frappe/core/doctype/user_type/user_type.json
 msgid "Can only list down the document types which has been linked to the User document type."
-msgstr "僅限訪問關聯了使用者（連結欄位）的單據型別"
+msgstr "僅限訪問關聯了使用者（連結欄位）的單據類型"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:1407
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:2899
@@ -10537,7 +10537,7 @@ msgstr "已有庫存異動交易後不能更改物料的屬性。請建立一個
 
 #: erpnext/accounts/doctype/accounting_dimension/accounting_dimension.py:74
 msgid "Cannot change Reference Document Type."
-msgstr "不可修改參考單據型別"
+msgstr "不可修改參考單據類型"
 
 #: erpnext/accounts/deferred_revenue.py:53
 #, python-brace-format
@@ -10590,11 +10590,11 @@ msgstr "存在子任務{0}，無法轉換為非組任務"
 
 #: erpnext/accounts/doctype/account/account.py:471
 msgid "Cannot convert to Group because Account Type is selected."
-msgstr "科目型別欄位清空後才能執行操作->轉換為組"
+msgstr "科目類型欄位清空後才能執行操作->轉換為組"
 
 #: erpnext/accounts/doctype/account/account.py:307
 msgid "Cannot covert to Group because Account Type is selected."
-msgstr "科目型別欄位須為空才能轉換為組。"
+msgstr "科目類型欄位須為空才能轉換為組。"
 
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.py:1011
 msgid "Cannot create Stock Reservation Entries for future dated Purchase Receipts."
@@ -10746,7 +10746,7 @@ msgstr "無法啟用按物料核算庫存科目，因公司{0}已存在按倉庫
 #: frappe/automation/doctype/auto_repeat/auto_repeat.py:131
 #, python-brace-format
 msgid "Cannot enable {0} for a non-submittable doctype"
-msgstr "無法為非可提交文件型別啟用{0}"
+msgstr "無法為非可提交文件類型啟用{0}"
 
 #: erpnext/selling/doctype/sales_order/sales_order.py:781
 #: erpnext/selling/doctype/sales_order/sales_order.py:804
@@ -10815,7 +10815,7 @@ msgstr "存在負未清金額時不可從客戶收貨"
 #: erpnext/controllers/accounts_controller.py:3236
 #: erpnext/public/js/controllers/accounts.js:117
 msgid "Cannot refer row number greater than or equal to current row number for this Charge type"
-msgstr "此收取型別不能引用大於或等於本行的資料。"
+msgstr "此收取類型不能引用大於或等於本行的資料。"
 
 #: frappe/public/js/frappe/views/reports/report_view.js:1028
 msgid "Cannot remove ID field"
@@ -10836,7 +10836,7 @@ msgstr "無法獲取連結令牌，檢視錯誤日誌"
 #: erpnext/public/js/controllers/accounts.js:109
 #: erpnext/public/js/controllers/taxes_and_totals.js:570
 msgid "Cannot select charge type as 'On Previous Row Amount' or 'On Previous Row Total' for first row"
-msgstr "第一行的“收取型別”不能是“基於上一行的金額”或者“前一行的總計”"
+msgstr "第一行的“收取類型”不能是“基於上一行的金額”或者“前一行的總計”"
 
 #: frappe/core/page/permission_manager/permission_manager.py:149
 msgid "Cannot set 'Report' permission if 'Only If Creator' permission is set"
@@ -10845,7 +10845,7 @@ msgstr "若設定'僅建立者'許可權則無法設定'報告'許可權"
 #: frappe/email/doctype/notification/notification.py:249
 #, python-brace-format
 msgid "Cannot set Notification with event {0} on Document Type {1}"
-msgstr "無法在文件型別{1}上設定事件{0}的通知"
+msgstr "無法在文件類型{1}上設定事件{0}的通知"
 
 #: erpnext/selling/doctype/quotation/quotation.py:291
 msgid "Cannot set as Lost as Sales Order is made."
@@ -10876,7 +10876,7 @@ msgstr "無法設定允許欄位<b>{0}</b>複製到多規格物料"
 #: frappe/core/doctype/docshare/docshare.py:67
 #, python-brace-format
 msgid "Cannot share {0} with submit permission as the doctype {1} is not submittable"
-msgstr "無法共享{0}的提交許可權，因為文件型別{1}不可提交"
+msgstr "無法共享{0}的提交許可權，因為文件類型{1}不可提交"
 
 #: frappe/public/js/frappe/list/bulk_operations.js:303
 #, python-brace-format
@@ -11277,7 +11277,7 @@ msgstr "庫存金額變動"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1082
 msgid "Change the account type to Receivable or select a different account."
-msgstr "請將科目型別改為應收或選擇其他科目"
+msgstr "請將科目類型改為應收或選擇其他科目"
 
 #: frappe/core/doctype/document_naming_settings/document_naming_settings.json
 msgid ""
@@ -11348,7 +11348,7 @@ msgstr "渠道服務商"
 #: erpnext/controllers/accounts_controller.py:3289
 #, python-brace-format
 msgid "Charge of type 'Actual' in row {0} cannot be included in Item Rate or Paid Amount"
-msgstr "行{0}的'實際'型別費用不可包含在物料單價或實付金額中"
+msgstr "行{0}的'實際'類型費用不可包含在物料單價或實付金額中"
 
 #: erpnext/accounts/doctype/account/account.json
 #: erpnext/accounts/report/account_balance/account_balance.js:41
@@ -11406,7 +11406,7 @@ msgstr "科目表樹"
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.json
 #: frappe/public/js/frappe/views/reports/report_view.js:585
 msgid "Chart Type"
-msgstr "圖表型別"
+msgstr "圖表類型"
 
 #: erpnext/accounts/doctype/account/account.js:87
 #: erpnext/accounts/doctype/account/account_tree.js:5
@@ -11517,7 +11517,7 @@ msgstr "勾選此項將啟用部落格、網頁等的頁面瀏覽跟蹤"
 
 #: frappe/desk/doctype/workspace/workspace.json
 msgid "Checking this will hide custom doctypes and reports cards in Links section"
-msgstr "勾選後快速訪問卡中不會出現自定義單據型別和報表"
+msgstr "勾選後快速訪問卡中不會出現自定義單據類型和報表"
 
 #: frappe/website/doctype/web_page/web_page.js:78
 msgid "Checking this will publish the page on your website and it'll be visible to everyone."
@@ -11614,7 +11614,7 @@ msgstr "技術長"
 
 #: frappe/www/list.py:30
 msgid "Child DocTypes are not allowed"
-msgstr "不允許子文件型別"
+msgstr "不允許子文件類型"
 
 #: erpnext/accounts/doctype/pricing_rule_detail/pricing_rule_detail.json
 msgid "Child Docname"
@@ -11622,7 +11622,7 @@ msgstr "子單據名稱/編號"
 
 #: frappe/desk/doctype/form_tour_step/form_tour_step.json
 msgid "Child Doctype"
-msgstr "子文件型別"
+msgstr "子文件類型"
 
 #: frappe/desk/doctype/workspace_sidebar_item/workspace_sidebar_item.json
 msgid "Child Item"
@@ -11641,7 +11641,7 @@ msgstr "欄位{1}的子表{0}必須為虛擬表"
 #: frappe/core/doctype/doctype/doctype.json
 #: frappe/core/doctype/doctype/doctype_list.js:53
 msgid "Child Tables are shown as a Grid in other DocTypes"
-msgstr "嵌入其它單據型別中作為表格，一對多關係中的多這一方"
+msgstr "嵌入其它單據類型中作為表格，一對多關係中的多這一方"
 
 #: erpnext/projects/doctype/task/task.py:332
 msgid "Child Task exists for this Task. You can not delete this Task."
@@ -12003,7 +12003,7 @@ msgstr "封閉檔案"
 
 #: erpnext/accounts/doctype/accounting_period/accounting_period.json
 msgid "Closed Documents"
-msgstr "已關閉單據型別"
+msgstr "已關閉單據類型"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.py:2775
 msgid "Closed Work Order can not be stopped or Re-opened"
@@ -12040,7 +12040,7 @@ msgstr "結轉科目"
 #: erpnext/accounts/doctype/period_closing_voucher/period_closing_voucher.py:136
 #, python-brace-format
 msgid "Closing Account {0} must be of type Liability / Equity"
-msgstr "關閉科目{0}的型別必須是負債/權益"
+msgstr "關閉科目{0}的類型必須是負債/權益"
 
 #: erpnext/accounts/doctype/pos_closing_entry_detail/pos_closing_entry_detail.json
 msgid "Closing Amount"
@@ -12097,7 +12097,7 @@ msgstr "程式碼挑戰"
 
 #: frappe/core/doctype/user/user.json
 msgid "Code Editor Type"
-msgstr "程式碼編輯器型別"
+msgstr "程式碼編輯器類型"
 
 #: erpnext/edi/doctype/code_list/code_list.json
 #: erpnext/edi/doctype/common_code/common_code.json
@@ -12269,7 +12269,7 @@ msgstr "基於列"
 #: frappe/integrations/doctype/oauth_client/oauth_client.py:57
 #, python-brace-format
 msgid "Combination of Grant Type (<code>{0}</code>) and Response Type (<code>{1}</code>) not allowed"
-msgstr "授予型別（ <code>{0}</code> ）和響應型別（ <code>{1}</code> ）的組合不允許"
+msgstr "授予類型（ <code>{0}</code> ）和響應類型（ <code>{1}</code> ）的組合不允許"
 
 #: erpnext/accounts/doctype/payment_terms_template/payment_terms_template.py:39
 msgid "Combined invoice portion must equal 100%"
@@ -12297,7 +12297,7 @@ msgstr "評論電郵"
 
 #: frappe/core/doctype/comment/comment.json
 msgid "Comment Type"
-msgstr "評論型別"
+msgstr "評論類型"
 
 #: frappe/desk/form/utils.py:58
 msgid "Comment can only be edited by the owner"
@@ -12417,11 +12417,11 @@ msgstr "通訊媒體時隙"
 
 #: erpnext/communication/doctype/communication_medium/communication_medium.json
 msgid "Communication Medium Type"
-msgstr "通訊媒體型別"
+msgstr "通訊媒體類型"
 
 #: frappe/core/doctype/communication/communication.json
 msgid "Communication Type"
-msgstr "通訊型別"
+msgstr "通訊類型"
 
 #: frappe/integrations/frappe_providers/frappecloud_billing.py:34
 msgid "Communication secret not set"
@@ -13130,7 +13130,7 @@ msgstr "條件JSON"
 
 #: frappe/email/doctype/notification/notification.json
 msgid "Condition Type"
-msgstr "條件型別"
+msgstr "條件類型"
 
 #: frappe/website/doctype/web_form/web_form.json
 msgid "Condition description"
@@ -13634,7 +13634,7 @@ msgstr "內容雜湊值"
 
 #: frappe/website/doctype/web_page/web_page.json
 msgid "Content Type"
-msgstr "內容型別"
+msgstr "內容類型"
 
 #: frappe/desk/doctype/workspace/workspace.py:89
 msgid "Content data shoud be a list"
@@ -13642,7 +13642,7 @@ msgstr "內容資料應為列表"
 
 #: frappe/website/doctype/web_page/web_page.js:91
 msgid "Content type for building the page"
-msgstr "頁面構建的內容型別"
+msgstr "頁面構建的內容類型"
 
 #: frappe/core/doctype/translation/translation.json
 #: frappe/website/doctype/web_page/web_page.json
@@ -13904,7 +13904,7 @@ msgstr "版權"
 
 #: frappe/custom/doctype/customize_form/customize_form.py:127
 msgid "Core DocTypes cannot be customized."
-msgstr "不能定製系統核心單據型別。"
+msgstr "不能定製系統核心單據類型。"
 
 #: frappe/desk/doctype/global_search_settings/global_search_settings.py:38
 #, python-brace-format
@@ -14085,7 +14085,7 @@ msgstr "成本中心參與分配，不可轉換為組"
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.py:898
 #, python-brace-format
 msgid "Cost Center is required in row {0} in Taxes table for type {1}"
-msgstr "型別{1}稅費表的行{0}必須有成本中心"
+msgstr "類型{1}稅費表的行{0}必須有成本中心"
 
 #: erpnext/accounts/doctype/cost_center/cost_center.py:72
 msgid "Cost Center with Allocation records can not be converted to a group"
@@ -14359,7 +14359,7 @@ msgstr "優惠券名稱"
 
 #: erpnext/accounts/doctype/coupon_code/coupon_code.json
 msgid "Coupon Type"
-msgstr "優惠券型別"
+msgstr "優惠券類型"
 
 #: erpnext/accounts/doctype/account/account_tree.js:63
 #: erpnext/accounts/doctype/bank_clearance/bank_clearance.py:84
@@ -14415,7 +14415,7 @@ msgstr "科目表模板"
 
 #: frappe/public/js/form_builder/components/controls/TableControl.vue:62
 msgid "Create Child Doctype"
-msgstr "建立子文件型別"
+msgstr "建立子文件類型"
 
 #: frappe/email/doctype/email_account/email_account.json
 msgid "Create Contacts from Incoming Emails"
@@ -14533,7 +14533,7 @@ msgstr "新建客戶"
 
 #: frappe/core/doctype/doctype/doctype_list.js:101
 msgid "Create New DocType"
-msgstr "建立新單據型別"
+msgstr "建立新單據類型"
 
 #: frappe/public/js/frappe/list/list_view_select.js:186
 msgid "Create New Kanban Board"
@@ -15090,7 +15090,7 @@ msgstr "定時任務間隔應設定為1至59分鐘"
 
 #: frappe/core/doctype/scheduled_job_type/scheduled_job_type.py:62
 msgid "Cron format is required for job types with Cron frequency."
-msgstr "Cron頻率的作業型別需要Cron格式。"
+msgstr "Cron頻率的作業類型需要Cron格式。"
 
 #: frappe/public/js/frappe/file_uploader/FilePreview.vue:63
 #: frappe/public/js/frappe/file_uploader/ImageCropper.vue:34
@@ -15415,7 +15415,7 @@ msgstr "自定義單據許可權"
 
 #: frappe/core/doctype/user_type/user_type.json
 msgid "Custom Document Types (Select Permission)"
-msgstr "被授權連結的單據型別"
+msgstr "被授權連結的單據類型"
 
 #: frappe/desk/desktop.py:448
 msgid "Custom Documents"
@@ -15931,7 +15931,7 @@ msgstr "客戶地區"
 
 #: erpnext/selling/doctype/customer/customer.json
 msgid "Customer Type"
-msgstr "客戶型別"
+msgstr "客戶類型"
 
 #: erpnext/subcontracting/doctype/subcontracting_inward_order/subcontracting_inward_order.json
 msgid "Customer Warehouse"
@@ -16102,7 +16102,7 @@ msgstr "自定義快速篩選"
 
 #: frappe/core/workspace/build/build.json
 msgid "Customize properties, naming, fields and more for standard doctypes"
-msgstr "為標準單據型別定製屬性，編號方式，欄位及更多"
+msgstr "為標準單據類型定製屬性，編號方式，欄位及更多"
 
 #: erpnext/stock/doctype/customs_tariff_number/customs_tariff_number.json
 #: erpnext/stock/doctype/item/item.json
@@ -16334,7 +16334,7 @@ msgstr "資料匯入與設定"
 #: frappe/core/doctype/data_import/data_import.py:78
 #, python-brace-format
 msgid "Data Import is not allowed for {0}. Enable 'Allow Import' in DocType settings."
-msgstr "不允許對 {0} 進行資料匯入。請在單據型別設定中啟用“允許匯入”。"
+msgstr "不允許對 {0} 進行資料匯入。請在單據類型設定中啟用“允許匯入”。"
 
 #: frappe/custom/doctype/customize_form/customize_form.py:624
 msgid "Data Too Long"
@@ -16806,7 +16806,7 @@ msgstr "預設科目"
 #: erpnext/projects/doctype/activity_cost/activity_cost.py:62
 #, python-brace-format
 msgid "Default Activity Cost exists for Activity Type - {0}"
-msgstr "作業型別 -  {0}的預設作業成本已存在"
+msgstr "作業類型 -  {0}的預設作業成本已存在"
 
 #: frappe/contacts/doctype/address_template/address_template.py:41
 msgid "Default Address Template cannot be deleted"
@@ -17003,7 +17003,7 @@ msgstr "預設製造商物料號"
 
 #: erpnext/stock/doctype/item/item.json
 msgid "Default Material Request Type"
-msgstr "預設物料需求型別"
+msgstr "預設物料需求類型"
 
 #: frappe/core/doctype/amended_document_naming_settings/amended_document_naming_settings.json
 #: frappe/core/doctype/document_naming_settings/document_naming_settings.json
@@ -17191,7 +17191,7 @@ msgstr "預設使用者角色"
 
 #: frappe/integrations/doctype/ldap_settings/ldap_settings.json
 msgid "Default User Type"
-msgstr "預設使用者型別"
+msgstr "預設使用者類型"
 
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "Default Valuation Method"
@@ -17327,7 +17327,7 @@ msgstr "以下發票遞延會計處理失敗："
 
 #: erpnext/config/projects.py:39
 msgid "Define Project type."
-msgstr "定義專案型別。"
+msgstr "定義專案類型。"
 
 #: frappe/workflow/doctype/workflow_transition/workflow_transition.json
 msgid "Defines actions on states and the next step and allowed roles."
@@ -17551,7 +17551,7 @@ msgstr "已刪除"
 
 #: frappe/core/doctype/deleted_document/deleted_document.json
 msgid "Deleted DocType"
-msgstr "源單據型別"
+msgstr "源單據類型"
 
 #: frappe/core/doctype/deleted_document/deleted_document.json
 #: frappe/workspace_sidebar/data.json
@@ -17812,7 +17812,7 @@ msgstr "交貨狀態"
 
 #: frappe/email/doctype/email_account/email_account.json
 msgid "Delivery Status Notification Type"
-msgstr "交貨狀態通知型別"
+msgstr "交貨狀態通知類型"
 
 #: erpnext/stock/doctype/delivery_stop/delivery_stop.json
 #: erpnext/stock/doctype/delivery_trip/delivery_trip.json
@@ -18210,7 +18210,7 @@ msgstr "詳細資訊"
 
 #: frappe/core/doctype/data_import/data_import.json
 msgid "Detect CSV type"
-msgstr "檢測CSV型別"
+msgstr "檢測CSV類型"
 
 #: frappe/core/page/permission_manager/permission_manager.js:546
 msgid "Did not add"
@@ -18647,7 +18647,7 @@ msgstr "折扣設定"
 #: erpnext/accounts/doctype/payment_terms_template_detail/payment_terms_template_detail.json
 #: erpnext/accounts/doctype/promotional_scheme_price_discount/promotional_scheme_price_discount.json
 msgid "Discount Type"
-msgstr "折扣型別"
+msgstr "折扣類型"
 
 #: erpnext/accounts/doctype/payment_schedule/payment_schedule.json
 #: erpnext/accounts/doctype/payment_term/payment_term.json
@@ -19029,7 +19029,7 @@ msgstr ""
 #: frappe/website/doctype/website_slideshow/website_slideshow.js:18
 #: frappe/workspace_sidebar/build.json
 msgid "DocType"
-msgstr "單據型別"
+msgstr "單據類型"
 
 #: frappe/core/doctype/doctype/doctype.py:1635
 #, python-brace-format
@@ -19047,11 +19047,11 @@ msgstr "單據事件"
 
 #: frappe/custom/doctype/doctype_layout/doctype_layout.json
 msgid "DocType Layout"
-msgstr "單據型別螢幕布局"
+msgstr "單據類型螢幕布局"
 
 #: frappe/custom/doctype/doctype_layout_field/doctype_layout_field.json
 msgid "DocType Layout Field"
-msgstr "單據型別螢幕布局欄位"
+msgstr "單據類型螢幕布局欄位"
 
 #: frappe/core/doctype/doctype_link/doctype_link.json
 #: frappe/custom/doctype/property_setter/property_setter.json
@@ -19060,17 +19060,17 @@ msgstr "單據連結"
 
 #: frappe/public/js/form_builder/components/Field.vue:162
 msgid "DocType Missing"
-msgstr "單據型別缺失"
+msgstr "單據類型缺失"
 
 #: frappe/core/doctype/doctype_state/doctype_state.json
 #: frappe/custom/doctype/property_setter/property_setter.json
 msgid "DocType State"
-msgstr "單據型別狀態"
+msgstr "單據類型狀態"
 
 #: frappe/desk/doctype/workspace_shortcut/workspace_shortcut.json
 #: frappe/public/js/frappe/widgets/widget_dialog.js:479
 msgid "DocType View"
-msgstr "文件型別檢視"
+msgstr "文件類型檢視"
 
 #: erpnext/selling/report/sales_partner_commission_summary/sales_partner_commission_summary.py:50
 #: erpnext/selling/report/sales_partner_commission_summary/test_sales_partner_commission_summary.py:22
@@ -19080,15 +19080,15 @@ msgstr "DocType 可以是其中之一 {0}"
 
 #: frappe/core/doctype/doctype/doctype.py:672
 msgid "DocType can not be merged"
-msgstr "單據型別不能合併"
+msgstr "單據類型不能合併"
 
 #: frappe/core/doctype/doctype/doctype.py:666
 msgid "DocType can only be renamed by Administrator"
-msgstr "只能由管理員修改單據型別名稱"
+msgstr "只能由管理員修改單據類型名稱"
 
 #: frappe/core/doctype/doctype/doctype.json
 msgid "DocType is a Table / Form in the application."
-msgstr "單據型別在應用中裡是一個表/表單。"
+msgstr "單據類型在應用中裡是一個表/表單。"
 
 #: frappe/integrations/doctype/webhook/webhook.py:83
 msgid "DocType must be Submittable for the selected Doc Event"
@@ -19096,38 +19096,38 @@ msgstr "DocType必須為所選Doc事件提交"
 
 #: frappe/public/js/form_builder/store.js:154
 msgid "DocType must have atleast one field"
-msgstr "文件型別必須至少包含一個欄位"
+msgstr "文件類型必須至少包含一個欄位"
 
 #: frappe/core/doctype/log_settings/log_settings.py:57
 msgid "DocType not supported by Log Settings."
-msgstr "日誌設定不支援該文件型別"
+msgstr "日誌設定不支援該文件類型"
 
 #: frappe/workflow/doctype/workflow/workflow.json
 msgid "DocType on which this Workflow is applicable."
-msgstr "此工作流適用的單據型別。"
+msgstr "此工作流適用的單據類型。"
 
 #: frappe/public/js/frappe/views/kanban/kanban_settings.js:4
 msgid "DocType required"
-msgstr "需指定文件型別"
+msgstr "需指定文件類型"
 
 #: frappe/modules/utils.py:218
 #, python-brace-format
 msgid "DocType {0} does not exist."
-msgstr "文件型別 {0} 不存在"
+msgstr "文件類型 {0} 不存在"
 
 #: frappe/modules/utils.py:288
 #, python-brace-format
 msgid "DocType {} not found"
-msgstr "未找到文件型別 {}"
+msgstr "未找到文件類型 {}"
 
 #: frappe/core/doctype/doctype/doctype.py:1072
 msgid "DocType's name should not start or end with whitespace"
-msgstr "文件型別名稱首尾不可包含空格"
+msgstr "文件類型名稱首尾不可包含空格"
 
 #: frappe/core/doctype/doctype/doctype.js:67
 #, python-brace-format
 msgid "DocTypes cannot be modified, please use {0} instead"
-msgstr "文件型別不可修改，請使用 {0}"
+msgstr "文件類型不可修改，請使用 {0}"
 
 #: erpnext/templates/pages/search_help.py:22
 msgid "Docs Search"
@@ -19137,12 +19137,12 @@ msgstr "單據搜尋"
 #: frappe/email/doctype/document_follow/document_follow.json
 #: frappe/public/js/frappe/widgets/widget_dialog.js:682
 msgid "Doctype"
-msgstr "單據型別"
+msgstr "單據類型"
 
 #: frappe/core/doctype/doctype/doctype.py:1066
 #, python-brace-format
 msgid "Doctype name is limited to {0} characters ({1})"
-msgstr "文件型別名稱長度限制為 {0} 字元（當前：{1}）"
+msgstr "文件類型名稱長度限制為 {0} 字元（當前：{1}）"
 
 #: frappe/public/js/frappe/list/bulk_operations.js:3
 msgid "Doctype required"
@@ -19184,17 +19184,17 @@ msgstr "單據關聯"
 #: frappe/core/doctype/doctype/doctype.py:1255
 #, python-brace-format
 msgid "Document Links Row #{0}: Could not find field {1} in {2} DocType"
-msgstr "文件連結第 #{0} 行：在 {2} 文件型別中未找到欄位 {1}"
+msgstr "文件連結第 #{0} 行：在 {2} 文件類型中未找到欄位 {1}"
 
 #: frappe/core/doctype/doctype/doctype.py:1275
 #, python-brace-format
 msgid "Document Links Row #{0}: Invalid doctype or fieldname."
-msgstr "文件連結第 #{0} 行：無效的文件型別或欄位名"
+msgstr "文件連結第 #{0} 行：無效的文件類型或欄位名"
 
 #: frappe/core/doctype/doctype/doctype.py:1238
 #, python-brace-format
 msgid "Document Links Row #{0}: Parent DocType is mandatory for internal links"
-msgstr "文件連結第 #{0} 行：內部連結必須指定父文件型別"
+msgstr "文件連結第 #{0} 行：內部連結必須指定父文件類型"
 
 #: frappe/core/doctype/doctype/doctype.py:1244
 #, python-brace-format
@@ -19309,48 +19309,48 @@ msgstr "文件標題"
 #: frappe/website/doctype/personal_data_deletion_step/personal_data_deletion_step.json
 #: frappe/workflow/doctype/workflow/workflow.json
 msgid "Document Type"
-msgstr "單據型別"
+msgstr "單據類型"
 
 #: erpnext/accounts/doctype/subscription_invoice/subscription_invoice.json
 msgid "Document Type "
-msgstr "文件型別 "
+msgstr "文件類型 "
 
 #: erpnext/accounts/doctype/accounting_dimension/accounting_dimension.py:66
 msgid "Document Type already used as a dimension"
-msgstr "文件型別已作為維度使用"
+msgstr "文件類型已作為維度使用"
 
 #: frappe/desk/doctype/number_card/number_card.py:63
 msgid "Document Type and Function are required to create a number card"
-msgstr "建立數字卡片需指定文件型別和功能"
+msgstr "建立數字卡片需指定文件類型和功能"
 
 #: frappe/permissions.py:158
 msgid "Document Type is not importable"
-msgstr "憑證型別不可匯入"
+msgstr "憑證類型不可匯入"
 
 #: frappe/permissions.py:154
 msgid "Document Type is not submittable"
-msgstr "單據型別不可提交"
+msgstr "單據類型不可提交"
 
 #: frappe/automation/doctype/milestone_tracker/milestone_tracker.json
 msgid "Document Type to Track"
-msgstr "要跟蹤的單據型別"
+msgstr "要跟蹤的單據類型"
 
 #: frappe/desk/doctype/global_search_settings/global_search_settings.py:42
 #, python-brace-format
 msgid "Document Type {0} has been repeated."
-msgstr "文件型別 {0} 已重複"
+msgstr "文件類型 {0} 已重複"
 
 #: frappe/core/doctype/user_type/user_type.json
 msgid "Document Types"
-msgstr "單據型別"
+msgstr "單據類型"
 
 #: frappe/core/doctype/user_type/user_type.json
 msgid "Document Types (Select Permissions Only)"
-msgstr "文件型別（僅選擇許可權）"
+msgstr "文件類型（僅選擇許可權）"
 
 #: frappe/core/doctype/user_type/user_type.json
 msgid "Document Types and Permissions"
-msgstr "單據型別與許可權"
+msgstr "單據類型與許可權"
 
 #: frappe/core/doctype/submission_queue/submission_queue.py:163
 #: frappe/model/document.py:2095
@@ -19397,7 +19397,7 @@ msgstr "文件重新命名（從 {0} 到 {1}）已加入佇列"
 
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.py:403
 msgid "Document type is required to create a dashboard chart"
-msgstr "建立資料面板圖表需要單據型別"
+msgstr "建立資料面板圖表需要單據類型"
 
 #: frappe/core/doctype/deleted_document/deleted_document.py:46
 #, python-brace-format
@@ -19765,7 +19765,7 @@ msgstr "催款級別"
 #: erpnext/accounts/doctype/dunning_type/dunning_type.json
 #: erpnext/workspace_sidebar/banking.json
 msgid "Dunning Type"
-msgstr "催款型別"
+msgstr "催款類型"
 
 #: frappe/public/js/frappe/form/grid_row_form.js:56
 #: frappe/public/js/frappe/form/toolbar.js:440
@@ -20085,12 +20085,12 @@ msgstr "編輯自定義HTML"
 
 #: frappe/public/js/frappe/form/toolbar.js:664
 msgid "Edit DocType"
-msgstr "修改單據型別"
+msgstr "修改單據類型"
 
 #: frappe/public/js/frappe/list/list_view.js:2032
 msgctxt "Button in list view menu"
 msgid "Edit DocType"
-msgstr "修改單據型別"
+msgstr "修改單據類型"
 
 #: frappe/printing/page/print_format_builder_beta/print_format_builder_beta.js:42
 #: frappe/workflow/page/workflow_builder/workflow_builder.js:42
@@ -20217,7 +20217,7 @@ msgstr "編輯行"
 #: frappe/public/js/form_builder/components/Field.vue:252
 #, python-brace-format
 msgid "Edit the {0} Doctype"
-msgstr "編輯 {0} 文件型別"
+msgstr "編輯 {0} 文件類型"
 
 #: frappe/printing/page/print_format_builder/print_format_builder.js:723
 msgid "Edit to add content"
@@ -20279,7 +20279,7 @@ msgstr "必須選擇'銷售'或'採購'"
 #: erpnext/public/js/bom_configurator/bom_configurator.bundle.js:298
 #: erpnext/public/js/bom_configurator/bom_configurator.bundle.js:449
 msgid "Either Workstation or Workstation Type is mandatory"
-msgstr "必須填寫工作中心或工作中心型別"
+msgstr "必須填寫工作中心或工作中心類型"
 
 #: frappe/rate_limiter.py:152
 msgid "Either key or IP flag is required."
@@ -20833,7 +20833,7 @@ msgstr "啟用地址自動補全功能"
 #: frappe/automation/doctype/auto_repeat/auto_repeat.py:123
 #, python-brace-format
 msgid "Enable Allow Auto Repeat for the doctype {0} in Customize Form"
-msgstr "在表單自定義中為文件型別{0}啟用自動重複功能"
+msgstr "在表單自定義中為文件類型{0}啟用自動重複功能"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1728
 msgid "Enable Allow Partial Reservation in the Stock Settings to reserve partial stock."
@@ -21265,7 +21265,7 @@ msgstr "輸入員工姓和名，全稱將自動更新。交易中將使用全稱
 
 #: frappe/custom/doctype/customize_form/customize_form.json
 msgid "Enter Form Type"
-msgstr "單據型別"
+msgstr "單據類型"
 
 #: erpnext/public/js/utils/serial_no_batch_selector.js:212
 msgid "Enter Manually"
@@ -21429,11 +21429,11 @@ msgstr "實體名稱"
 
 #: frappe/contacts/report/addresses_and_contacts/addresses_and_contacts.js:9
 msgid "Entity Type"
-msgstr "實體型別"
+msgstr "實體類型"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.json
 msgid "Entry Type"
-msgstr "憑證型別"
+msgstr "憑證類型"
 
 #: frappe/public/js/frappe/list/base_list.js:1318
 #: frappe/public/js/frappe/ui/filters/filter.js:16
@@ -21700,7 +21700,7 @@ msgstr "事件已與Google日曆同步。"
 #: frappe/core/doctype/recorder/recorder.json
 #: frappe/desk/doctype/event/event.json
 msgid "Event Type"
-msgstr "事件型別"
+msgstr "事件類型"
 
 #: frappe/public/js/frappe/ui/notifications/notifications.js:72
 msgid "Events"
@@ -21895,7 +21895,7 @@ msgstr "Excise頁碼"
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.json
 msgid "Excluded DocTypes"
-msgstr "不包括單據型別"
+msgstr "不包括單據類型"
 
 #: frappe/desk/doctype/system_console/system_console.js:17
 #: frappe/desk/doctype/system_console/system_console.js:22
@@ -22301,7 +22301,7 @@ msgstr "匯出報告：{0}"
 
 #: frappe/public/js/frappe/data_import/data_exporter.js:26
 msgid "Export Type"
-msgstr "匯出型別"
+msgstr "匯出類型"
 
 #: frappe/public/js/frappe/views/reports/report_view.js:1742
 msgid "Export all matching rows?"
@@ -22544,7 +22544,7 @@ msgstr "條件評估失敗：{}"
 
 #: frappe/types/exporter.py:211
 msgid "Failed to export python type hints"
-msgstr "匯出Python型別提示失敗"
+msgstr "匯出Python類型提示失敗"
 
 #: frappe/core/doctype/document_naming_settings/document_naming_settings.py:249
 msgid "Failed to generate names from the series"
@@ -22567,7 +22567,7 @@ msgstr "無法獲取方法{0}（引數{1}）"
 #: frappe/model/virtual_doctype.py:63
 #, python-brace-format
 msgid "Failed to import virtual doctype {}, is controller file present?"
-msgstr "匯入虛擬文件型別{}失敗，控制器檔案是否存在？"
+msgstr "匯入虛擬文件類型{}失敗，控制器檔案是否存在？"
 
 #: erpnext/setup/setup_wizard/setup_wizard.py:17
 #: erpnext/setup/setup_wizard/setup_wizard.py:18
@@ -22858,7 +22858,7 @@ msgstr "欄位模板"
 #: frappe/custom/doctype/custom_field/custom_field.json
 #: frappe/templates/form_grid/fields.html:40
 msgid "Field Type"
-msgstr "欄位型別"
+msgstr "欄位類型"
 
 #: erpnext/accounts/doctype/bank_transaction_mapping/bank_transaction_mapping.json
 msgid "Field in Bank Transaction"
@@ -22866,7 +22866,7 @@ msgstr "銀行交易流水欄位"
 
 #: frappe/desk/reportview.py:208
 msgid "Field not permitted in query"
-msgstr "查詢過濾條件欄位無效(js呼叫db.get_value, db.get_list過濾條件不支援字表欄位，db.get_list支援子單據查詢，需新增parent_doctype:主單據型別引數用於許可權檢查)"
+msgstr "查詢過濾條件欄位無效(js呼叫db.get_value, db.get_list過濾條件不支援字表欄位，db.get_list支援子單據查詢，需新增parent_doctype:主單據類型引數用於許可權檢查)"
 
 #: frappe/workflow/doctype/workflow/workflow.json
 msgid "Field that represents the Workflow State of the transaction (if field is not present, a new hidden Custom Field will be created)"
@@ -22879,7 +22879,7 @@ msgstr "待追蹤欄位"
 #: frappe/custom/doctype/property_setter/property_setter.py:52
 #, python-brace-format
 msgid "Field type cannot be changed for {0}"
-msgstr "{0}不能更改欄位型別"
+msgstr "{0}不能更改欄位類型"
 
 #: frappe/database/database.py:918
 #, python-brace-format
@@ -22889,12 +22889,12 @@ msgstr "欄位{0}在{1}中不存在"
 #: frappe/desk/form/meta.py:187
 #, python-brace-format
 msgid "Field {0} is referring to non-existing doctype {1}."
-msgstr "欄位{0}引用了不存在的文件型別{1}。"
+msgstr "欄位{0}引用了不存在的文件類型{1}。"
 
 #: frappe/core/doctype/doctype/doctype.py:1712
 #, python-brace-format
 msgid "Field {0} must be a virtual field to support virtual doctype."
-msgstr "欄位{0}必須為虛擬欄位以支援虛擬文件型別。"
+msgstr "欄位{0}必須為虛擬欄位以支援虛擬文件類型。"
 
 #: frappe/public/js/frappe/form/form.js:1852
 #, python-brace-format
@@ -22939,7 +22939,7 @@ msgstr "必須為自定義欄位設定設定欄位名"
 
 #: frappe/custom/doctype/custom_field/custom_field.js:107
 msgid "Fieldname which will be the DocType for this link field."
-msgstr "欄位名將作為這個單據型別的連結欄位。"
+msgstr "欄位名將作為這個單據類型的連結欄位。"
 
 #: frappe/public/js/form_builder/store.js:175
 #, python-brace-format
@@ -23006,17 +23006,17 @@ msgstr "欄位將僅在建立時複製。"
 #: frappe/website/doctype/web_form_list_column/web_form_list_column.json
 #: frappe/website/doctype/web_template_field/web_template_field.json
 msgid "Fieldtype"
-msgstr "欄位型別"
+msgstr "欄位類型"
 
 #: frappe/custom/doctype/custom_field/custom_field.py:199
 #, python-brace-format
 msgid "Fieldtype cannot be changed from {0} to {1}"
-msgstr "欄位型別不能從{0}更改為{1}"
+msgstr "欄位類型不能從{0}更改為{1}"
 
 #: frappe/custom/doctype/customize_form/customize_form.py:598
 #, python-brace-format
 msgid "Fieldtype cannot be changed from {0} to {1} in row {2}"
-msgstr "第{2}行中的欄位型別不能從{0}更改為{1}"
+msgstr "第{2}行中的欄位類型不能從{0}更改為{1}"
 
 #: frappe/core/doctype/file/file.json
 #: frappe/desk/doctype/form_tour/form_tour.json
@@ -23026,7 +23026,7 @@ msgstr "檔案"
 #: frappe/public/js/frappe/file_uploader/FileUploader.vue:499
 #, python-brace-format
 msgid "File \"{0}\" was skipped because of invalid file type"
-msgstr "由於檔案型別無效，檔案“{0}”被跳過"
+msgstr "由於檔案類型無效，檔案“{0}”被跳過"
 
 #: frappe/core/doctype/file/utils.py:128
 #, python-brace-format
@@ -23058,7 +23058,7 @@ msgstr "檔案儲存"
 #: frappe/core/doctype/file/file.json
 #: frappe/public/js/frappe/data_import/data_exporter.js:19
 msgid "File Type"
-msgstr "檔案型別"
+msgstr "檔案類型"
 
 #: frappe/core/doctype/file/file.json
 msgid "File URL"
@@ -23098,7 +23098,7 @@ msgstr "檔案太大"
 #: frappe/core/doctype/file/file.py:469
 #, python-brace-format
 msgid "File type of {0} is not allowed"
-msgstr "不允許{0}檔案型別"
+msgstr "不允許{0}檔案類型"
 
 #: frappe/public/js/frappe/file_uploader/FileUploader.vue:636
 msgid "File upload failed."
@@ -23904,7 +23904,7 @@ msgstr "頁尾\"技術支援\"資訊"
 
 #: frappe/printing/doctype/letter_head/letter_head.json
 msgid "Footer Based On"
-msgstr "表尾型別"
+msgstr "表尾類型"
 
 #: frappe/email/doctype/email_account/email_account.json
 msgid "Footer Content"
@@ -23978,11 +23978,11 @@ msgstr "公司"
 
 #: frappe/core/doctype/permission_log/permission_log.json
 msgid "For DocType"
-msgstr "針對文件型別"
+msgstr "針對文件類型"
 
 #: frappe/custom/doctype/property_setter/property_setter.json
 msgid "For DocType Link / DocType Action"
-msgstr "針對文件型別連結/操作"
+msgstr "針對文件類型連結/操作"
 
 #: frappe/core/doctype/permission_log/permission_log.json
 msgid "For Document"
@@ -23990,7 +23990,7 @@ msgstr "針對文件"
 
 #: frappe/core/doctype/user_permission/user_permission_list.js:155
 msgid "For Document Type"
-msgstr "單據型別"
+msgstr "單據類型"
 
 #: frappe/public/js/frappe/widgets/widget_dialog.js:566
 #, python-brace-format
@@ -24577,11 +24577,11 @@ msgstr "源送貨單"
 
 #: erpnext/bulk_transaction/doctype/bulk_transaction_log_detail/bulk_transaction_log_detail.json
 msgid "From Doctype"
-msgstr "來源單據型別"
+msgstr "來源單據類型"
 
 #: frappe/public/js/frappe/views/reports/query_report.js:1998
 msgid "From Document Type"
-msgstr "單據型別"
+msgstr "單據類型"
 
 #: erpnext/selling/report/payment_terms_status_for_sales_order/payment_terms_status_for_sales_order.js:78
 msgid "From Due Date"
@@ -24709,7 +24709,7 @@ msgstr "源單據編號"
 #: erpnext/stock/report/reserved_stock/reserved_stock.js:92
 #: erpnext/stock/report/reserved_stock/reserved_stock.py:158
 msgid "From Voucher Type"
-msgstr "源單據型別"
+msgstr "源單據類型"
 
 #: erpnext/accounts/doctype/purchase_invoice_item/purchase_invoice_item.json
 #: erpnext/buying/doctype/purchase_order_item/purchase_order_item.json
@@ -24749,7 +24749,7 @@ msgstr "已凍結？"
 
 #: erpnext/setup/doctype/vehicle/vehicle.json
 msgid "Fuel Type"
-msgstr "燃料型別"
+msgstr "燃料類型"
 
 #: erpnext/setup/doctype/vehicle/vehicle.json
 msgid "Fuel UOM"
@@ -25421,11 +25421,11 @@ msgstr "全域性預設值"
 
 #: frappe/desk/doctype/global_search_doctype/global_search_doctype.json
 msgid "Global Search DocType"
-msgstr "全域性搜尋單據型別"
+msgstr "全域性搜尋單據類型"
 
 #: frappe/desk/doctype/global_search_settings/global_search_settings.js:99
 msgid "Global Search Document Types Reset."
-msgstr "全域性搜尋單據型別重置"
+msgstr "全域性搜尋單據類型重置"
 
 #: frappe/desk/doctype/global_search_settings/global_search_settings.json
 msgid "Global Search Settings"
@@ -25768,7 +25768,7 @@ msgstr "付佣金"
 
 #: frappe/integrations/doctype/oauth_client/oauth_client.json
 msgid "Grant Type"
-msgstr "授權型別"
+msgstr "授權類型"
 
 #: frappe/public/js/frappe/form/dashboard.js:34
 #: frappe/public/js/frappe/form/templates/form_dashboard.html:10
@@ -25897,7 +25897,7 @@ msgstr "按供應商分組"
 
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.json
 msgid "Group By Type"
-msgstr "分組統計型別"
+msgstr "分組統計類型"
 
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.py:414
 msgid "Group By field is required to create a dashboard chart"
@@ -25967,7 +25967,7 @@ msgstr "合併相同物料"
 
 #: frappe/core/workspace/build/build.json
 msgid "Group your custom doctypes under modules"
-msgstr "將自定義單據型別按模組分類"
+msgstr "將自定義單據類型按模組分類"
 
 #: frappe/public/js/frappe/ui/group_by/group_by.js:428
 #, python-brace-format
@@ -26280,7 +26280,7 @@ msgstr "頭"
 
 #: frappe/email/email_body.py:354
 msgid "Headers must be a dictionary"
-msgstr "請求頭必須為字典型別"
+msgstr "請求頭必須為字典類型"
 
 #: frappe/core/doctype/docfield/docfield.json
 #: frappe/custom/doctype/custom_field/custom_field.json
@@ -26505,7 +26505,7 @@ msgstr "隱藏貨幣符號"
 
 #: frappe/desk/doctype/workspace/workspace.json
 msgid "Hide Custom DocTypes and Reports"
-msgstr "隱藏自定義單據型別和報表"
+msgstr "隱藏自定義單據類型和報表"
 
 #: frappe/core/doctype/docfield/docfield.json
 #: frappe/custom/doctype/custom_field/custom_field.json
@@ -26635,7 +26635,7 @@ msgstr "凍結髮票"
 
 #: erpnext/buying/doctype/supplier/supplier.json
 msgid "Hold Type"
-msgstr "臨時凍結型別"
+msgstr "臨時凍結類型"
 
 #: erpnext/setup/doctype/holiday/holiday.json
 msgid "Holiday"
@@ -26921,7 +26921,7 @@ msgstr "圖示樣式"
 
 #: frappe/desk/doctype/desktop_icon/desktop_icon.json
 msgid "Icon Type"
-msgstr "圖示型別"
+msgstr "圖示類型"
 
 #: frappe/desk/page/desktop/desktop.js:1157
 msgid "Icon is not correctly configured please check the workspace sidebar to it"
@@ -27022,7 +27022,7 @@ msgstr "若勾選，執行工作流操作前將需要確認。"
 
 #: frappe/workflow/doctype/workflow/workflow.json
 msgid "If checked, all other workflows become inactive."
-msgstr "如果勾選，本單據型別其他工作流將變為失效狀態。"
+msgstr "如果勾選，本單據類型其他工作流將變為失效狀態。"
 
 #: frappe/printing/doctype/print_format/print_format.json
 msgid "If checked, negative numeric values of Currency, Quantity or Count would be shown as positive"
@@ -27249,7 +27249,7 @@ msgstr "若所選定價規則針對'費率'設定，其將覆蓋價格表。定�
 
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.json
 msgid "If set, only user with these roles can access this chart. If not set, DocType or Report permissions will be used."
-msgstr "如勾選則僅限分派了這些角色的使用者可看到本圖表，否則由單據型別或報表許可權控制圖表是否顯示"
+msgstr "如勾選則僅限分派了這些角色的使用者可看到本圖表，否則由單據類型或報表許可權控制圖表是否顯示"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
 msgid "If set, the system does not use the user's Email or the standard outgoing Email account for sending request for quotations."
@@ -27489,7 +27489,7 @@ msgstr "忽略使用者時間重疊"
 
 #: erpnext/accounts/doctype/repost_payment_ledger/repost_payment_ledger.json
 msgid "Ignore Voucher Type filter and Select Vouchers Manually"
-msgstr "忽略憑證型別，手動選擇憑證"
+msgstr "忽略憑證類型，手動選擇憑證"
 
 #: erpnext/projects/doctype/projects_settings/projects_settings.json
 msgid "Ignore Workstation Time Overlap"
@@ -27567,7 +27567,7 @@ msgstr "影象欄位必須是有效的欄位名"
 
 #: frappe/core/doctype/doctype/doctype.py:1566
 msgid "Image field must be of type Attach Image"
-msgstr "影象欄位的型別必須為附著影象"
+msgstr "影象欄位的類型必須為附著影象"
 
 #: frappe/core/doctype/file/utils.py:136
 #, python-brace-format
@@ -27703,7 +27703,7 @@ msgstr "匯入供應商發票"
 
 #: frappe/core/doctype/data_import/data_import.json
 msgid "Import Type"
-msgstr "匯入型別"
+msgstr "匯入類型"
 
 #: erpnext/public/js/utils/serial_no_batch_selector.js:228
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.js:84
@@ -28256,7 +28256,7 @@ msgstr "檢測到不相容設定"
 
 #: frappe/model/virtual_doctype.py:79 frappe/model/virtual_doctype.py:92
 msgid "Incomplete Virtual Doctype Implementation"
-msgstr "虛擬文件型別實現不完整"
+msgstr "虛擬文件類型實現不完整"
 
 #: frappe/auth.py:263
 msgid "Incomplete login details"
@@ -28293,7 +28293,7 @@ msgstr "發票錯誤"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:362
 msgid "Incorrect Payment Type"
-msgstr "付款型別錯誤"
+msgstr "付款類型錯誤"
 
 #: erpnext/stock/doctype/landed_cost_voucher/landed_cost_voucher.py:114
 msgid "Incorrect Reference Document (Purchase Receipt Item)"
@@ -28317,7 +28317,7 @@ msgstr "異常物料憑證結餘金額"
 
 #: erpnext/stock/serial_batch_bundle.py:175
 msgid "Incorrect Type of Transaction"
-msgstr "交易型別錯誤"
+msgstr "交易類型錯誤"
 
 #: frappe/utils/csvutils.py:235
 msgid "Incorrect URL"
@@ -28471,7 +28471,7 @@ msgstr "行業"
 
 #: erpnext/selling/doctype/industry_type/industry_type.json
 msgid "Industry Type"
-msgstr "行業型別"
+msgstr "行業類型"
 
 #: frappe/core/doctype/comment/comment.json
 #: frappe/core/doctype/docfield/docfield.json
@@ -28589,7 +28589,7 @@ msgstr "質檢單提交"
 #: erpnext/manufacturing/report/quality_inspection_summary/quality_inspection_summary.py:95
 #: erpnext/stock/doctype/quality_inspection/quality_inspection.json
 msgid "Inspection Type"
-msgstr "檢驗型別"
+msgstr "檢驗類型"
 
 #: frappe/public/js/frappe/ui/toolbar/search_utils.js:685
 #: frappe/public/js/frappe/ui/toolbar/search_utils.js:686
@@ -29038,16 +29038,16 @@ msgstr "無效折扣"
 
 #: frappe/www/list.py:30
 msgid "Invalid DocType"
-msgstr "文件型別無效"
+msgstr "文件類型無效"
 
 #: frappe/query_builder/builder.py:71
 #, python-brace-format
 msgid "Invalid DocType: {0}"
-msgstr "無效文件型別：{0}"
+msgstr "無效文件類型：{0}"
 
 #: frappe/email/doctype/email_group/email_group.py:51
 msgid "Invalid Doctype"
-msgstr "無效文件型別"
+msgstr "無效文件類型"
 
 #: erpnext/stock/doctype/landed_cost_voucher/landed_cost_voucher.py:130
 msgid "Invalid Document"
@@ -29055,7 +29055,7 @@ msgstr "無效單據"
 
 #: erpnext/support/doctype/service_level_agreement/service_level_agreement.py:200
 msgid "Invalid Document Type"
-msgstr "無效單據型別"
+msgstr "無效單據類型"
 
 #: frappe/templates/includes/login/login.js:66
 #: frappe/templates/includes/login/login.js:83
@@ -29079,7 +29079,7 @@ msgstr "無效篩選器"
 #: frappe/public/js/form_builder/store.js:221
 #, python-brace-format
 msgid "Invalid Filter Format for field {0} of type {1}. Try using filter icon on the field to set it correctly"
-msgstr "型別 {1} 的欄位 {0} 連結欄位篩選條件無效，請點選欄位右上角漏斗過濾圖示在彈窗中設定過濾條件"
+msgstr "類型 {1} 的欄位 {0} 連結欄位篩選條件無效，請點選欄位右上角漏斗過濾圖示在彈窗中設定過濾條件"
 
 #: frappe/utils/dashboard.py:61
 msgid "Invalid Filter Value"
@@ -29318,7 +29318,7 @@ msgstr "引數格式無效：{0}。僅允許帶引號的字串字面量或簡單
 #: frappe/database/query.py:2352
 #, python-brace-format
 msgid "Invalid argument type: {0}. Only strings, numbers, dicts, and None are allowed."
-msgstr "無效的引數型別：{0}。僅允許字串、數字、字典和 None。"
+msgstr "無效的引數類型：{0}。僅允許字串、數字、字典和 None。"
 
 #: frappe/database/query.py:860
 #, python-brace-format
@@ -29336,7 +29336,7 @@ msgstr "無效的條件表示式"
 #: frappe/database/query.py:761
 #, python-brace-format
 msgid "Invalid condition type in nested filters: {0}"
-msgstr "巢狀篩選器中條件型別無效：{0}"
+msgstr "巢狀篩選器中條件類型無效：{0}"
 
 #: frappe/database/query.py:1359
 #, python-brace-format
@@ -29380,7 +29380,7 @@ msgstr "欄位名稱{0}無效"
 #: frappe/database/query.py:1186
 #, python-brace-format
 msgid "Invalid field type: {0}"
-msgstr "欄位型別無效：{0}"
+msgstr "欄位類型無效：{0}"
 
 #: frappe/core/doctype/doctype/doctype.py:1129
 #, python-brace-format
@@ -29410,7 +29410,7 @@ msgstr "無效過濾器：{0}"
 #: frappe/database/query.py:2272
 #, python-brace-format
 msgid "Invalid function argument type: {0}. Only strings, numbers, lists, and None are allowed."
-msgstr "函式引數型別無效：{0}。僅允許字串、數字、列表和None。"
+msgstr "函式引數類型無效：{0}。僅允許字串、數字、列表和None。"
 
 #: frappe/core/api/user_invitation.py:17
 msgid "Invalid input"
@@ -29429,7 +29429,7 @@ msgstr "無效的流失原因{0}，請建立新的流失原因"
 
 #: frappe/model/naming.py:503
 msgid "Invalid name type (integer) for varchar name column"
-msgstr "varchar名稱列使用了整型名稱型別"
+msgstr "varchar名稱列使用了整型名稱類型"
 
 #: erpnext/stock/doctype/item/item.py:460
 #, python-brace-format
@@ -29670,7 +29670,7 @@ msgstr "應收帳款融資(發票貼現)"
 
 #: erpnext/accounts/doctype/pos_settings/pos_settings.py:56
 msgid "Invoice Document Type Selection Error"
-msgstr "發票單據型別選擇錯誤"
+msgstr "發票單據類型選擇錯誤"
 
 #: erpnext/accounts/report/accounts_receivable/accounts_receivable.py:1218
 msgid "Invoice Grand Total"
@@ -29723,11 +29723,11 @@ msgstr "發票狀態"
 #: erpnext/accounts/doctype/process_payment_reconciliation_log_allocations/process_payment_reconciliation_log_allocations.json
 #: erpnext/accounts/report/deferred_revenue_and_expense/deferred_revenue_and_expense.js:85
 msgid "Invoice Type"
-msgstr "發票型別"
+msgstr "發票類型"
 
 #: erpnext/accounts/doctype/pos_settings/pos_settings.json
 msgid "Invoice Type Created via POS Screen"
-msgstr "透過POS介面建立的發票型別"
+msgstr "透過POS介面建立的發票類型"
 
 #: erpnext/projects/doctype/timesheet/timesheet.py:420
 msgid "Invoice already created for all billing hours"
@@ -30348,7 +30348,7 @@ msgstr "問題摘要"
 #: erpnext/support/workspace/support/support.json
 #: erpnext/workspace_sidebar/support.json
 msgid "Issue Type"
-msgstr "問題型別"
+msgstr "問題類型"
 
 #: erpnext/accounts/doctype/share_balance/share_balance.json
 #: erpnext/stock/doctype/material_request/material_request.json
@@ -31112,7 +31112,7 @@ msgstr "物料稅率"
 #: erpnext/accounts/doctype/item_tax_template/item_tax_template.py:68
 #, python-brace-format
 msgid "Item Tax Row {0} must have account of type Tax or Income or Expense or Chargeable"
-msgstr "物料稅項行{0}對應的科目其型別須為稅項，收入或費用。"
+msgstr "物料稅項行{0}對應的科目其類型須為稅項，收入或費用。"
 
 #: erpnext/accounts/doctype/item_tax_template/item_tax_template.py:55
 #, python-brace-format
@@ -31145,7 +31145,7 @@ msgstr "成品"
 
 #: frappe/core/doctype/navbar_item/navbar_item.json
 msgid "Item Type"
-msgstr "專案型別"
+msgstr "專案類型"
 
 #: erpnext/stock/doctype/item_variant/item_variant.json
 #: erpnext/stock/report/item_where_used/item_where_used.py:385
@@ -31805,7 +31805,7 @@ msgstr "日記帳憑證模板科目"
 
 #: erpnext/accounts/doctype/journal_entry_template/journal_entry_template.json
 msgid "Journal Entry Type"
-msgstr "日記帳分錄型別"
+msgstr "日記帳分錄類型"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:562
 msgid "Journal Entry for Asset scrapping cannot be cancelled. Please restore the Asset."
@@ -31817,7 +31817,7 @@ msgstr "報廢記帳日記帳憑證"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:354
 msgid "Journal Entry type should be set as Depreciation Entry for asset depreciation"
-msgstr "資產折舊的日記帳型別應設為折舊分錄"
+msgstr "資產折舊的日記帳類型應設為折舊分錄"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:732
 #, python-brace-format
@@ -32186,7 +32186,7 @@ msgstr "標籤幫助"
 
 #: frappe/custom/doctype/customize_form_field/customize_form_field.json
 msgid "Label and Type"
-msgstr "標籤和型別"
+msgstr "標籤和類型"
 
 #: frappe/custom/doctype/custom_field/custom_field.py:151
 msgid "Label is mandatory"
@@ -32597,7 +32597,7 @@ msgstr "交期（天）"
 
 #: erpnext/crm/doctype/lead/lead.json
 msgid "Lead Type"
-msgstr "線索型別"
+msgstr "線索類型"
 
 #: erpnext/crm/doctype/lead/lead.py:545
 #, python-brace-format
@@ -32812,7 +32812,7 @@ msgstr "列印表頭"
 
 #: frappe/printing/doctype/letter_head/letter_head.json
 msgid "Letter Head Based On"
-msgstr "表頭型別"
+msgstr "表頭類型"
 
 #: frappe/printing/doctype/letter_head/letter_head.json
 msgid "Letter Head Image"
@@ -32898,7 +32898,7 @@ msgstr "車牌"
 
 #: frappe/core/doctype/package/package.json
 msgid "License Type"
-msgstr "軟體許可證型別"
+msgstr "軟體許可證類型"
 
 #: frappe/core/doctype/user/user.json
 msgid "Light"
@@ -33011,11 +33011,11 @@ msgstr "連結詳情"
 #: frappe/core/doctype/communication_link/communication_link.json
 #: frappe/core/doctype/doctype_link/doctype_link.json
 msgid "Link DocType"
-msgstr "源單據型別"
+msgstr "源單據類型"
 
 #: frappe/core/doctype/dynamic_link/dynamic_link.json
 msgid "Link Document Type"
-msgstr "源單據型別"
+msgstr "源單據類型"
 
 #: frappe/website/doctype/personal_data_deletion_request/personal_data_deletion_request.py:407
 #: frappe/workflow/doctype/workflow_action/workflow_action.py:205
@@ -33071,11 +33071,11 @@ msgstr "行內連結到"
 #: frappe/public/js/frappe/views/workspace/workspace.js:443
 #: frappe/public/js/frappe/widgets/widget_dialog.js:273
 msgid "Link Type"
-msgstr "連結型別"
+msgstr "連結類型"
 
 #: frappe/public/js/frappe/widgets/widget_dialog.js:359
 msgid "Link Type in Row"
-msgstr "行內連結型別"
+msgstr "行內連結類型"
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.js:15
 msgid "Link a new bank account"
@@ -33363,7 +33363,7 @@ msgstr "日誌資料"
 
 #: frappe/core/doctype/logs_to_clear/logs_to_clear.json
 msgid "Log DocType"
-msgstr "日誌單據型別"
+msgstr "日誌單據類型"
 
 #: erpnext/bulk_transaction/doctype/bulk_transaction_log/bulk_transaction_log.json
 msgid "Log Entries"
@@ -33713,7 +33713,7 @@ msgstr "積分等級"
 
 #: erpnext/accounts/doctype/loyalty_program/loyalty_program.json
 msgid "Loyalty Program Type"
-msgstr "積分型別"
+msgstr "積分類型"
 
 #: frappe/public/js/frappe/utils/number_systems.js:13
 msgctxt "Number system"
@@ -33752,7 +33752,7 @@ msgstr "工站/機臺"
 
 #: erpnext/public/js/plant_floor_visual/visual_plant.js:70
 msgid "Machine Type"
-msgstr "裝置型別"
+msgstr "裝置類型"
 
 #: erpnext/manufacturing/doctype/downtime_entry/downtime_entry.json
 msgid "Machine malfunction"
@@ -33919,7 +33919,7 @@ msgstr "保養時間"
 #: erpnext/assets/doctype/asset_maintenance_task/asset_maintenance_task.json
 #: erpnext/maintenance/doctype/maintenance_visit/maintenance_visit.json
 msgid "Maintenance Type"
-msgstr "保養型別"
+msgstr "保養類型"
 
 #: frappe/contacts/doctype/address/address.json
 #: frappe/contacts/doctype/contact/contact.json
@@ -34326,7 +34326,7 @@ msgstr "製造時間"
 
 #: erpnext/manufacturing/doctype/production_plan_sub_assembly_item/production_plan_sub_assembly_item.json
 msgid "Manufacturing Type"
-msgstr "生產型別"
+msgstr "生產類型"
 
 #: erpnext/assets/doctype/asset_maintenance/asset_maintenance.json
 #: erpnext/assets/doctype/asset_maintenance_log/asset_maintenance_log.json
@@ -34443,7 +34443,7 @@ msgstr "頂邊距"
 #: erpnext/stock/doctype/delivery_note_item/delivery_note_item.json
 #: erpnext/stock/doctype/purchase_receipt_item/purchase_receipt_item.json
 msgid "Margin Type"
-msgstr "上浮型別"
+msgstr "上浮類型"
 
 #: erpnext/accounts/report/profit_and_loss_statement/profit_and_loss_statement.js:33
 msgid "Margin View"
@@ -34673,7 +34673,7 @@ msgstr "物料需求中的計畫物料"
 #: erpnext/manufacturing/notification/material_request_receipt_notification/material_request_receipt_notification.html:1
 #: erpnext/stock/doctype/item_reorder/item_reorder.json
 msgid "Material Request Type"
-msgstr "物料需求型別"
+msgstr "物料需求類型"
 
 #: erpnext/selling/doctype/sales_order/sales_order.py:1851
 msgid "Material Request not created, as quantity for Raw Materials already available."
@@ -34880,7 +34880,7 @@ msgstr "每小時允許的最大註冊數"
 #: frappe/core/doctype/doctype/doctype.py:1397
 #, python-brace-format
 msgid "Max width for type Currency is 100px in row {0}"
-msgstr "行{0}中，貨幣型別的最大寬度是100畫素"
+msgstr "行{0}中，貨幣類型的最大寬度是100畫素"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.js:1056
 #: erpnext/manufacturing/doctype/work_order/work_order.js:1063
@@ -35067,7 +35067,7 @@ msgstr "只有組和組，葉節點和葉節點之間能合併"
 
 #: erpnext/accounts/doctype/account/account.py:635
 msgid "Merging is only possible if following properties are same in both records. Is Group, Root Type, Company and Account Currency"
-msgstr "合併要求兩條記錄的以下屬性相同：是否組、根型別、公司和帳戶貨幣"
+msgstr "合併要求兩條記錄的以下屬性相同：是否組、根類型、公司和帳戶貨幣"
 
 #: erpnext/accounts/doctype/ledger_merge/ledger_merge.js:16
 #, python-brace-format
@@ -35116,7 +35116,7 @@ msgstr "訊息已傳送"
 
 #: frappe/email/doctype/notification/notification.json
 msgid "Message Type"
-msgstr "訊息型別"
+msgstr "訊息類型"
 
 #: frappe/public/js/frappe/views/communication.js:1074
 msgid "Message clipped"
@@ -35522,7 +35522,7 @@ msgstr "公司缺少預設值"
 
 #: frappe/desk/form/meta.py:197
 msgid "Missing DocType"
-msgstr "缺失文件型別"
+msgstr "缺失文件類型"
 
 #: frappe/core/doctype/doctype/doctype.py:1584
 msgid "Missing Field"
@@ -36056,7 +36056,7 @@ msgstr "必須用'()'括起來幷包含'{0}'作為使用者/登入帳號的佔�
 #: frappe/core/doctype/doctype/doctype.json
 #: frappe/custom/doctype/customize_form/customize_form.json
 msgid "Must be of type \"Attach Image\""
-msgstr "型別必須為“新增圖片”"
+msgstr "類型必須為“新增圖片”"
 
 #: frappe/desk/query_report.py:265
 msgid "Must have report permission to access this report."
@@ -36161,7 +36161,7 @@ msgstr "新科目的名稱。注：請不要建立科目的客戶和供應商"
 
 #: frappe/custom/doctype/custom_field/custom_field.js:91
 msgid "Name of the Document Type (DocType) you want this field to be linked to. e.g. Customer"
-msgstr "此欄位連結到的單據型別，例如客戶"
+msgstr "此欄位連結到的單據類型，例如客戶"
 
 #: erpnext/accounts/doctype/monthly_distribution/monthly_distribution.json
 msgid "Name of the Monthly Distribution"
@@ -37479,7 +37479,7 @@ msgstr "無出錯資訊"
 
 #: frappe/public/js/frappe/views/kanban/kanban_view.js:420
 msgid "No fields found that can be used as a Kanban Column. Use the Customize Form to add a Custom Field of type \"Select\"."
-msgstr "找不到可用作看板列的欄位。使用“定製表單”新增“選擇”型別的自定義欄位。"
+msgstr "找不到可用作看板列的欄位。使用“定製表單”新增“選擇”類型的自定義欄位。"
 
 #: frappe/utils/file_manager.py:143
 msgid "No file attached"
@@ -38058,7 +38058,7 @@ msgstr "不允許為{0}建立會計維度"
 
 #: frappe/core/doctype/doctype/doctype.py:338
 msgid "Not allowed to create custom Virtual DocType."
-msgstr "不允許建立自定義虛擬文件型別。"
+msgstr "不允許建立自定義虛擬文件類型。"
 
 #: frappe/www/printview.py:169
 msgid "Not allowed to print cancelled documents"
@@ -38097,7 +38097,7 @@ msgstr "未在開發模式下"
 
 #: frappe/core/doctype/doctype/doctype.py:333
 msgid "Not in Developer Mode! Set in site_config.json or make 'Custom' DocType."
-msgstr "未開啟開發模式！請在site_config.json中設定或建立一個自定義單據型別"
+msgstr "未開啟開發模式！請在site_config.json中設定或建立一個自定義單據類型"
 
 #: erpnext/templates/form_grid/stock_entry_grid.html:26
 msgid "Not in Stock"
@@ -38148,7 +38148,7 @@ msgstr "備註："
 
 #: erpnext/manufacturing/doctype/bom_update_log/bom_update_log_list.js:21
 msgid "Note: Automatic log deletion only applies to logs of type <i>Update Cost</i>"
-msgstr "注：自動日誌刪除僅適用於<i>更新成本</i>型別的日誌"
+msgstr "注：自動日誌刪除僅適用於<i>更新成本</i>類型的日誌"
 
 #: frappe/public/js/frappe/utils/utils.js:782
 msgid "Note: Changing the Page Name will break previous URL to this page."
@@ -38966,7 +38966,7 @@ msgstr "資料欄位僅允許以下選項："
 #: erpnext/accounts/doctype/account/account.py:137
 #, python-brace-format
 msgid "Only Parent can be of type {0}"
-msgstr "只有上級可以是{0}型別"
+msgstr "只有上級可以是{0}類型"
 
 #: frappe/email/doctype/auto_email_report/auto_email_report.json
 msgid "Only Send Records Updated in Last X Hours"
@@ -39033,11 +39033,11 @@ msgstr "每個工單{1}僅能建立一個{0}條目"
 
 #: frappe/desk/reportview.py:371
 msgid "Only reports of type Report Builder can be deleted"
-msgstr "僅報表生成器型別的報告可刪除"
+msgstr "僅報表生成器類型的報告可刪除"
 
 #: frappe/desk/reportview.py:335
 msgid "Only reports of type Report Builder can be edited"
-msgstr "僅報表生成器型別的報告可編輯"
+msgstr "僅報表生成器類型的報告可編輯"
 
 #: erpnext/accounts/doctype/pos_profile/pos_profile.json
 msgid "Only show Customer of these Customer Groups"
@@ -39053,7 +39053,7 @@ msgstr "只允許從“定製表單”定製標準DocType。"
 
 #: frappe/model/delete_doc.py:284
 msgid "Only the Administrator can delete a standard DocType."
-msgstr "僅管理員可刪除標準文件型別。"
+msgstr "僅管理員可刪除標準文件類型。"
 
 #: frappe/desk/form/assign_to.py:207
 msgid "Only the assignee can complete this to-do."
@@ -39678,7 +39678,7 @@ msgstr "按銷售階段彙總商機"
 #: erpnext/crm/report/opportunity_summary_by_sales_stage/opportunity_summary_by_sales_stage.py:48
 #: erpnext/crm/report/sales_pipeline_analytics/sales_pipeline_analytics.js:64
 msgid "Opportunity Type"
-msgstr "商機型別"
+msgstr "商機類型"
 
 #: erpnext/crm/doctype/opportunity/opportunity.json
 msgid "Opportunity Value"
@@ -39750,7 +39750,7 @@ msgstr "選項"
 
 #: frappe/core/doctype/doctype/doctype.py:1421
 msgid "Options 'Dynamic Link' type of field must point to another Link Field with options as 'DocType'"
-msgstr "選擇“動態連結”型別的欄位都必須指向另一個選項為'DocType“的連結欄位"
+msgstr "選擇“動態連結”類型的欄位都必須指向另一個選項為'DocType“的連結欄位"
 
 #: frappe/custom/doctype/custom_field/custom_field.json
 msgid "Options Help"
@@ -39772,7 +39772,7 @@ msgstr "設定預設值前必須先設定{0}的選項。"
 #: frappe/public/js/form_builder/store.js:182
 #, python-brace-format
 msgid "Options is required for field {0} of type {1}"
-msgstr "{1}型別欄位{0}必須設定選項"
+msgstr "{1}類型欄位{0}必須設定選項"
 
 #: frappe/model/base_document.py:1010
 #, python-brace-format
@@ -39850,7 +39850,7 @@ msgstr "訂單彙總"
 #: erpnext/selling/doctype/quotation/quotation.json
 #: erpnext/selling/doctype/sales_order/sales_order.json
 msgid "Order Type"
-msgstr "訂單型別"
+msgstr "訂單類型"
 
 #: erpnext/crm/report/campaign_efficiency/campaign_efficiency.py:24
 #: erpnext/crm/report/lead_owner_efficiency/lead_owner_efficiency.py:30
@@ -40814,11 +40814,11 @@ msgstr "付款金額不能大於總未付金額{0}"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.json
 msgid "Paid From Account Type"
-msgstr "付款方帳戶型別"
+msgstr "付款方帳戶類型"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.json
 msgid "Paid To Account Type"
-msgstr "收款方帳戶型別"
+msgstr "收款方帳戶類型"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:344
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1204
@@ -40917,7 +40917,7 @@ msgstr "上級物料名"
 
 #: frappe/core/doctype/doctype_link/doctype_link.json
 msgid "Parent DocType"
-msgstr "父單據型別"
+msgstr "父單據類型"
 
 #: erpnext/accounts/doctype/process_payment_reconciliation_log/process_payment_reconciliation_log.json
 msgid "Parent Document"
@@ -40926,11 +40926,11 @@ msgstr "上級單據"
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.json
 #: frappe/desk/doctype/number_card/number_card.json
 msgid "Parent Document Type"
-msgstr "父文件型別"
+msgstr "父文件類型"
 
 #: frappe/desk/doctype/number_card/number_card.py:69
 msgid "Parent Document Type is required to create a number card"
-msgstr "建立數字卡片需要父文件型別"
+msgstr "建立數字卡片需要父文件類型"
 
 #: frappe/desk/doctype/form_tour_step/form_tour_step.json
 msgid "Parent Element Selector"
@@ -41035,7 +41035,7 @@ msgstr "父倉庫"
 
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.py:410
 msgid "Parent document type is required to create a dashboard chart"
-msgstr "建立儀表板圖表需要父文件型別"
+msgstr "建立儀表板圖表需要父文件類型"
 
 #: frappe/core/doctype/data_export/exporter.py:254
 msgid "Parent is the name of the document to which the data will get added to."
@@ -41052,7 +41052,7 @@ msgstr "{0}中未指定父欄位：{1}"
 
 #: frappe/client.py:536
 msgid "Parenttype, Parent and Parentfield are required to insert a child record"
-msgstr "插入子記錄需要父型別、父項和父欄位"
+msgstr "插入子記錄需要父類型、父項和父欄位"
 
 #: erpnext/accounts/doctype/bank_statement_import/bank_statement_import.py:191
 msgid "Parsed file is not in valid MT940 format or contains no transactions."
@@ -41172,7 +41172,7 @@ msgstr "已貼現部分付款"
 
 #: erpnext/setup/doctype/sales_partner/sales_partner.json
 msgid "Partner Type"
-msgstr "合作伙伴型別"
+msgstr "合作伙伴類型"
 
 #: erpnext/setup/doctype/sales_partner/sales_partner.json
 msgid "Partner website"
@@ -41376,27 +41376,27 @@ msgstr "客戶/供應商可交易物料"
 #: erpnext/setup/doctype/party_type/party_type.json
 #: erpnext/stock/report/serial_no_ledger/serial_no_ledger.py:80
 msgid "Party Type"
-msgstr "往來型別"
+msgstr "往來類型"
 
 #: erpnext/accounts/party.py:850
 #, python-brace-format
 msgid "Party Type and Party can only be set for Receivable / Payable account<br><br>{0}"
-msgstr "交易方型別和交易方僅可設定應收/應付帳戶<br><br>{0}"
+msgstr "交易方類型和交易方僅可設定應收/應付帳戶<br><br>{0}"
 
 #: erpnext/accounts/doctype/exchange_rate_revaluation/exchange_rate_revaluation.py:701
 #, python-brace-format
 msgid "Party Type and Party is mandatory for {0} account"
-msgstr "科目{0}業務夥伴型別及業務夥伴資訊必填"
+msgstr "科目{0}業務夥伴類型及業務夥伴資訊必填"
 
 #: erpnext/accounts/doctype/bank_reconciliation_tool/bank_reconciliation_tool.py:178
 #, python-brace-format
 msgid "Party Type and Party is required for Receivable / Payable account {0}"
-msgstr "應收/應付帳戶{0}必須設定交易方型別和交易方"
+msgstr "應收/應付帳戶{0}必須設定交易方類型和交易方"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:535
 #: erpnext/accounts/party.py:443
 msgid "Party Type is mandatory"
-msgstr "請輸入往來型別"
+msgstr "請輸入往來類型"
 
 #: erpnext/crm/doctype/contract/contract.json
 msgid "Party User"
@@ -41539,7 +41539,7 @@ msgstr "補丁日誌"
 #: frappe/modules/patch_handler.py:136
 #, python-brace-format
 msgid "Patch type {} not found in patches.txt"
-msgstr "未在patches.txt中找到{}型別的補丁"
+msgstr "未在patches.txt中找到{}類型的補丁"
 
 #: frappe/core/doctype/api_request_log/api_request_log.json
 #: frappe/core/doctype/package_release/package_release.json
@@ -41701,7 +41701,7 @@ msgstr "付款單據"
 #: erpnext/accounts/report/cheques_and_deposits_incorrectly_cleared/cheques_and_deposits_incorrectly_cleared.py:126
 #: erpnext/accounts/report/payment_period_based_on_invoice_date/payment_period_based_on_invoice_date.py:75
 msgid "Payment Document Type"
-msgstr "收付款憑證型別"
+msgstr "收付款憑證類型"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.json
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
@@ -41843,7 +41843,7 @@ msgstr "付款訂單狀態"
 
 #: erpnext/accounts/doctype/payment_order/payment_order.json
 msgid "Payment Order Type"
-msgstr "付款訂單型別"
+msgstr "付款訂單類型"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.json
 #: erpnext/accounts/doctype/payment_request/payment_request.json
@@ -41928,7 +41928,7 @@ msgstr "未結付款請求"
 
 #: erpnext/accounts/doctype/payment_request/payment_request.json
 msgid "Payment Request Type"
-msgstr "收付款申請型別"
+msgstr "收付款申請類型"
 
 #: erpnext/accounts/doctype/payment_request/payment_request.py:726
 #, python-brace-format
@@ -41946,7 +41946,7 @@ msgstr "付款請求響應超時，請重試"
 #: erpnext/accounts/doctype/payment_request/payment_request.py:584
 #, python-brace-format
 msgid "Payment Requests cannot be created against: {0}"
-msgstr "無法針對以下型別建立付款請求：{0}"
+msgstr "無法針對以下類型建立付款請求：{0}"
 
 #: erpnext/accounts/doctype/overdue_payment/overdue_payment.json
 #: erpnext/accounts/doctype/payment_reference/payment_reference.json
@@ -42033,7 +42033,7 @@ msgstr "付款條款："
 #: erpnext/accounts/doctype/payment_entry_reference/payment_entry_reference.json
 #: erpnext/accounts/report/payment_period_based_on_invoice_date/payment_period_based_on_invoice_date.js:28
 msgid "Payment Type"
-msgstr "付款型別"
+msgstr "付款類型"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:624
 msgid "Payment Type must be one of Receive, Pay and Internal Transfer"
@@ -42425,7 +42425,7 @@ msgstr "永久地址"
 
 #: erpnext/setup/doctype/employee/employee.json
 msgid "Permanent Address Is"
-msgstr "永久地址型別"
+msgstr "永久地址類型"
 
 #: frappe/public/js/frappe/form/form.js:1069
 #, python-brace-format
@@ -42486,12 +42486,12 @@ msgstr "許可權規則"
 #: frappe/core/doctype/permission_inspector/permission_inspector.json
 #: frappe/core/doctype/permission_type/permission_type.json
 msgid "Permission Type"
-msgstr "許可權型別"
+msgstr "許可權類型"
 
 #: frappe/core/doctype/permission_type/permission_type.py:40
 #, python-brace-format
 msgid "Permission Type '{0}' is reserved. Please choose another name."
-msgstr "許可權型別 '{0}' 是保留名稱。請選擇其他名稱。"
+msgstr "許可權類型 '{0}' 是保留名稱。請選擇其他名稱。"
 
 #: frappe/core/doctype/custom_docperm/custom_docperm.json
 #: frappe/core/doctype/docfield/docfield.json
@@ -42517,7 +42517,7 @@ msgstr "許可權會自動應用於標準報表和搜尋。"
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:5
 msgid "Permissions are set on Roles and Document Types (called DocTypes) by setting rights like Read, Write, Create, Delete, Submit, Cancel, Amend, Report, Import, Export, Print, Email and Set User Permissions."
-msgstr "許可權設定基於使用者角色和單據型別，可設定的許可權包括讀，寫，建立，刪除，提交，取消，修改，報表，匯入，匯出，列印，電子郵件和設定使用者許可權限制。"
+msgstr "許可權設定基於使用者角色和單據類型，可設定的許可權包括讀，寫，建立，刪除，提交，取消，修改，報表，匯入，匯出，列印，電子郵件和設定使用者許可權限制。"
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:93
 msgid "Permissions at higher levels are Field Level permissions. All Fields have a Permission Level set against them and the rules defined at that permissions apply to the field. This is useful in case you want to hide or make certain field read-only for certain Roles."
@@ -42711,7 +42711,7 @@ msgstr "提貨截止時間應晚於起始時間"
 
 #: erpnext/stock/doctype/shipment/shipment.json
 msgid "Pickup Type"
-msgstr "提貨型別"
+msgstr "提貨類型"
 
 #: erpnext/stock/doctype/shipment/shipment.json
 msgid "Pickup from"
@@ -43224,7 +43224,7 @@ msgstr "在合併{1}到{2}前，請先刪除產品套裝{0}"
 #: frappe/desk/form/meta.py:193
 #, python-brace-format
 msgid "Please delete the field from {0} or add the required doctype."
-msgstr "請從{0}刪除欄位或新增所需文件型別"
+msgstr "請從{0}刪除欄位或新增所需文件類型"
 
 #: erpnext/assets/doctype/asset/depreciation.py:562
 #, python-brace-format
@@ -43304,7 +43304,7 @@ msgstr "請確保{0}帳戶為資產負債表帳戶。您可將上級帳戶改為
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:399
 #, python-brace-format
 msgid "Please ensure that the {0} account {1} is a Payable account. You can change the account type to Payable or select a different account."
-msgstr "請確保{0}帳戶{1}為應付帳戶。您可更改帳戶型別為應付或選擇其他帳戶"
+msgstr "請確保{0}帳戶{1}為應付帳戶。您可更改帳戶類型為應付或選擇其他帳戶"
 
 #: frappe/utils/oauth.py:243
 msgid "Please ensure that your profile has an email address"
@@ -43419,7 +43419,7 @@ msgstr "參考日期請輸入"
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.py:399
 #, python-brace-format
 msgid "Please enter Root Type for account- {0}"
-msgstr "請輸入帳戶-{0}的根型別"
+msgstr "請輸入帳戶-{0}的根類型"
 
 #: erpnext/public/js/utils/serial_no_batch_selector.js:319
 msgid "Please enter Serial Nos"
@@ -43662,7 +43662,7 @@ msgstr "請儲存後編輯模板"
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.js:79
 msgid "Please select <b>Template Type</b> to download template"
-msgstr "請選擇<b>模板型別</b>以下載模板"
+msgstr "請選擇<b>模板類型</b>以下載模板"
 
 #: erpnext/controllers/taxes_and_totals.py:867
 #: erpnext/public/js/controllers/taxes_and_totals.js:840
@@ -43690,13 +43690,13 @@ msgstr "請選擇銀行帳戶"
 
 #: erpnext/accounts/doctype/purchase_taxes_and_charges_template/purchase_taxes_and_charges_template.js:13
 msgid "Please select Category first"
-msgstr "請先選擇型別。"
+msgstr "請先選擇類型。"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.js:1501
 #: erpnext/public/js/controllers/accounts.js:91
 #: erpnext/public/js/controllers/accounts.js:142
 msgid "Please select Charge Type first"
-msgstr "請先選擇費用型別"
+msgstr "請先選擇費用類型"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.js:496
 msgid "Please select Company"
@@ -43724,11 +43724,11 @@ msgstr "請先選擇公司"
 
 #: frappe/printing/doctype/print_format/print_format.js:31
 msgid "Please select DocType first"
-msgstr "請首先選擇單據型別"
+msgstr "請首先選擇單據類型"
 
 #: frappe/contacts/report/addresses_and_contacts/addresses_and_contacts.js:27
 msgid "Please select Entity Type first"
-msgstr "請先選擇實體型別"
+msgstr "請先選擇實體類型"
 
 #: erpnext/setup/doctype/company/company.py:538
 msgid "Please select Existing Company for creating Chart of Accounts"
@@ -43788,7 +43788,7 @@ msgstr "請先在庫存設定中選擇樣品倉"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:451
 msgid "Please select Serial/Batch Nos to reserve or change Reservation Based On to Qty."
-msgstr "請選擇序列號/批號或修改預留型別為數量"
+msgstr "請選擇序列號/批號或修改預留類型為數量"
 
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:230
 #, python-brace-format
@@ -43840,7 +43840,7 @@ msgstr "請先選擇送貨單"
 
 #: frappe/public/js/form_builder/components/Field.vue:161
 msgid "Please select a DocType in options before setting filters"
-msgstr "請在設定過濾條件之前先在選項中選擇一個單據型別"
+msgstr "請在設定過濾條件之前先在選項中選擇一個單據類型"
 
 #: erpnext/subcontracting/doctype/subcontracting_order/subcontracting_order.py:153
 msgid "Please select a Subcontracting Purchase Order."
@@ -43935,7 +43935,7 @@ msgstr "請先設定物料編碼再設定倉庫"
 
 #: frappe/core/doctype/user_permission/user_permission_list.js:203
 msgid "Please select applicable Doctypes"
-msgstr "請選擇單據型別"
+msgstr "請選擇單據類型"
 
 #: erpnext/stock/report/serial_no_and_batch_traceability/serial_no_and_batch_traceability.py:43
 msgid "Please select at least one filter: Item Code, Batch, or Serial No."
@@ -43969,7 +43969,7 @@ msgstr "請選擇日期"
 
 #: erpnext/stock/report/batch_wise_balance_history/batch_wise_balance_history.py:31
 msgid "Please select either the Item or Warehouse or Warehouse Type filter to generate the report."
-msgstr "因資料量較大，請輸入物料編號、倉庫、倉庫型別任一過濾條件。"
+msgstr "因資料量較大，請輸入物料編號、倉庫、倉庫類型任一過濾條件。"
 
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:228
 msgid "Please select item code"
@@ -44006,7 +44006,7 @@ msgstr "請選擇公司"
 
 #: frappe/core/doctype/data_export/data_export.js:42
 msgid "Please select the Document Type."
-msgstr "請選擇單據型別。"
+msgstr "請選擇單據類型。"
 
 #: frappe/integrations/doctype/ldap_settings/ldap_settings.json
 msgid "Please select the LDAP Directory being used"
@@ -44023,11 +44023,11 @@ msgstr "請選擇客戶"
 #: erpnext/selling/report/sales_person_commission_summary/sales_person_commission_summary.py:43
 #: erpnext/selling/report/sales_person_wise_transaction_summary/sales_person_wise_transaction_summary.py:58
 msgid "Please select the document type first"
-msgstr "請先選擇單據型別"
+msgstr "請先選擇單據類型"
 
 #: erpnext/selling/report/sales_partner_commission_summary/sales_partner_commission_summary.py:47
 msgid "Please select the document type first."
-msgstr "請先選擇單據型別."
+msgstr "請先選擇單據類型."
 
 #: erpnext/stock/report/batch_item_expiry_status/batch_item_expiry_status.py:21
 msgid "Please select the required filters"
@@ -44035,7 +44035,7 @@ msgstr "請選擇必要篩選條件"
 
 #: erpnext/support/doctype/service_level_agreement/service_level_agreement.py:200
 msgid "Please select valid document type."
-msgstr "請選擇有效單據型別"
+msgstr "請選擇有效單據類型"
 
 #: erpnext/setup/doctype/holiday_list/holiday_list.py:52
 msgid "Please select weekly off day"
@@ -44148,7 +44148,7 @@ msgstr "請設定物料{0}的上級行號"
 #: erpnext/accounts/doctype/ledger_merge/ledger_merge.js:24
 #: erpnext/accounts/doctype/ledger_merge/ledger_merge.js:35
 msgid "Please set Root Type"
-msgstr "請設定根型別"
+msgstr "請設定根類型"
 
 #: erpnext/regional/italy/utils.py:272
 #, python-format
@@ -44386,7 +44386,7 @@ msgstr "請先設定一條訊息"
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:97
 #, python-brace-format
 msgid "Please setup and enable a group account with the Account Type - {0} for the company {1}"
-msgstr "請為公司{1}設定並啟用帳戶型別為{0}的組帳戶"
+msgstr "請為公司{1}設定並啟用帳戶類型為{0}的組帳戶"
 
 #: frappe/core/doctype/user/user.py:478
 msgid "Please setup default outgoing Email Account from Settings > Email Account"
@@ -44423,7 +44423,7 @@ msgstr "請指定行{0}在表中的有效行ID {1}"
 #: frappe/permissions.py:830
 #, python-brace-format
 msgid "Please specify a valid parent DocType for {0}"
-msgstr "請為{0}指定有效的父文件型別"
+msgstr "請為{0}指定有效的父文件類型"
 
 #: erpnext/public/js/queries.js:148
 #, python-brace-format
@@ -45004,7 +45004,7 @@ msgstr "在{0}上預覽"
 
 #: frappe/public/js/print_format_builder/Preview.vue:103
 msgid "Preview type"
-msgstr "預覽型別"
+msgstr "預覽類型"
 
 #: frappe/email/doctype/email_group/email_group.js:81
 msgid "Preview:"
@@ -45351,7 +45351,7 @@ msgstr "首選設定"
 #: frappe/database/sqlite/schema.py:141
 #, python-brace-format
 msgid "Primary key of doctype {0} can not be changed as there are existing values."
-msgstr "文件型別{0}的主鍵存在值，不可修改"
+msgstr "文件類型{0}的主鍵存在值，不可修改"
 
 #: frappe/core/doctype/custom_docperm/custom_docperm.json
 #: frappe/core/doctype/docperm/docperm.json
@@ -45422,11 +45422,11 @@ msgstr "列印格式幫助"
 
 #: frappe/printing/doctype/print_format/print_format.json
 msgid "Print Format Type"
-msgstr "列印格式型別"
+msgstr "列印格式類型"
 
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts.py:124
 msgid "Print Format Type should be Jinja."
-msgstr "列印格式型別應為Jinja"
+msgstr "列印格式類型應為Jinja"
 
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts.py:128
 msgid "Print Format must be an enabled Report Print Format matching the selected Report."
@@ -46118,7 +46118,7 @@ msgstr "專案模板任務"
 #: erpnext/projects/workspace/projects/projects.json
 #: erpnext/workspace_sidebar/projects.json
 msgid "Project Type"
-msgstr "專案型別"
+msgstr "專案類型"
 
 #: erpnext/projects/doctype/project_update/project_update.json
 #: erpnext/projects/workspace/projects/projects.json
@@ -46274,7 +46274,7 @@ msgstr "物業二傳手覆蓋標準的DocType或實地房產"
 
 #: frappe/custom/doctype/property_setter/property_setter.json
 msgid "Property Type"
-msgstr "屬性型別"
+msgstr "屬性類型"
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:267
 msgid "Proposal Writing"
@@ -46339,7 +46339,7 @@ msgstr "提供公司註冊郵箱地址"
 
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Provide a list of allowed file extensions for file uploads. Each line should contain one allowed file type. If unset, all file extensions are allowed. Example: <br>CSV<br>JPG<br>PNG"
-msgstr "提供允許上傳檔案型別的列表。每行填寫一種副檔名。如果留空，則不限制上傳檔案型別。例如： <br>CSV<br>JPG<br>PNG"
+msgstr "提供允許上傳檔案類型的列表。每行填寫一種副檔名。如果留空，則不限制上傳檔案類型。例如： <br>CSV<br>JPG<br>PNG"
 
 #: frappe/core/doctype/user_social_login/user_social_login.json
 #: frappe/integrations/doctype/geolocation_settings/geolocation_settings.json
@@ -46886,7 +46886,7 @@ msgstr "採購憑證編號"
 
 #: erpnext/stock/report/landed_cost_report/landed_cost_report.py:39
 msgid "Purchase Voucher Type"
-msgstr "採購憑證型別"
+msgstr "採購憑證類型"
 
 #: erpnext/utilities/activation.py:105
 msgid "Purchase orders help you plan and follow up on your purchases"
@@ -47622,7 +47622,7 @@ msgstr "佇列狀態"
 
 #: frappe/core/doctype/rq_worker/rq_worker.json
 msgid "Queue Type(s)"
-msgstr "佇列型別"
+msgstr "佇列類型"
 
 #: frappe/core/doctype/doctype/doctype.json
 #: frappe/custom/doctype/customize_form/customize_form.json
@@ -47774,7 +47774,7 @@ msgstr "報價{0}已被取消"
 #: erpnext/selling/doctype/sales_order/sales_order.py:400
 #, python-brace-format
 msgid "Quotation {0} not of type {1}"
-msgstr "報價{0} 不屬於{1}型別"
+msgstr "報價{0} 不屬於{1}類型"
 
 #: erpnext/selling/doctype/quotation/quotation.py:363
 #: erpnext/selling/page/sales_funnel/sales_funnel.py:57
@@ -48100,7 +48100,7 @@ msgstr "原材料憑證編號"
 
 #: erpnext/stock/report/landed_cost_report/landed_cost_report.js:30
 msgid "Raw Material Voucher Type"
-msgstr "原材料憑證型別"
+msgstr "原材料憑證類型"
 
 #: erpnext/manufacturing/report/production_planning_report/production_planning_report.js:65
 msgid "Raw Material Warehouse"
@@ -48384,7 +48384,7 @@ msgstr "入庫單號"
 #: erpnext/stock/doctype/landed_cost_item/landed_cost_item.json
 #: erpnext/stock/doctype/landed_cost_purchase_receipt/landed_cost_purchase_receipt.json
 msgid "Receipt Document Type"
-msgstr "入庫單型別"
+msgstr "入庫單類型"
 
 #: erpnext/stock/doctype/landed_cost_voucher/landed_cost_voucher.json
 msgid "Receipt Items"
@@ -48507,7 +48507,7 @@ msgstr "收貨記錄"
 
 #: frappe/integrations/doctype/token_cache/token_cache.py:49
 msgid "Received an invalid token type."
-msgstr "收到無效令牌型別"
+msgstr "收到無效令牌類型"
 
 #: erpnext/stock/doctype/purchase_receipt_item/purchase_receipt_item.json
 #: erpnext/subcontracting/doctype/subcontracting_receipt_item/subcontracting_receipt_item.json
@@ -48665,7 +48665,7 @@ msgstr "記錄"
 
 #: frappe/core/doctype/user_permission/user_permission_help.html:2
 msgid "Records for following doctypes will be filtered"
-msgstr "以下單據型別的記錄將被過濾"
+msgstr "以下單據類型的記錄將被過濾"
 
 #: erpnext/regional/united_arab_emirates/utils.py:193
 msgid "Recoverable Standard Rated expenses should not be set when Reverse Charge Applicable is Y"
@@ -48791,11 +48791,11 @@ msgstr "參考日期"
 
 #: frappe/core/doctype/report/report.json
 msgid "Ref DocType"
-msgstr "源單據型別"
+msgstr "源單據類型"
 
 #: frappe/desk/doctype/form_tour/form_tour.js:38
 msgid "Referance Doctype and Dashboard Name both can't be used at the same time."
-msgstr "關聯文件型別與儀表板名稱不可同時使用"
+msgstr "關聯文件類型與儀表板名稱不可同時使用"
 
 #: frappe/contacts/doctype/address/address.json
 #: frappe/contacts/doctype/contact/contact.json
@@ -48846,11 +48846,11 @@ msgstr "源單據"
 #: frappe/core/doctype/error_log/error_log.json
 #: frappe/core/doctype/submission_queue/submission_queue.json
 msgid "Reference DocType"
-msgstr "源單據型別"
+msgstr "源單據類型"
 
 #: frappe/email/doctype/email_unsubscribe/email_unsubscribe.py:26
 msgid "Reference DocType and Reference Name are required"
-msgstr "請輸入源單據型別和源單據"
+msgstr "請輸入源單據類型和源單據"
 
 #: frappe/core/doctype/submission_queue/submission_queue.json
 #: frappe/website/doctype/discussion_topic/discussion_topic.json
@@ -48862,12 +48862,12 @@ msgstr "關聯文件名稱"
 #: frappe/public/js/frappe/views/render_preview.js:34
 #: frappe/website/doctype/discussion_topic/discussion_topic.json
 msgid "Reference Doctype"
-msgstr "源單據型別"
+msgstr "源單據類型"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:674
 #, python-brace-format
 msgid "Reference Doctype must be one of {0}"
-msgstr "源單據型別必須是一個{0}"
+msgstr "源單據類型必須是一個{0}"
 
 #: frappe/automation/doctype/auto_repeat/auto_repeat.json
 #: frappe/automation/doctype/auto_repeat/auto_repeat_schedule.html:4
@@ -48905,7 +48905,7 @@ msgstr "源單據"
 #: frappe/website/doctype/portal_menu_item/portal_menu_item.json
 #: frappe/workflow/doctype/workflow_action/workflow_action.json
 msgid "Reference Document Type"
-msgstr "源單據型別"
+msgstr "源單據類型"
 
 #: erpnext/accounts/doctype/journal_entry_account/journal_entry_account.json
 msgid "Reference Due Date"
@@ -48990,7 +48990,7 @@ msgstr "參考行＃"
 #: frappe/core/doctype/permission_log/permission_log.json
 #: frappe/desk/doctype/todo/todo.json
 msgid "Reference Type"
-msgstr "源單據型別"
+msgstr "源單據類型"
 
 #: erpnext/stock/doctype/serial_and_batch_entry/serial_and_batch_entry.json
 msgid "Reference for Reservation"
@@ -49029,7 +49029,7 @@ msgstr "銷售訂單參考不完整"
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:754
 #, python-brace-format
 msgid "References {0} of type {1} had no outstanding amount left before submitting the Payment Entry. Now they have a negative outstanding amount."
-msgstr "提交付款前，型別{1}的參考{0}無未清金額，現在其未清金額為負數"
+msgstr "提交付款前，類型{1}的參考{0}無未清金額，現在其未清金額為負數"
 
 #: erpnext/setup/doctype/sales_partner/sales_partner.json
 msgid "Referral Code"
@@ -49453,12 +49453,12 @@ msgstr "批次修改名稱(單據編號)工具"
 #: erpnext/utilities/doctype/rename_tool/rename_tool.js:26
 #, python-brace-format
 msgid "Rename jobs for doctype {0} have been enqueued."
-msgstr "已為文件型別{0}的批次重新命名任務加入佇列。"
+msgstr "已為文件類型{0}的批次重新命名任務加入佇列。"
 
 #: erpnext/utilities/doctype/rename_tool/rename_tool.js:39
 #, python-brace-format
 msgid "Rename jobs for doctype {0} have not been enqueued."
-msgstr "未能將文件型別{0}的批次重新命名任務加入佇列。"
+msgstr "未能將文件類型{0}的批次重新命名任務加入佇列。"
 
 #: frappe/public/js/frappe/model/model.js:730
 #, python-brace-format
@@ -49743,21 +49743,21 @@ msgstr "建立數字卡片需填寫報表名稱、欄位和聚合函式"
 #: frappe/desk/doctype/workspace_link/workspace_link.json
 #: frappe/desk/doctype/workspace_shortcut/workspace_shortcut.json
 msgid "Report Ref DocType"
-msgstr "報表關聯文件型別"
+msgstr "報表關聯文件類型"
 
 #: frappe/desk/doctype/onboarding_step/onboarding_step.json
 msgid "Report Reference Doctype"
-msgstr "報表關聯文件型別"
+msgstr "報表關聯文件類型"
 
 #: frappe/core/doctype/report/report.json
 #: frappe/desk/doctype/onboarding_step/onboarding_step.json
 #: frappe/email/doctype/auto_email_report/auto_email_report.json
 msgid "Report Type"
-msgstr "報表型別"
+msgstr "報表類型"
 
 #: erpnext/accounts/doctype/account/account.py:493
 msgid "Report Type is mandatory"
-msgstr "報表型別必填"
+msgstr "報表類型必填"
 
 #: frappe/public/js/frappe/list/base_list.js:205
 msgid "Report View"
@@ -49773,7 +49773,7 @@ msgstr "報告缺陷"
 
 #: frappe/core/doctype/doctype/doctype.py:1915
 msgid "Report cannot be set for Single types"
-msgstr "單型別不能設定報告"
+msgstr "單類型不能設定報告"
 
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.js:208
 #: frappe/desk/doctype/number_card/number_card.js:189
@@ -49881,7 +49881,7 @@ msgstr "過帳可改科目單據設定"
 
 #: erpnext/accounts/doctype/repost_allowed_types/repost_allowed_types.json
 msgid "Repost Allowed Types"
-msgstr "允許重過帳單據型別"
+msgstr "允許重過帳單據類型"
 
 #: erpnext/accounts/doctype/repost_payment_ledger/repost_payment_ledger.json
 msgid "Repost Error Log"
@@ -50033,7 +50033,7 @@ msgstr "請求超時"
 
 #: erpnext/crm/doctype/lead/lead.json
 msgid "Request Type"
-msgstr "需求型別"
+msgstr "需求類型"
 
 #: frappe/integrations/doctype/webhook/webhook.json
 msgid "Request URL"
@@ -50237,7 +50237,7 @@ msgstr "預留管理"
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.json
 #: erpnext/stock/report/reserved_stock/reserved_stock.js:118
 msgid "Reservation Based On"
-msgstr "預留型別"
+msgstr "預留類型"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.js:941
 #: erpnext/selling/doctype/sales_order/sales_order.js:107
@@ -50612,7 +50612,7 @@ msgstr "第{1}行優先順序{0}的響應時間不能超過解決時間"
 
 #: frappe/integrations/doctype/oauth_client/oauth_client.json
 msgid "Response Type"
-msgstr "響應型別"
+msgstr "響應類型"
 
 #: erpnext/support/doctype/service_level_agreement/service_level_agreement.json
 msgid "Response and Resolution"
@@ -51124,7 +51124,7 @@ msgstr "角色和級別"
 #: frappe/core/doctype/user/user.py:427
 #, python-brace-format
 msgid "Role has been set as per the user type {0}"
-msgstr "已根據使用者型別{0}設定角色"
+msgstr "已根據使用者類型{0}設定角色"
 
 #: frappe/core/doctype/page/page.json frappe/core/doctype/report/report.json
 #: frappe/core/doctype/role_permission_for_page_and_report/role_permission_for_page_and_report.json
@@ -51174,16 +51174,16 @@ msgstr "根公司"
 #: erpnext/accounts/doctype/ledger_merge/ledger_merge.json
 #: erpnext/accounts/report/account_balance/account_balance.js:22
 msgid "Root Type"
-msgstr "一級科目型別"
+msgstr "一級科目類型"
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.py:403
 #, python-brace-format
 msgid "Root Type for {0} must be one of the Asset, Liability, Income, Expense and Equity"
-msgstr "{0}的根型別必須是資產、負債、收入、費用或權益"
+msgstr "{0}的根類型必須是資產、負債、收入、費用或權益"
 
 #: erpnext/accounts/doctype/account/account.py:490
 msgid "Root Type is mandatory"
-msgstr "一級科目型別是必填欄位"
+msgstr "一級科目類型是必填欄位"
 
 #: erpnext/accounts/doctype/account/account.py:246
 msgid "Root cannot be edited."
@@ -51352,7 +51352,7 @@ msgstr "行＃{0}：無法退回超過{1}的物料{2}"
 #: frappe/core/doctype/doctype/doctype.py:1947
 #, python-brace-format
 msgid "Row # {0}: Non administrator user can not set the role {1} to the custom doctype"
-msgstr "行號{0}：非管理員使用者不能為自定義文件型別設定角色{1}"
+msgstr "行號{0}：非管理員使用者不能為自定義文件類型設定角色{1}"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:193
 #, python-brace-format
@@ -51399,7 +51399,7 @@ msgstr "行＃{0}："
 #: erpnext/stock/doctype/item/item.py:565
 #, python-brace-format
 msgid "Row #{0}: A reorder entry already exists for warehouse {1} with reorder type {2}."
-msgstr "行號{0}：倉庫{1}已存在型別為{2}的再訂貨條目"
+msgstr "行號{0}：倉庫{1}已存在類型為{2}的再訂貨條目"
 
 #: erpnext/stock/doctype/quality_inspection/quality_inspection.py:378
 #, python-brace-format
@@ -51864,12 +51864,12 @@ msgstr "行＃{0}：單價必須與{1}：{2}（{3} / {4}）相同"
 #: erpnext/accounts/doctype/payment_entry/payment_entry.js:1251
 #, python-brace-format
 msgid "Row #{0}: Reference Document Type must be one of Purchase Order, Purchase Invoice or Journal Entry"
-msgstr "行＃{0}：源單據型別必須是採購訂單、採購發票或日記帳憑證"
+msgstr "行＃{0}：源單據類型必須是採購訂單、採購發票或日記帳憑證"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.js:1237
 #, python-brace-format
 msgid "Row #{0}: Reference Document Type must be one of Sales Order, Sales Invoice, Journal Entry or Dunning"
-msgstr "行號#{0}：參考單據型別必須為銷售訂單、銷售發票、日記帳或催款單"
+msgstr "行號#{0}：參考單據類型必須為銷售訂單、銷售發票、日記帳或催款單"
 
 #: erpnext/controllers/subcontracting_controller.py:119
 #, python-brace-format
@@ -52269,12 +52269,12 @@ msgstr "行號{0}：接受數量和拒收數量不能同時為零"
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:617
 #, python-brace-format
 msgid "Row {0}: Account {1} and Party Type {2} have different account types"
-msgstr "行號{0}：科目{1}與交易方型別{2}的科目型別不一致"
+msgstr "行號{0}：科目{1}與交易方類型{2}的科目類型不一致"
 
 #: erpnext/projects/doctype/timesheet/timesheet.py:164
 #, python-brace-format
 msgid "Row {0}: Activity Type is mandatory."
-msgstr "第{0}行：作業型別資訊必填。"
+msgstr "第{0}行：作業類型資訊必填。"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:683
 #, python-brace-format
@@ -52476,7 +52476,7 @@ msgstr "行{0}：往來單位/科目{1} / {2}與{3} {4}不匹配"
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:606
 #, python-brace-format
 msgid "Row {0}: Party Type and Party is required for Receivable / Payable account {1}"
-msgstr "行{0}：請為應收/應付科目輸入{1}往來型別和往來單位"
+msgstr "行{0}：請為應收/應付科目輸入{1}往來類型和往來單位"
 
 #: erpnext/accounts/doctype/payment_terms_template/payment_terms_template.py:45
 #, python-brace-format
@@ -52607,7 +52607,7 @@ msgstr "行{0}：單位轉換系數是必需的"
 #: erpnext/manufacturing/doctype/work_order/work_order.py:494
 #, python-brace-format
 msgid "Row {0}: Workstation or Workstation Type is mandatory for an operation {1}"
-msgstr "行號{0}：工序{1}必須指定工作站或工作站型別"
+msgstr "行號{0}：工序{1}必須指定工作站或工作站類型"
 
 #: erpnext/controllers/accounts_controller.py:1208
 #, python-brace-format
@@ -52696,7 +52696,7 @@ msgstr "其他行已存在相同的付款到期日：{0}"
 #: erpnext/accounts/doctype/journal_entry/journal_entry.js:148
 #, python-brace-format
 msgid "Rows: {0} have 'Payment Entry' as reference_type. This should not be set manually."
-msgstr "第 {0} 行，源單據型別不能為收付款憑證"
+msgstr "第 {0} 行，源單據類型不能為收付款憑證"
 
 #: erpnext/controllers/accounts_controller.py:307
 #, python-brace-format
@@ -52730,7 +52730,7 @@ msgstr "規則名稱"
 
 #: frappe/permissions.py:702
 msgid "Rule for this doctype, role, permlevel and if-owner combination already exists."
-msgstr "該文件型別、角色、許可權層級和所有者條件的組合規則已存在。"
+msgstr "該文件類型、角色、許可權層級和所有者條件的組合規則已存在。"
 
 #: frappe/core/doctype/doctype/doctype.json
 msgid "Rules"
@@ -53351,7 +53351,7 @@ msgstr "業務夥伴業績統計"
 
 #: erpnext/selling/doctype/sales_partner_type/sales_partner_type.json
 msgid "Sales Partner Type"
-msgstr "業務夥伴型別"
+msgstr "業務夥伴類型"
 
 #: erpnext/accounts/report/sales_partners_commission/sales_partners_commission.json
 #: erpnext/accounts/workspace/financial_reports/financial_reports.json
@@ -54004,7 +54004,7 @@ msgstr "指令碼報表"
 
 #: frappe/core/doctype/server_script/server_script.json
 msgid "Script Type"
-msgstr "指令碼型別"
+msgstr "指令碼類型"
 
 #: frappe/website/doctype/website_script/website_script.json
 msgid "Script to attach to all web pages."
@@ -54098,7 +54098,7 @@ msgstr "搜尋欄位"
 
 #: frappe/public/js/form_builder/components/AddFieldButton.vue:19
 msgid "Search fieldtypes..."
-msgstr "搜尋欄位型別"
+msgstr "搜尋欄位類型"
 
 #: frappe/public/js/frappe/ui/toolbar/search.js:97
 #: frappe/public/js/frappe/ui/toolbar/search.js:107
@@ -54440,24 +54440,24 @@ msgstr "選擇發貨地址"
 #: frappe/public/js/frappe/doctype/index.js:178
 #: frappe/website/doctype/web_form/web_form.json
 msgid "Select DocType"
-msgstr "選擇單據型別"
+msgstr "選擇單據類型"
 
 #: frappe/core/doctype/data_export/data_export.json
 msgid "Select Doctype"
-msgstr "選擇單據型別"
+msgstr "選擇單據類型"
 
 #: frappe/printing/page/print_format_builder_beta/print_format_builder_beta.js:50
 #: frappe/workflow/page/workflow_builder/workflow_builder.js:50
 msgid "Select Document Type"
-msgstr "選擇單據型別"
+msgstr "選擇單據類型"
 
 #: frappe/core/page/permission_manager/permission_manager.js:180
 msgid "Select Document Type or Role to start."
-msgstr "請選擇單據型別或角色。"
+msgstr "請選擇單據類型或角色。"
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:101
 msgid "Select Document Types to set which User Permissions are used to limit access."
-msgstr "選擇使用者許可權限制單據型別。"
+msgstr "選擇使用者許可權限制單據類型。"
 
 #: erpnext/manufacturing/doctype/job_card/job_card.js:705
 msgid "Select Employees"
@@ -54638,7 +54638,7 @@ msgstr "選擇時區"
 
 #: frappe/core/doctype/document_naming_settings/document_naming_settings.json
 msgid "Select Transaction"
-msgstr "選擇單據型別"
+msgstr "選擇單據類型"
 
 #: erpnext/accounts/report/balance_sheet/balance_sheet.js:28
 #: erpnext/accounts/report/profit_and_loss_statement/profit_and_loss_statement.js:28
@@ -54687,7 +54687,7 @@ msgstr "選擇預設優先順序。"
 
 #: frappe/printing/page/print_format_builder/print_format_builder.js:110
 msgid "Select a DocType to make a new format"
-msgstr "選擇文件型別以建立新格式"
+msgstr "選擇文件類型以建立新格式"
 
 #: erpnext/selling/page/point_of_sale/pos_payment.js:146
 msgid "Select a Payment Method."
@@ -55568,12 +55568,12 @@ msgstr "數列"
 
 #: frappe/core/doctype/document_naming_settings/document_naming_settings.json
 msgid "Series List for this Transaction"
-msgstr "本單據型別單據編號模板清單"
+msgstr "本單據類型單據編號模板清單"
 
 #: frappe/core/doctype/document_naming_settings/document_naming_settings.py:115
 #, python-brace-format
 msgid "Series Updated for {}"
-msgstr "單據型別 {} 的編號模板已更新"
+msgstr "單據類型 {} 的編號模板已更新"
 
 #: frappe/core/doctype/document_naming_settings/document_naming_settings.py:223
 #, python-brace-format
@@ -56255,7 +56255,7 @@ msgstr "設定"
 
 #: erpnext/accounts/doctype/account/account.json
 msgid "Setting Account Type helps in selecting this Account in transactions."
-msgstr "設定科目型別有助於在交易中選擇該科目。"
+msgstr "設定科目類型有助於在交易中選擇該科目。"
 
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:129
 #, python-brace-format
@@ -56414,7 +56414,7 @@ msgstr "股份轉讓"
 #: erpnext/accounts/report/share_balance/share_balance.py:58
 #: erpnext/accounts/report/share_ledger/share_ledger.py:54
 msgid "Share Type"
-msgstr "分享型別"
+msgstr "分享類型"
 
 #: frappe/public/js/frappe/form/sidebar/share.js:119
 msgid "Share With"
@@ -56506,7 +56506,7 @@ msgstr "貨運包裹模板"
 
 #: erpnext/stock/doctype/shipment/shipment.json
 msgid "Shipment Type"
-msgstr "運輸型別"
+msgstr "運輸類型"
 
 #: erpnext/stock/doctype/shipment/shipment.json
 msgid "Shipment details"
@@ -56605,7 +56605,7 @@ msgstr "運費規則標籤"
 
 #: erpnext/accounts/doctype/shipping_rule/shipping_rule.json
 msgid "Shipping Rule Type"
-msgstr "運費規則型別"
+msgstr "運費規則類型"
 
 #: erpnext/accounts/doctype/tax_rule/tax_rule.json
 msgid "Shipping State"
@@ -57219,7 +57219,7 @@ msgstr "簡單Python表示式，示例：<code class=\"language-python\">status 
 
 #: frappe/automation/doctype/assignment_rule/assignment_rule.json
 msgid "Simple Python Expression, Example: <code class=\"language-python\">status == 'Open' and issue_type == 'Bug'</code>"
-msgstr "簡單Python表示式，示例：<code class=\"language-python\">status == 'Open' and issue_type == 'Bug' 狀態 == 'Open' 和問題型別 == 'Bug'</code>"
+msgstr "簡單Python表示式，示例：<code class=\"language-python\">status == 'Open' and issue_type == 'Bug' 狀態 == 'Open' 和問題類型 == 'Bug'</code>"
 
 #: frappe/automation/doctype/assignment_rule/assignment_rule.json
 msgid "Simple Python Expression, Example: <code class=\"language-python\">status in (\"Closed\", \"Cancelled\")</code>"
@@ -57268,7 +57268,7 @@ msgstr "單身"
 
 #: frappe/custom/doctype/customize_form/customize_form.py:130
 msgid "Single DocTypes cannot be customized."
-msgstr "不支援定製單筆記錄單據型別"
+msgstr "不支援定製單筆記錄單據類型"
 
 #: erpnext/accounts/doctype/loyalty_program/loyalty_program.json
 msgid "Single Tier Program"
@@ -57277,7 +57277,7 @@ msgstr "單一等級積分方案"
 #: frappe/core/doctype/doctype/doctype.json
 #: frappe/core/doctype/doctype/doctype_list.js:68
 msgid "Single Types have only one record no tables associated. Values are stored in tabSingles"
-msgstr "單筆記錄單據型別只有一條記錄，適用於儲存系統或模組配置資訊，沒有獨立的後臺資料庫表。所有單筆記錄型別的資料被統一儲存在名為tabSingles後臺資料庫表內。"
+msgstr "單筆記錄單據類型只有一條記錄，適用於儲存系統或模組配置資訊，沒有獨立的後臺資料庫表。所有單筆記錄類型的資料被統一儲存在名為tabSingles後臺資料庫表內。"
 
 #: erpnext/stock/doctype/item/item.js:226
 msgid "Single Variant"
@@ -57362,7 +57362,7 @@ msgstr "跳過列{0}"
 #: frappe/modules/utils.py:219
 #, python-brace-format
 msgid "Skipping fixture syncing for doctype {0} from file {1}"
-msgstr "跳過從檔案{1}同步文件型別{0}的夾具"
+msgstr "跳過從檔案{1}同步文件類型{0}的夾具"
 
 #: frappe/core/doctype/data_import/data_import.js:39
 #, python-brace-format
@@ -57459,7 +57459,7 @@ msgstr "社交連結設定"
 
 #: frappe/website/doctype/social_link_settings/social_link_settings.json
 msgid "Social Link Type"
-msgstr "社交連結型別"
+msgstr "社交連結類型"
 
 #: frappe/integrations/doctype/social_login_key/social_login_key.json
 #: frappe/integrations/workspace/integrations/integrations.json
@@ -57657,7 +57657,7 @@ msgstr "源文字"
 
 #: erpnext/support/doctype/support_search_source/support_search_source.json
 msgid "Source Type"
-msgstr "來源型別"
+msgstr "來源類型"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.json
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
@@ -57910,7 +57910,7 @@ msgstr "標準描述"
 
 #: frappe/model/delete_doc.py:117
 msgid "Standard DocType can not be deleted."
-msgstr "標準文件型別不可刪除"
+msgstr "標準文件類型不可刪除"
 
 #: frappe/core/doctype/doctype/doctype.py:231
 msgid "Standard DocType cannot have default print format, use Customize Form"
@@ -58000,7 +58000,7 @@ msgstr "用於銷售業務的標準稅費模板，模板可包括稅與費用科
 #: frappe/core/doctype/user_type/user_type.py:59
 #, python-brace-format
 msgid "Standard user type {0} can not be deleted."
-msgstr "標準使用者型別{0}不可刪除"
+msgstr "標準使用者類型{0}不可刪除"
 
 #: erpnext/buying/doctype/supplier_scorecard_scoring_standing/supplier_scorecard_scoring_standing.json
 #: erpnext/buying/doctype/supplier_scorecard_standing/supplier_scorecard_standing.json
@@ -59268,7 +59268,7 @@ msgstr "主題欄位"
 
 #: frappe/core/doctype/doctype/doctype.py:2041
 msgid "Subject Field type should be Data, Text, Long Text, Small Text, Text Editor"
-msgstr "主題欄位型別應為資料、文字、長文字、短文字或文字編輯器"
+msgstr "主題欄位類型應為資料、文字、長文字、短文字或文字編輯器"
 
 #: frappe/core/doctype/submission_queue/submission_queue.json
 msgid "Submission Queue"
@@ -59793,7 +59793,7 @@ msgstr "供應商"
 
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.js:98
 msgid "Supplier > Supplier Type"
-msgstr "供應商 > 供應商型別"
+msgstr "供應商 > 供應商類型"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json
 #: erpnext/buying/doctype/purchase_order/purchase_order.json
@@ -60043,7 +60043,7 @@ msgstr "供應商評分變數"
 
 #: erpnext/buying/doctype/supplier/supplier.json
 msgid "Supplier Type"
-msgstr "供應商型別"
+msgstr "供應商類型"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json
 #: erpnext/buying/doctype/purchase_order/purchase_order.json
@@ -60723,7 +60723,7 @@ msgstr "接收資產{0}時需要目標位置"
 #: erpnext/selling/report/sales_person_target_variance_based_on_item_group/sales_person_target_variance_based_on_item_group.js:41
 #: erpnext/selling/report/territory_target_variance_based_on_item_group/territory_target_variance_based_on_item_group.js:41
 msgid "Target On"
-msgstr "目標型別"
+msgstr "目標類型"
 
 #: erpnext/setup/doctype/target_detail/target_detail.json
 msgid "Target Qty"
@@ -60813,7 +60813,7 @@ msgstr "任務描述"
 
 #: erpnext/projects/doctype/task_type/task_type.json
 msgid "Task Type"
-msgstr "任務型別"
+msgstr "任務類型"
 
 #: erpnext/projects/doctype/project/project.json
 msgid "Task Weight"
@@ -61172,7 +61172,7 @@ msgstr "電話費"
 
 #: erpnext/telephony/doctype/telephony_call_type/telephony_call_type.json
 msgid "Telephony Call Type"
-msgstr "電話呼叫型別"
+msgstr "電話呼叫類型"
 
 #: erpnext/setup/setup_wizard/data/industry_type.txt:49
 msgid "Television"
@@ -61526,7 +61526,7 @@ msgstr "條件“{0}”無效"
 #: erpnext/support/doctype/service_level_agreement/service_level_agreement.py:206
 #, python-brace-format
 msgid "The Document Type {0} must have a Status field to configure Service Level Agreement"
-msgstr "單據型別{0}必須具有狀態欄位以配置服務級別協議"
+msgstr "單據類型{0}必須具有狀態欄位以配置服務級別協議"
 
 #: frappe/core/doctype/file/file.py:299
 msgid "The File URL you've entered is incorrect"
@@ -61588,11 +61588,11 @@ msgstr "序列號{0}已為{1}{2}預留，不能用於其他交易"
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:2174
 #, python-brace-format
 msgid "The Serial and Batch Bundle {0} is not valid for this transaction. The 'Type of Transaction' should be 'Outward' instead of 'Inward' in Serial and Batch Bundle {0}"
-msgstr "序列號批次組合{0}對此交易無效。在序列號批次組合{0}中，'交易型別'應為'出庫'而非'入庫'"
+msgstr "序列號批次組合{0}對此交易無效。在序列號批次組合{0}中，'交易類型'應為'出庫'而非'入庫'"
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:17
 msgid "The Stock Entry of type 'Manufacture' is known as backflush. Raw materials being consumed to manufacture finished goods is known as backflushing. <br><br> When creating Manufacture Entry, raw-material items are backflushed based on BOM of production item. If you want raw-material items to be backflushed based on Material Transfer entry made against that Work Order instead, then you can set it under this field."
-msgstr "'生產'型別的庫存轉移單稱為反衝。透過消耗原材料生產成品稱為反衝處理。<br><br>建立生產轉移單時，原材料根據生產物料的BOM進行反衝。若希望基於工單的物料轉移單進行反衝，可在此欄位設定"
+msgstr "'生產'類型的庫存轉移單稱為反衝。透過消耗原材料生產成品稱為反衝處理。<br><br>建立生產轉移單時，原材料根據生產物料的BOM進行反衝。若希望基於工單的物料轉移單進行反衝，可在此欄位設定"
 
 #: frappe/website/doctype/personal_data_deletion_request/personal_data_deletion_request.py:368
 msgid "The User record for this request has been auto-deleted due to inactivity by system admins."
@@ -61692,7 +61692,7 @@ msgstr "該單據已分派給{0}"
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.json
 #: frappe/desk/doctype/number_card/number_card.json
 msgid "The document type selected is a child table, so the parent document type is required."
-msgstr "所選文件型別為子表，需指定父文件型別。"
+msgstr "所選文件類型為子表，需指定父文件類型。"
 
 #: erpnext/accounts/doctype/share_transfer/share_transfer.py:177
 #: erpnext/accounts/doctype/share_transfer/share_transfer.py:185
@@ -61955,7 +61955,7 @@ msgstr "您正在查詢的資源不可用"
 #: erpnext/accounts/doctype/account/account.py:249
 #, python-brace-format
 msgid "The root account {0} must be a group"
-msgstr "根級科目{0}必須是組型別"
+msgstr "根級科目{0}必須是組類型"
 
 #: erpnext/manufacturing/doctype/bom_update_log/bom_update_log.py:87
 msgid "The selected BOMs are not for the same item"
@@ -61969,7 +61969,7 @@ msgstr "所選找零帳戶{}不屬於公司{}"
 #: frappe/core/doctype/audit_trail/audit_trail.py:46
 #, python-brace-format
 msgid "The selected document {0} is not a {1}."
-msgstr "所選文件{0}不是{1}型別。"
+msgstr "所選文件{0}不是{1}類型。"
 
 #: erpnext/stock/doctype/batch/batch.py:156
 msgid "The selected item cannot have Batch"
@@ -62066,7 +62066,7 @@ msgstr "有此角色的使用者不受鎖帳天數限制"
 #: frappe/model/base_document.py:838
 #, python-brace-format
 msgid "The value of the field {0} is too long in the {1} document. To resolve this issue, please reduce the value length or change the {0} field Type to Long Text using customize form, and then try again."
-msgstr "欄位 {0} 的值在單據 {1} 中過長。要解決此問題，請縮短值的長度或使用定製表單將 {0} 的欄位型別更改為長文字，然後重試。"
+msgstr "欄位 {0} 的值在單據 {1} 中過長。要解決此問題，請縮短值的長度或使用定製表單將 {0} 的欄位類型更改為長文字，然後重試。"
 
 #: erpnext/stock/doctype/item_alternative/item_alternative.py:55
 #, python-brace-format
@@ -62148,7 +62148,7 @@ msgstr "主題網址"
 
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.js:74
 msgid "Then Pricing Rules are filtered out based on Customer, Customer Group, Territory, Supplier, Supplier Type, Campaign, Sales Partner etc."
-msgstr "隨後定價規則將基於客戶、客戶組、區域、供應商、供應商型別、營銷活動、銷售夥伴等進行篩選。"
+msgstr "隨後定價規則將基於客戶、客戶組、區域、供應商、供應商類型、營銷活動、銷售夥伴等進行篩選。"
 
 #: erpnext/assets/doctype/asset/asset.py:731
 msgid "There are active maintenance or repairs against the asset. You must complete all of them before cancelling the asset."
@@ -62427,7 +62427,7 @@ msgstr "不可撤銷"
 #: frappe/desk/doctype/number_card/number_card.js:479
 msgctxt "Number Card"
 msgid "This card is visible only to Administrator and System Managers by default. Set a DocType to share with users who have read access."
-msgstr "預設情況下，此卡片僅對管理員和系統經理可見。請設定文件型別以與具有讀取許可權的使用者共享。"
+msgstr "預設情況下，此卡片僅對管理員和系統經理可見。請設定文件類型以與具有讀取許可權的使用者共享。"
 
 #: frappe/desk/doctype/number_card/number_card.json
 msgid "This card will be available to all Users if this is set"
@@ -62443,11 +62443,11 @@ msgstr "包含已設定的所有評分卡"
 
 #: frappe/custom/doctype/customize_form/customize_form.js:225
 msgid "This doctype has no orphan fields to trim"
-msgstr "此文件型別無孤立欄位需清理"
+msgstr "此文件類型無孤立欄位需清理"
 
 #: frappe/core/doctype/doctype/doctype.py:1098
 msgid "This doctype has pending migrations, run 'bench migrate' before modifying the doctype to avoid losing changes."
-msgstr "此文件型別有待執行遷移，修改前請執行'bench migrate'以避免丟失更改。"
+msgstr "此文件類型有待執行遷移，修改前請執行'bench migrate'以避免丟失更改。"
 
 #: frappe/model/delete_doc.py:153
 msgid "This document can not be deleted right now as it's being modified by another user. Please try again after some time."
@@ -63051,7 +63051,7 @@ msgstr "時間線"
 
 #: frappe/core/doctype/activity_log/activity_log.json
 msgid "Timeline DocType"
-msgstr "日誌單據型別"
+msgstr "日誌單據類型"
 
 #: frappe/core/doctype/doctype/doctype.json
 msgid "Timeline Field"
@@ -63284,7 +63284,7 @@ msgstr "待辦"
 
 #: erpnext/bulk_transaction/doctype/bulk_transaction_log_detail/bulk_transaction_log_detail.json
 msgid "To Doctype"
-msgstr "到文件型別"
+msgstr "到文件類型"
 
 #: erpnext/selling/report/payment_terms_status_for_sales_order/payment_terms_status_for_sales_order.js:83
 msgid "To Due Date"
@@ -63471,7 +63471,7 @@ msgstr "取消本銷售發票需先取消POS結帳憑證{}。"
 #: frappe/automation/doctype/auto_repeat/auto_repeat.js:36
 #, python-brace-format
 msgid "To configure Auto Repeat, enable \"Allow Auto Repeat\" from {0}."
-msgstr "要配置自動重複，請為單據型別{0}啟用\"\"允許自動重複\"\""
+msgstr "要配置自動重複，請為單據類型{0}啟用\"\"允許自動重複\"\""
 
 #: erpnext/accounts/doctype/payment_request/payment_request.py:140
 msgid "To create a Payment Request reference document is required"
@@ -63643,7 +63643,7 @@ msgstr "令牌端點認證方法"
 
 #: frappe/integrations/doctype/token_cache/token_cache.json
 msgid "Token Type"
-msgstr "令牌型別"
+msgstr "令牌類型"
 
 #: frappe/integrations/doctype/connected_app/connected_app.json
 msgid "Token URI"
@@ -64591,7 +64591,7 @@ msgstr "業務交易設定"
 #: erpnext/accounts/report/calculated_discount_mismatch/calculated_discount_mismatch.py:38
 #: erpnext/accounts/report/tax_withholding_details/tax_withholding_details.py:257
 msgid "Transaction Type"
-msgstr "交易型別"
+msgstr "交易類型"
 
 #: erpnext/accounts/doctype/payment_request/payment_request.py:177
 msgid "Transaction currency must be same as Payment Gateway currency"
@@ -64688,7 +64688,7 @@ msgstr "調撥狀態"
 #: erpnext/accounts/doctype/share_transfer/share_transfer.json
 #: erpnext/accounts/report/share_ledger/share_ledger.py:53
 msgid "Transfer Type"
-msgstr "轉移型別"
+msgstr "轉移類型"
 
 #: erpnext/assets/doctype/asset_movement/asset_movement.json
 msgid "Transfer and Issue"
@@ -64843,7 +64843,7 @@ msgstr "層級結構"
 #: erpnext/buying/report/purchase_analytics/purchase_analytics.js:8
 #: erpnext/selling/report/sales_analytics/sales_analytics.js:8
 msgid "Tree Type"
-msgstr "樹型別"
+msgstr "樹類型"
 
 #: frappe/public/js/frappe/list/base_list.js:212
 msgid "Tree View"
@@ -64911,7 +64911,7 @@ msgstr "觸發快取"
 
 #: frappe/email/doctype/notification/notification.json
 msgid "Trigger on valid methods like \"before_insert\", \"after_update\", etc (will depend on the DocType selected)"
-msgstr "在有效的方法如：“before_insert”，“after_update”觸發（取決於所選的單據型別）"
+msgstr "在有效的方法如：“before_insert”，“after_update”觸發（取決於所選的單據類型）"
 
 #: frappe/custom/doctype/customize_form/customize_form.js:153
 msgid "Trim Table"
@@ -64988,11 +64988,11 @@ msgstr "雙向"
 #: frappe/website/doctype/web_template/web_template.json
 #: frappe/www/attribution.html:35
 msgid "Type"
-msgstr "型別"
+msgstr "類型"
 
 #: erpnext/telephony/doctype/call_log/call_log.json
 msgid "Type Of Call"
-msgstr "通話型別"
+msgstr "通話類型"
 
 #: frappe/public/js/frappe/form/controls/comment.js:81
 msgid "Type a reply / comment"
@@ -65000,21 +65000,21 @@ msgstr "輸入回覆或評論"
 
 #: erpnext/manufacturing/report/material_requirements_planning_report/material_requirements_planning_report.js:75
 msgid "Type of Material"
-msgstr "物料型別"
+msgstr "物料類型"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.json
 msgid "Type of Payment"
-msgstr "付款型別"
+msgstr "付款類型"
 
 #: erpnext/stock/doctype/inventory_dimension/inventory_dimension.json
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.json
 #: erpnext/stock/doctype/serial_and_batch_entry/serial_and_batch_entry.json
 msgid "Type of Transaction"
-msgstr "庫存變動型別(收/發)"
+msgstr "庫存變動類型(收/發)"
 
 #: erpnext/utilities/doctype/rename_tool/rename_tool.json
 msgid "Type of document to rename."
-msgstr "需重新命名的單據型別。"
+msgstr "需重新命名的單據類型。"
 
 #: frappe/templates/includes/search_template.html:51
 msgid "Type something in the search box to search"
@@ -65032,11 +65032,11 @@ msgstr "在此輸入回覆..."
 
 #: frappe/core/doctype/data_export/exporter.py:144
 msgid "Type:"
-msgstr "型別："
+msgstr "類型："
 
 #: erpnext/config/projects.py:61
 msgid "Types of activities for Time Logs"
-msgstr "工時記錄作業型別"
+msgstr "工時記錄作業類型"
 
 #: erpnext/accounts/workspace/financial_reports/financial_reports.json
 #: erpnext/regional/report/uae_vat_201/uae_vat_201.json
@@ -65927,7 +65927,7 @@ msgstr "更新翻譯"
 
 #: erpnext/manufacturing/doctype/bom_update_log/bom_update_log.json
 msgid "Update Type"
-msgstr "更新型別"
+msgstr "更新類型"
 
 #: frappe/desk/doctype/bulk_update/bulk_update.json
 #: frappe/workflow/doctype/workflow_document_state/workflow_document_state.json
@@ -66354,11 +66354,11 @@ msgstr "使用者詳細資訊"
 
 #: frappe/core/report/user_doctype_permissions/user_doctype_permissions.json
 msgid "User Doctype Permissions"
-msgstr "使用者文件型別許可權"
+msgstr "使用者文件類型許可權"
 
 #: frappe/core/doctype/user_document_type/user_document_type.json
 msgid "User Document Type"
-msgstr "使用者單據型別"
+msgstr "使用者單據類型"
 
 #: frappe/core/doctype/user_email/user_email.json
 msgid "User Email"
@@ -66408,7 +66408,7 @@ msgstr "使用者連結欄位"
 #: frappe/core/doctype/user_type/user_type.py:242
 #, python-brace-format
 msgid "User Id Field is mandatory in the user type {0}"
-msgstr "使用者型別{0}中使用者ID欄位為必填項"
+msgstr "使用者類型{0}中使用者ID欄位為必填項"
 
 #: frappe/core/doctype/user/user.json
 msgid "User Image"
@@ -66472,7 +66472,7 @@ msgstr "使用者角色配置檔案"
 
 #: frappe/core/doctype/user_select_document_type/user_select_document_type.json
 msgid "User Select Document Type"
-msgstr "使用者選擇單據型別"
+msgstr "使用者選擇單據類型"
 
 #: frappe/core/doctype/user_session_display/user_session_display.json
 msgid "User Session Display"
@@ -66489,12 +66489,12 @@ msgstr "使用者標籤"
 #: frappe/core/doctype/user/user.json
 #: frappe/core/doctype/user_type/user_type.json
 msgid "User Type"
-msgstr "使用者型別"
+msgstr "使用者類型"
 
 #: frappe/core/doctype/user_type/user_type.json
 #: frappe/core/doctype/user_type_module/user_type_module.json
 msgid "User Type Module"
-msgstr "使用者型別模組"
+msgstr "使用者類型模組"
 
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "User can login using Email id or Mobile number"
@@ -66771,7 +66771,7 @@ msgstr "適用以下國家"
 
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.py:320
 msgid "Valid from and valid upto fields are mandatory for the cumulative"
-msgstr "請為累積型別維護生效和失效日期"
+msgstr "請為累積類型維護生效和失效日期"
 
 #: erpnext/buying/doctype/supplier_quotation/supplier_quotation.py:169
 msgid "Valid till Date cannot be before Transaction Date"
@@ -66851,7 +66851,7 @@ msgstr "計價（I-K）"
 #: erpnext/stock/report/stock_balance/stock_balance.js:101
 #: erpnext/stock/report/stock_ledger/stock_ledger.js:114
 msgid "Valuation Field Type"
-msgstr "計價欄位型別"
+msgstr "計價欄位類型"
 
 #: erpnext/stock/doctype/item/item.json
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:63
@@ -66918,11 +66918,11 @@ msgstr "按銷售發票的物料計價單價（僅限內部調撥）"
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:2292
 #: erpnext/controllers/accounts_controller.py:3304
 msgid "Valuation type charges can not be marked as Inclusive"
-msgstr "計價型別費用不可標記為含稅"
+msgstr "計價類型費用不可標記為含稅"
 
 #: erpnext/public/js/controllers/accounts.js:228
 msgid "Valuation type charges can not marked as Inclusive"
-msgstr "估值型別罪名不能標記為包容性"
+msgstr "估值類型罪名不能標記為包容性"
 
 #: frappe/automation/doctype/milestone/milestone.json
 #: frappe/core/doctype/defaultvalue/defaultvalue.json
@@ -67357,7 +67357,7 @@ msgstr "檢視單據"
 
 #: frappe/core/doctype/user/user.js:151
 msgid "View Doctype Permissions"
-msgstr "檢視文件型別許可權"
+msgstr "檢視文件類型許可權"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.js:248
 msgid "View Exchange Gain/Loss Journals"
@@ -67430,7 +67430,7 @@ msgstr "檢視切換器"
 
 #: erpnext/selling/report/customer_acquisition_and_loyalty/customer_acquisition_and_loyalty.js:8
 msgid "View Type"
-msgstr "檢視型別"
+msgstr "檢視類型"
 
 #: frappe/website/doctype/website_settings/website_settings.js:16
 msgid "View Website"
@@ -67493,12 +67493,12 @@ msgstr "虛擬"
 #: frappe/model/virtual_doctype.py:76
 #, python-brace-format
 msgid "Virtual DocType {} requires a static method called {} found {}"
-msgstr "虛擬文件型別{}需要名為{}的靜態方法，找到{}"
+msgstr "虛擬文件類型{}需要名為{}的靜態方法，找到{}"
 
 #: frappe/model/virtual_doctype.py:89
 #, python-brace-format
 msgid "Virtual DocType {} requires overriding an instance method called {} found {}"
-msgstr "虛擬文件型別{}需要重寫名為{}的例項方法，找到{}"
+msgstr "虛擬文件類型{}需要重寫名為{}的例項方法，找到{}"
 
 #: frappe/core/doctype/doctype/doctype.py:1715
 msgid "Virtual tables must be virtual fields"
@@ -67634,7 +67634,7 @@ msgstr "單據數量"
 #: erpnext/accounts/doctype/gl_entry/gl_entry.json
 #: erpnext/accounts/report/general_ledger/general_ledger.py:762
 msgid "Voucher Subtype"
-msgstr "源憑證業務型別"
+msgstr "源憑證業務類型"
 
 #: banking/src/components/features/ActionLog/ActionLogDialogBody.tsx:390
 #: erpnext/accounts/doctype/advance_payment_ledger_entry/advance_payment_ledger_entry.json
@@ -67676,7 +67676,7 @@ msgstr "源憑證業務型別"
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:179
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:68
 msgid "Voucher Type"
-msgstr "憑證型別"
+msgstr "憑證類型"
 
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.py:208
 #, python-brace-format
@@ -67776,7 +67776,7 @@ msgstr "倉庫資訊"
 #: erpnext/stock/report/stock_ageing/stock_ageing.js:23
 #: erpnext/stock/report/stock_balance/stock_balance.js:94
 msgid "Warehouse Type"
-msgstr "倉庫型別"
+msgstr "倉庫類型"
 
 #: erpnext/stock/report/warehouse_wise_stock_balance/warehouse_wise_stock_balance.json
 #: erpnext/stock/workspace/stock/stock.json
@@ -68488,7 +68488,7 @@ msgstr "當你預先支付某項費用（例如年度保險）時，這筆費用
 #: frappe/desk/doctype/workspace_shortcut/workspace_shortcut.json
 #: frappe/public/js/frappe/widgets/widget_dialog.js:481
 msgid "Which view of the associated DocType should this shortcut take you to?"
-msgstr "此快捷方式應跳轉至關聯文件型別的哪個檢視？"
+msgstr "此快捷方式應跳轉至關聯文件類型的哪個檢視？"
 
 #: erpnext/accounts/doctype/account/account.py:411
 #, python-brace-format
@@ -69004,7 +69004,7 @@ msgstr "工站狀態"
 #: erpnext/manufacturing/workspace/manufacturing/manufacturing.json
 #: erpnext/workspace_sidebar/manufacturing.json
 msgid "Workstation Type"
-msgstr "工站型別"
+msgstr "工站類型"
 
 #: erpnext/manufacturing/doctype/workstation_working_hour/workstation_working_hour.json
 msgid "Workstation Working Hour"
@@ -69288,12 +69288,12 @@ msgstr "您無權訪問此資源"
 #: frappe/permissions.py:456
 #, python-brace-format
 msgid "You are not allowed to access this {0} record because it is linked to {1} '{2}' in field {3}"
-msgstr "無許可權訪問{0} 型別單據，連結欄位 {3} 引用了你無權訪問的 {1} '{2}'"
+msgstr "無許可權訪問{0} 類型單據，連結欄位 {3} 引用了你無權訪問的 {1} '{2}'"
 
 #: frappe/permissions.py:445
 #, python-brace-format
 msgid "You are not allowed to access this {0} record because it is linked to {1} '{2}' in row {3}, field {4}"
-msgstr "無許可權訪問 {0} 型別單據，第{3}行，連結欄位 {4} 引用了你無權訪問的 {1} '{2}'"
+msgstr "無許可權訪問 {0} 類型單據，第{3}行，連結欄位 {4} 引用了你無權訪問的 {1} '{2}'"
 
 #: frappe/public/js/frappe/views/kanban/kanban_board.bundle.js:68
 msgid "You are not allowed to create columns"
@@ -69321,7 +69321,7 @@ msgstr "您無權編輯此報表"
 #: frappe/permissions.py:653
 #, python-brace-format
 msgid "You are not allowed to export {} doctype"
-msgstr "未被授權匯出單據型別{}"
+msgstr "未被授權匯出單據類型{}"
 
 #: frappe/public/js/frappe/views/treeview.js:468
 msgid "You are not allowed to print this report"
@@ -69509,7 +69509,7 @@ msgstr "若多個使用者從同一網路登入，可在此設定較高值"
 
 #: erpnext/manufacturing/doctype/workstation/workstation.js:59
 msgid "You can set it as a machine name or operation type. For example, stiching machine 12"
-msgstr "可設定為機器名稱或工序型別，例如：縫紉機12號"
+msgstr "可設定為機器名稱或工序類型，例如：縫紉機12號"
 
 #: frappe/desk/query_report.py:450
 msgid "You can try changing the filters of your report."
@@ -69564,7 +69564,7 @@ msgstr "有物料清單的物料價格不可手工設定"
 
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.py:423
 msgid "You cannot create a dashboard chart from single DocTypes"
-msgstr "不能為單記錄單據型別建立統計圖表"
+msgstr "不能為單記錄單據類型建立統計圖表"
 
 #: erpnext/accounts/doctype/accounting_period/accounting_period.py:149
 #, python-brace-format
@@ -69586,7 +69586,7 @@ msgstr "同一科目不可同時有借方和貸方。"
 
 #: erpnext/projects/doctype/project_type/project_type.py:25
 msgid "You cannot delete Project Type 'External'"
-msgstr "您不能刪除“外部”型別專案"
+msgstr "您不能刪除“外部”類型專案"
 
 #: erpnext/setup/doctype/department/department.js:19
 msgid "You cannot edit root node."
@@ -69729,7 +69729,7 @@ msgstr "您的積分不足以兌換"
 #: frappe/website/doctype/web_form/web_form.py:1166
 #, python-brace-format
 msgid "You don't have permission to access the {0} DocType."
-msgstr "您無權訪問{0}文件型別"
+msgstr "您無權訪問{0}文件類型"
 
 #: frappe/utils/response.py:299 frappe/utils/response.py:303
 msgid "You don't have permission to access this file"
@@ -70359,7 +70359,7 @@ msgstr "已應用折扣"
 #: erpnext/selling/report/sales_person_commission_summary/sales_person_commission_summary.py:47
 #: erpnext/selling/report/sales_person_wise_transaction_summary/sales_person_wise_transaction_summary.py:67
 msgid "doc_type"
-msgstr "文件型別"
+msgstr "文件類型"
 
 #: erpnext/accounts/doctype/coupon_code/coupon_code.json
 msgid "e.g. \"Summer Holiday 2019 Offer 20\""
@@ -71053,7 +71053,7 @@ msgstr "{0}"
 #: frappe/public/js/frappe/ui/toolbar/search_utils.js:204
 #, python-brace-format
 msgid "{0} ${skip_list ? \"\" : type}"
-msgstr "{0} ${skip_list ? \"\" : 型別}"
+msgstr "{0} ${skip_list ? \"\" : 類型}"
 
 #: frappe/public/js/frappe/ui/toolbar/search_utils.js:209
 #, python-brace-format
@@ -71256,7 +71256,7 @@ msgstr "{0}科目不屬於公司{1}"
 #: erpnext/accounts/doctype/payment_ledger_entry/payment_ledger_entry.py:63
 #, python-brace-format
 msgid "{0} account is not of type {1}"
-msgstr "{0}科目型別不是{1}"
+msgstr "{0}科目類型不是{1}"
 
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.py:491
 #, python-brace-format
@@ -71776,7 +71776,7 @@ msgstr "{0} 不是 {1} 的下級"
 #: frappe/core/doctype/document_naming_rule/document_naming_rule.py:50
 #, python-brace-format
 msgid "{0} is not a field of doctype {1}"
-msgstr "{0}不是文件型別{1}的欄位"
+msgstr "{0}不是文件類型{1}的欄位"
 
 #: erpnext/accounts/doctype/cost_center/cost_center.py:53
 #, python-brace-format
@@ -71806,7 +71806,7 @@ msgstr "{0}不是有效的Cron表示式"
 #: frappe/public/js/frappe/form/controls/dynamic_link.js:25
 #, python-brace-format
 msgid "{0} is not a valid DocType for Dynamic Link"
-msgstr "{0}不是有效的動態連結文件型別"
+msgstr "{0}不是有效的動態連結文件類型"
 
 #: frappe/email/doctype/email_group/email_group.py:140
 #: frappe/utils/__init__.py:196 frappe/utils/__init__.py:211
@@ -71842,7 +71842,7 @@ msgstr "{0}不是有效的工作流狀態。請更新您的工作流，然後重
 #: frappe/permissions.py:845
 #, python-brace-format
 msgid "{0} is not a valid parent DocType for {1}"
-msgstr "{0}不是{1}的有效父文件型別"
+msgstr "{0}不是{1}的有效父文件類型"
 
 #: frappe/permissions.py:865
 #, python-brace-format
@@ -71915,7 +71915,7 @@ msgstr "{0}未被設定為任一物料的的預設供應商。"
 #: frappe/printing/doctype/print_format/print_format.py:176
 #, python-brace-format
 msgid "{0} is now default print format for {1} doctype"
-msgstr "{0}現在是{1}型別的預設列印格式"
+msgstr "{0}現在是{1}類型的預設列印格式"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:2973
 #, python-brace-format
@@ -72210,7 +72210,7 @@ msgstr "{0} 個受限單據"
 #: frappe/public/js/frappe/roles_editor.js:90
 #, python-brace-format
 msgid "{0} role does not have permission on any doctype"
-msgstr "角色 {0} 無單據型別許可權"
+msgstr "角色 {0} 無單據類型許可權"
 
 #: frappe/model/document.py:1935
 #, python-brace-format
@@ -72595,7 +72595,7 @@ msgstr "透過上傳CSV檔案 {0} {1}"
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:225
 #, python-brace-format
 msgid "{0} {1}: 'Profit and Loss' type account {2} not allowed in Opening Entry"
-msgstr "{0} {1}：“損益”科目型別{2}不允許開帳憑證"
+msgstr "{0} {1}：“損益”科目類型{2}不允許開帳憑證"
 
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:251
 #: erpnext/accounts/doctype/payment_ledger_entry/payment_ledger_entry.py:86
@@ -72607,7 +72607,7 @@ msgstr "{0} {1}科目{2}不屬於公司{3}"
 #: erpnext/accounts/doctype/payment_ledger_entry/payment_ledger_entry.py:74
 #, python-brace-format
 msgid "{0} {1}: Account {2} is a Group Account and group accounts cannot be used in transactions"
-msgstr "{0} {1}:  {2} 是組型別科目，不能用於業務交易中"
+msgstr "{0} {1}:  {2} 是組類型科目，不能用於業務交易中"
 
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:246
 #: erpnext/accounts/doctype/payment_ledger_entry/payment_ledger_entry.py:81
@@ -72766,7 +72766,7 @@ msgstr "{0}：行{2}中的欄位{1}無法隱藏，並且在沒有預設情況下
 #: frappe/core/doctype/doctype/doctype.py:1348
 #, python-brace-format
 msgid "{0}: Field {1} of type {2} cannot be mandatory"
-msgstr "{0}：型別{2}的欄位{1}不能是必需的"
+msgstr "{0}：類型{2}的欄位{1}不能是必需的"
 
 #: frappe/core/doctype/doctype/doctype.py:1336
 #, python-brace-format
@@ -72776,7 +72776,7 @@ msgstr "{0}：欄位名{1}在行{2}中多次出現"
 #: frappe/core/doctype/doctype/doctype.py:1471
 #, python-brace-format
 msgid "{0}: Fieldtype {1} for {2} cannot be unique"
-msgstr "{0}：{2}的欄位型別{1}不能是唯一的"
+msgstr "{0}：{2}的欄位類型{1}不能是唯一的"
 
 #: frappe/core/doctype/doctype/doctype.py:1861
 #, python-brace-format
@@ -72796,12 +72796,12 @@ msgstr "{0}：選項必須是行{2}中欄位{1}的有效DocType"
 #: frappe/core/doctype/doctype/doctype.py:1359
 #, python-brace-format
 msgid "{0}: Options required for Link or Table type field {1} in row {2}"
-msgstr "{0}：請為第{2}行中的連結或表型別欄位{1}維護選項資訊"
+msgstr "{0}：請為第{2}行中的連結或表類型欄位{1}維護選項資訊"
 
 #: frappe/core/doctype/doctype/doctype.py:1377
 #, python-brace-format
 msgid "{0}: Options {1} must be the same as doctype name {2} for the field {3}"
-msgstr "{0}：選項{1}必須與欄位{3}的單據型別名稱{2}相同"
+msgstr "{0}：選項{1}必須與欄位{3}的單據類型名稱{2}相同"
 
 #: frappe/public/js/frappe/form/workflow.js:49
 #, python-brace-format
@@ -72821,7 +72821,7 @@ msgstr "{0}：可透過{1}按需調整欄位限制"
 #: frappe/core/doctype/doctype/doctype.py:1323
 #, python-brace-format
 msgid "{0}: fieldname cannot be set to reserved field {1} in DocType"
-msgstr "{0}：欄位名稱不能設定為單據型別中的保留欄位 {1}"
+msgstr "{0}：欄位名稱不能設定為單據類型中的保留欄位 {1}"
 
 #: frappe/core/doctype/doctype/doctype.py:1314
 #, python-brace-format
@@ -72862,7 +72862,7 @@ msgstr "{0}：{1}與{2}"
 #: frappe/core/doctype/doctype/doctype.py:1492
 #, python-brace-format
 msgid "{0}:Fieldtype {1} for {2} cannot be indexed"
-msgstr "{0}：無法為{2}的欄位型別{1}生成索引"
+msgstr "{0}：無法為{2}的欄位類型{1}生成索引"
 
 #: frappe/public/js/frappe/form/quick_entry.js:203
 #, python-brace-format
