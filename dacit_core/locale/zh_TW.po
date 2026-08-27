@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dacit_core VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-08-27 01:59+0000\n"
+"POT-Creation-Date: 2026-08-27 02:45+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: zh_TW\n"
@@ -487,6 +487,35 @@ msgstr "（工作站總時間 ÷ 製造時間）× 60"
 msgid "(including)"
 msgstr "（包含）"
 
+msgid ""
+"*  *  *  *  *\n"
+"┬  ┬  ┬  ┬  ┬\n"
+"│  │  │  │  │\n"
+"│  │  │  │  └ day of week (0 - 6) (0 is Sunday)\n"
+"│  │  │  └───── month (1 - 12)\n"
+"│  │  └────────── day of month (1 - 31)\n"
+"│  └─────────────── hour (0 - 23)\n"
+"└──────────────────── minute (0 - 59)\n"
+"\n"
+"---\n"
+"\n"
+"* - Any value\n"
+"/ - Step values"
+msgstr ""
+"*  *  *  *  *\n"
+"┬  ┬  ┬  ┬  ┬\n"
+"│  │  │  │  │\n"
+"│  │  │  │  └ 星期幾 (0 - 6)（0 為星期日）\n"
+"│  │  │  └───── 月 (1 - 12)\n"
+"│  │  └────────── 日 (1 - 31)\n"
+"│  └─────────────── 時 (0 - 23)\n"
+"└──────────────────── 分 (0 - 59)\n"
+"\n"
+"---\n"
+"\n"
+"* － 任意值\n"
+"/ － 間隔值"
+
 #: erpnext/accounts/doctype/sales_taxes_and_charges_template/sales_taxes_and_charges_template.json
 msgid "* Will be calculated in the transaction."
 msgstr "*將被計算在該交易內。"
@@ -509,6 +538,27 @@ msgstr "0-30天"
 #: frappe/workflow/doctype/workflow_document_state/workflow_document_state.json
 msgid "0 - Draft; 1 - Submitted; 2 - Cancelled"
 msgstr "0 - 草稿; 1 - 已提交; 2 - 已取消"
+
+msgid ""
+"0 - too guessable: risky password.\n"
+"\n"
+"1 - very guessable: protection from throttled online attacks. \n"
+"\n"
+"2 - somewhat guessable: protection from unthrottled online attacks.\n"
+"\n"
+"3 - safely unguessable: moderate protection from offline slow-hash scenario.\n"
+"\n"
+"4 - very unguessable: strong protection from offline slow-hash scenario."
+msgstr ""
+"0 － 極易猜中：密碼有風險。\n"
+"\n"
+"1 － 很容易猜中：可抵禦有速率限制的線上攻擊。\n"
+"\n"
+"2 － 略易猜中：可抵禦無速率限制的線上攻擊。\n"
+"\n"
+"3 － 不易猜中：對離線慢速雜湊破解有中等防護力。\n"
+"\n"
+"4 － 極難猜中：對離線慢速雜湊破解有強力防護。"
 
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid ""
@@ -1863,6 +1913,9 @@ msgstr "欄位{0}已在{1}中存在"
 msgid "A file with same name {} already exists"
 msgstr "同名檔案{}已存在"
 
+msgid "A list of resources which the Client App will have access to after the user allows it. e.g. project"
+msgstr "使用者授權後，用戶端 App 可存取的資源清單。例如：project"
+
 #: frappe/integrations/doctype/oauth_client/oauth_client.json
 msgid "A list of resources which the Client App will have access to after the user allows it.<br> e.g. project"
 msgstr "資源的列表，它的客戶端應用程式必須將使用者允許後存取。 <br>如專案"
@@ -1915,6 +1968,15 @@ msgstr "每個稅種只能分派一個稅費範本， 稅種 {0} 已分派了稅
 #: erpnext/setup/doctype/sales_partner/sales_partner.json
 msgid "A third party distributor / dealer / commission agent / affiliate / reseller who sells the companies products for a commission."
 msgstr "授權銷售公司產品的第三方分銷商/經銷商/授權代理商/分支機構/轉銷商"
+
+msgid ""
+"A version identifier string for the client software.\n"
+"\n"
+"The value of the should change on any update of the client software with the same Software ID."
+msgstr ""
+"用戶端軟體的版本識別字串。\n"
+"\n"
+"每次更新用戶端軟體時都應變更此值。"
 
 #: frappe/integrations/doctype/oauth_client/oauth_client.json
 msgid ""
@@ -5516,6 +5578,12 @@ msgstr "允許往來對象"
 msgid "Allowing DocType, DocType. Be careful!"
 msgstr "修改核心單據類型：DocType 。請格外小心！"
 
+msgid "Allows clients to fetch metadata from the /.well-known/oauth-authorization-server endpoint. Reference: RFC8414"
+msgstr "允許用戶端由 /.well-known/oauth-authorization-server 端點取得中繼資料。參考：RFC8414"
+
+msgid "Allows clients to fetch metadata from the /.well-known/oauth-protected-resource endpoint. Reference: RFC9728"
+msgstr "允許用戶端由 /.well-known/oauth-protected-resource 端點取得中繼資料。參考：RFC9728"
+
 #: frappe/integrations/doctype/oauth_settings/oauth_settings.json
 msgid "Allows clients to fetch metadata from the <code>/.well-known/oauth-authorization-server</code> endpoint. Reference: <a href=\"https://datatracker.ietf.org/doc/html/rfc8414\">RFC8414</a>"
 msgstr "允許客戶端從<code>/.well-known/oauth-authorization-server</code>端點取得後設資料。參考<a href=\"https://datatracker.ietf.org/doc/html/rfc8414\">RFC8414</a>"
@@ -5527,6 +5595,12 @@ msgstr "允許客戶端從<code>/.well-known/oauth-protected-resource</code>端�
 #: frappe/integrations/doctype/oauth_settings/oauth_settings.json
 msgid "Allows clients to register themselves without manual intervention. Registration creates a <b>OAuth Client</b> entry. Reference: <a href=\"https://datatracker.ietf.org/doc/html/rfc7591\">RFC7591</a>"
 msgstr "允許客戶端在無需人工干預的情況下自行註冊。註冊將建立<b>OAuth 客戶端</b>條目。參考：<a href=\"https://datatracker.ietf.org/doc/html/rfc7591\">RFC7591</a>"
+
+msgid "Allows clients to register themselves without manual intervention. Registration creates a OAuth Client entry. Reference: RFC7591"
+msgstr "允許用戶端自行註冊而不需人工介入。註冊時會建立一筆 OAuth Client 紀錄。參考：RFC7591"
+
+msgid "Allows clients to view this as an Authorization Server when querying the /.well-known/oauth-protected-resource end point."
+msgstr "允許用戶端在查詢 /.well-known/oauth-protected-resource 端點時，將本站視為授權伺服器。"
 
 #: frappe/integrations/doctype/social_login_key/social_login_key.json
 msgid "Allows clients to view this as an Authorization Server when querying the <code>/.well-known/oauth-protected-resource</code> end point."
@@ -6106,6 +6180,10 @@ msgstr "應用名稱（客戶端名稱）"
 #, python-brace-format
 msgid "App not found for module: {0}"
 msgstr "未找到模組{0}對應的應用"
+
+#: frappe/desk/doctype/notification_log/notification_log.json
+msgid "App that produced this notification; used to scope app-specific panels. Derived from the reference document when not set explicitly."
+msgstr "產生此通知的 App，用於區隔各 App 專屬面板。未設定時由參照單據推導。"
 
 #: frappe/__init__.py:1133
 #, python-brace-format
@@ -7564,6 +7642,12 @@ msgstr "附加到名稱必須是字串或整數"
 #: frappe/desk/doctype/notification_log/notification_log.json
 msgid "Attachment"
 msgstr "附件"
+
+#: frappe/core/doctype/docfield/docfield.json
+#: frappe/custom/doctype/custom_field/custom_field.json
+#: frappe/custom/doctype/customize_form_field/customize_form_field.json
+msgid "Attachment Gallery"
+msgstr "附件圖庫"
 
 #: frappe/email/doctype/email_account/email_account.json
 #: frappe/email/doctype/email_domain/email_domain.json
@@ -11822,6 +11906,10 @@ msgstr "類別明細"
 msgid "Category Name"
 msgstr "分類名稱"
 
+#: frappe/email/doctype/notification/notification.json
+msgid "Category for the in-app notification. Used for filtering and per-user email preferences."
+msgstr "應用程式內通知的分類。用於篩選及各使用者的郵件偏好設定。"
+
 msgid "Category-wise Asset Value"
 msgstr "各類別資產金額"
 
@@ -11945,6 +12033,15 @@ msgstr "庫存金額變動"
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1082
 msgid "Change the account type to Receivable or select a different account."
 msgstr "請將科目類型改為應收或選擇其他科目"
+
+msgid ""
+"Change the starting / current sequence number of an existing series. \n"
+"\n"
+"Warning: Incorrectly updating counters can prevent documents from getting created."
+msgstr ""
+"變更既有編號規則的起始／目前流水號。\n"
+"\n"
+"警告：錯誤地更新計數器可能導致單據編號無法正常運作。"
 
 #: frappe/core/doctype/document_naming_settings/document_naming_settings.json
 msgid ""
@@ -12347,6 +12444,10 @@ msgstr "子節點只可建立在組類節點下"
 msgid "Child query fields for '{0}' must be a list or tuple."
 msgstr "“{0}”的子查詢欄位必須為列表或元組。"
 
+#: erpnext/setup/doctype/transaction_deletion_record_to_delete/transaction_deletion_record_to_delete.json
+msgid "Child tables that will also be deleted"
+msgstr "一併刪除的子表"
+
 #: erpnext/stock/doctype/warehouse/warehouse.py:103
 msgid "Child warehouse exists for this warehouse. You can not delete this warehouse."
 msgstr "因倉庫已是其它倉庫的父倉庫。不允許刪除。"
@@ -12506,6 +12607,9 @@ msgstr "點選自定義新增第一個小部件"
 #: frappe/website/doctype/web_form/templates/web_form.html:165
 msgid "Click here"
 msgstr "點選此處"
+
+msgid "Click here to learn about token-based authentication"
+msgstr "點此了解權杖式驗證"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.js:718
 msgid "Click on 'Get Finished Goods for Manufacture' to fetch the items from the above Sales Orders. Items only for which a BOM is present will be fetched."
@@ -13607,6 +13711,10 @@ msgstr "公司帳戶必須指定公司"
 msgid "Company is mandatory for generating an invoice. Please set a default company in Global Defaults."
 msgstr "生成發票必須指定公司，請在全域性設定中設定預設公司"
 
+#: erpnext/setup/doctype/transaction_deletion_record_to_delete/transaction_deletion_record_to_delete.json
+msgid "Company link field name used for filtering (optional - leave empty to delete all records)"
+msgstr "用於篩選的公司連結欄位名稱（選填 —— 留空則刪除所有紀錄）"
+
 #: erpnext/setup/doctype/company/company.js:234
 msgid "Company name not same"
 msgstr "公司名不一樣"
@@ -13832,6 +13940,14 @@ msgid "Compose Email"
 msgstr "寫郵件"
 
 #: erpnext/assets/doctype/asset/asset.json
+msgid "Composite Asset"
+msgstr "組合資產"
+
+#: erpnext/assets/doctype/asset/asset.json
+msgid "Composite Component"
+msgstr "組合元件"
+
+#: erpnext/assets/doctype/asset/asset.json
 msgid "Comprehensive Insurance"
 msgstr "綜合保險"
 
@@ -13929,6 +14045,17 @@ msgstr "設定編號規則"
 #, python-brace-format
 msgid "Configure columns for {0}"
 msgstr "為{0}配置列"
+
+msgid ""
+"Configure how amended documents will be named.\n"
+"\n"
+"Default behaviour is to follow an amend counter which adds a number to the end of the original name indicating the amended version. \n"
+"\n"
+"Default Naming will make the amended document to behave same as new documents."
+msgstr ""
+"設定修訂單據的編號方式。\n"
+"\n"
+"預設行為是沿用修訂計數器，在原單號後加上流水號。"
 
 #: frappe/core/doctype/document_naming_settings/document_naming_settings.json
 msgid ""
@@ -15709,6 +15836,10 @@ msgstr "透過入口網站建立"
 #, python-brace-format
 msgid "Created {0} scorecards for {1} between:"
 msgstr "已為{1}建立{0}張計分卡，時間範圍："
+
+#: erpnext/setup/doctype/employee/employee.json
+msgid "Creates a User account for this employee using the Preferred, Company, or Personal email."
+msgstr "以此員工的慣用、公司或個人電子信箱建立使用者帳號。"
 
 #: erpnext/stock/doctype/item/item.json
 msgid "Creates a single grouped asset instead of individual assets when purchased in bulk."
@@ -18178,6 +18309,23 @@ msgstr "預設供應商組"
 msgid "Default Target Warehouse"
 msgstr "預設收料倉"
 
+#, python-brace-format, python-format
+msgid ""
+"Default Template\n"
+"Uses Jinja Templating and all the fields of Address (including Custom Fields if any) will be available\n"
+"{{ address_line1 }}&lt;br&gt;\n"
+"{% if address_line2 %}{{ address_line2 }}&lt;br&gt;{% endif -%}\n"
+"{{ city }}&lt;br&gt;\n"
+"{% if state %}{{ state }}&lt;br&gt;{% endif -%}\n"
+"{% if pincode %} PIN:  {{ pincode }}&lt;br&gt;{% endif -%}\n"
+"{{ country }}&lt;br&gt;\n"
+"{% if phone %}Phone: {{ phone }}&lt;br&gt;{% endif -%}\n"
+"{% if fax %}Fax: {{ fax }}&lt;br&gt;{% endif -%}\n"
+"{% if email_id %}Email: {{ email_id }}&lt;br&gt;{% endif -%}"
+msgstr ""
+"預設範本\n"
+"使用 Jinja 樣板，地址的所有欄位（包含自訂欄位）皆可使用"
+
 #: frappe/printing/doctype/print_format_field_template/print_format_field_template.json
 msgid "Default Template For Field"
 msgstr "欄位的預設範本"
@@ -18494,6 +18642,10 @@ msgstr "刪除看板"
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.json
 msgid "Delete Leads and Addresses"
 msgstr "刪除銷售線索與地址"
+
+#: erpnext/crm/doctype/appointment_booking_settings/appointment_booking_settings.json
+msgid "Delete Permanently"
+msgstr "永久刪除"
 
 #: frappe/public/js/form_builder/components/Section.vue:125
 msgctxt "Title of confirmation dialog"
@@ -20322,6 +20474,10 @@ msgstr "待刪除的單據類型"
 msgid "DocTypes cannot be modified, please use {0} instead"
 msgstr "文件類型不可修改，請使用 {0}"
 
+#: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.json
+msgid "DocTypes that will NOT be deleted."
+msgstr "不會被刪除的單據類型。"
+
 #: erpnext/templates/pages/search_help.py:22
 msgid "Docs Search"
 msgstr "單據搜尋"
@@ -20928,6 +21084,10 @@ msgstr "下拉選單"
 #: frappe/core/doctype/duckdb_sync/duckdb_sync.json
 msgid "DuckDB Sync"
 msgstr "DuckDB 同步"
+
+#: frappe/core/doctype/duckdb_sync_item/duckdb_sync_item.json
+msgid "DuckDB Sync Item"
+msgstr "DuckDB 同步項目"
 
 #: frappe/desk/doctype/todo/todo.json
 msgid "Due Date"
@@ -22314,6 +22474,14 @@ msgstr "在報價單、銷售訂單、銷售發票、POS 發票、潛在客戶�
 msgid "Enable YouTube Tracking"
 msgstr "啟用YouTube追蹤"
 
+#: frappe/custom/doctype/customize_form/customize_form.json
+msgid "Enable bulk edit for child table fields in Form view."
+msgstr "在表單檢視中啟用子表欄位的批次編輯。"
+
+#: frappe/core/doctype/doctype/doctype.json
+msgid "Enable bulk update of this field across child table rows."
+msgstr "啟用此欄位跨子表列的批次更新。"
+
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "Enable cost center, projects and other custom accounting dimensions"
 msgstr "啟用成本中心、專案及其他自訂會計維度"
@@ -23076,6 +23244,10 @@ msgstr "活動類別"
 msgid "Event Frequency"
 msgstr "事件頻率"
 
+#: frappe/desk/doctype/event_notifications/event_notifications.json
+msgid "Event Notifications"
+msgstr "活動通知"
+
 #: frappe/desk/doctype/event/event.json
 #: frappe/desk/doctype/event_participants/event_participants.json
 msgid "Event Participants"
@@ -23345,6 +23517,10 @@ msgstr "豁免角色"
 #: erpnext/setup/setup_wizard/data/marketing_source.txt:5
 msgid "Exhibition"
 msgstr "展會"
+
+#: erpnext/assets/doctype/asset/asset.json
+msgid "Existing Asset"
+msgstr "既有資產"
 
 #: erpnext/setup/doctype/company/company.json
 msgid "Existing Company"
@@ -24701,6 +24877,12 @@ msgstr "過濾JSON"
 msgid "Filters Section"
 msgstr "過濾條件"
 
+#: frappe/core/doctype/docfield/docfield.json
+#: frappe/custom/doctype/custom_field/custom_field.json
+#: frappe/custom/doctype/customize_form_field/customize_form_field.json
+msgid "Filters applied to Link queries and Attachment Gallery files."
+msgstr "套用於連結查詢與附件圖庫檔案的篩選條件。"
+
 #: erpnext/manufacturing/doctype/master_production_schedule/master_production_schedule.js:158
 msgid "Filters for Material Requests"
 msgstr "物料申請篩選條件"
@@ -24720,6 +24902,9 @@ msgstr "已儲存過濾條件"
 #: frappe/core/doctype/report/report.json
 msgid "Filters will be accessible via <code>filters</code>. <br><br>Send output as <code>result = [result]</code>, or for old style <code>data = [columns], [result]</code>"
 msgstr "過濾器可透過<code>filters</code>存取。<br><br>傳送輸出為<code>result = [result]</code>，或使用舊格式<code>data = [columns], [result]</code>"
+
+msgid "Filters will be accessible via filters. Send output as result = [result], or for old style data = [columns], [result]"
+msgstr "篩選條件可透過 filters 取用。輸出請使用 result = [result]，或舊式寫法 data = [columns], [result]"
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:133
 #, python-brace-format
@@ -25549,6 +25734,9 @@ msgstr "工單"
 msgid "For a dynamic subject, use Jinja tags like this: <code>{{ doc.name }} Delivered</code>"
 msgstr "如需動態主題，請使用Jinja標籤，例如：<code>{{ doc.name }} 已交付</code>"
 
+msgid "For a dynamic subject, use Jinja tags like this: {{ doc.name }} Delivered"
+msgstr "若需動態主旨，請使用 Jinja 標籤，例如：{{ doc.name }} 已送達"
+
 #: erpnext/controllers/status_updater.py:292
 #, python-brace-format
 msgid "For an item {0}, quantity must be negative number"
@@ -25596,6 +25784,9 @@ msgstr "例如: {} Open"
 #: frappe/website/doctype/web_form/web_form.json
 msgid "For help see <a href=\"https://frappeframework.com/docs/user/en/guides/portal-development/web-forms\" target=\"_blank\" rel=\"noopener noreferrer\">Client Script API and Examples</a>"
 msgstr "如需說明，請參閱 <a href=\"https://frappeframework.com/docs/user/en/guides/portal-development/web-forms\" target=\"_blank\" rel=\"noopener noreferrer\">客戶端指令碼 API 和示例</a>"
+
+msgid "For help see Client Script API and Examples"
+msgstr "說明請參閱 Client Script API 與範例"
 
 #: erpnext/accounts/doctype/loyalty_program_collection/loyalty_program_collection.json
 msgid "For how much spent = 1 Loyalty Point"
@@ -25853,6 +26044,10 @@ msgstr "Frappe"
 #: erpnext/crm/doctype/crm_settings/crm_settings.json
 msgid "Frappe CRM"
 msgstr "Frappe CRM"
+
+#: erpnext/crm/doctype/frappe_crm_allowed_user/frappe_crm_allowed_user.json
+msgid "Frappe CRM Allowed User"
+msgstr "Frappe CRM 允許的使用者"
 
 #: frappe/public/js/frappe/ui/theme_switcher.js:59
 msgid "Frappe Light"
@@ -27839,6 +28034,10 @@ msgstr "請求頭必須為字典類型"
 msgid "Heading"
 msgstr "標題"
 
+#: frappe/email/doctype/notification/notification.json
+msgid "Headline of the in-app notification. Falls back to Subject if left blank. Supports Jinja."
+msgstr "應用程式內通知的標題。留空則沿用郵件主旨。支援 Jinja。"
+
 #: erpnext/accounts/doctype/account/account.json
 msgid "Heads (or groups) against which Accounting Entries are made and balances are maintained."
 msgstr "科目（組），用於日記帳憑證記帳以及計算其餘額"
@@ -28137,6 +28336,9 @@ msgstr "隱藏週末"
 #: frappe/core/doctype/user_permission/user_permission.json
 msgid "Hide descendant records of <b>For Value</b>."
 msgstr "隱藏下層節點<b>值</b>"
+
+msgid "Hide descendant records of For Value."
+msgstr "隱藏「對應值」的下層紀錄。"
 
 #: frappe/public/js/frappe/form/layout.js:296
 msgid "Hide details"
@@ -28606,6 +28808,9 @@ msgstr "若工序被拆分為子工序，可在此處新增"
 msgid "If blank, parent Warehouse Account or company default will be considered in transactions"
 msgstr "如果為空，則取父倉庫或公司主資料裡預設的存貨科目"
 
+msgid "If checked, Prepared Report will not be enabled automatically on slow runs."
+msgstr "勾選後，執行緩慢時不會自動啟用「預先產生報表」。"
+
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
 msgid "If checked, Rejected Quantity will be included while making Purchase Invoice from Purchase Receipt."
 msgstr "如勾選，從採購入庫建立採購發票時包含被退貨數量"
@@ -28778,6 +28983,9 @@ msgstr "如勾選，則為POS交易中的找零自動生成日記帳憑證"
 msgid "If enabled, only System Managers can upload public files. Other users can't see the checkbox <i>Is Private</i> in the upload dialog."
 msgstr "如果啟用，只有系統管理員可以上傳公共檔案。其他使用者在上傳對話方塊中看不到 <i>私有？</i> 核取方塊。"
 
+msgid "If enabled, only System Managers can upload public files. Other users can't see the checkbox Is Private in the upload dialog."
+msgstr "啟用後，僅系統管理員可上傳公開檔案。其他使用者在上傳對話框中不會看到「私人」核取方塊。"
+
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "If enabled, rule matching algorithm will run every hour"
 msgstr "啟用後，規則比對演算法將每小時執行一次"
@@ -28849,6 +29057,9 @@ msgstr "若啟用，系統將使用物料主資料、物料組或品牌中設定
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "If enabled, the system will use the moving average valuation method to calculate the valuation rate for the batched items and will not consider the individual batch-wise incoming rate."
 msgstr "啟用後，系統將採用移動平均計價法計算批次物料計價匯率，不考慮單個批次入庫匯率"
+
+msgid "If enabled, the web form can only be used with a Key from a corresponding Web Form Request."
+msgstr "啟用後，此網頁表單僅能搭配對應「網頁表單請求」所產生的金鑰使用。"
 
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.json
 msgid "If enabled, then system will only validate the pricing rule and not apply automatically. User has to manually set the discount percentage / margin / free items to validate the pricing rule"
@@ -29524,6 +29735,10 @@ msgstr "分"
 #: frappe/core/report/prepared_report_analytics/prepared_report_analytics.js:19
 msgid "In Minutes"
 msgstr "分鐘"
+
+#: erpnext/crm/doctype/appointment_booking_settings/appointment_booking_settings.json
+msgid "In Minutes (min: 15 mins, max: 60 mins)"
+msgstr "以分鐘計（最少 15 分鐘，最多 60 分鐘）"
 
 #: erpnext/accounts/report/accounts_payable/accounts_payable.js:149
 #: erpnext/accounts/report/accounts_receivable/accounts_receivable.js:181
@@ -36325,6 +36540,9 @@ msgstr "地圖檢視"
 msgid "Map columns from {0} to fields in {1}"
 msgstr "將{0}的列對映到{1}的欄位"
 
+msgid "Map route parameters into form variables. Example /project/&lt;name&gt;"
+msgstr "將路由參數對應為表單變數。範例 /project/&lt;name&gt;"
+
 #: frappe/website/doctype/web_page/web_page.json
 msgid "Map route parameters into form variables. Example <code>/project/&lt;name&gt;</code>"
 msgstr "將路由引數對映到表單變數。示例<code>/project/&lt;name&gt;</code>"
@@ -36422,6 +36640,10 @@ msgstr "標記為已關閉"
 #: frappe/public/js/frappe/ui/notifications/notifications.js:49
 msgid "Mark all as read"
 msgstr "全部標記為已讀"
+
+#: erpnext/crm/doctype/appointment_booking_settings/appointment_booking_settings.json
+msgid "Mark as Closed"
+msgstr "標記為已結案"
 
 #: frappe/core/doctype/communication/communication.js:78
 #: frappe/core/doctype/communication/communication_list.js:19
@@ -36936,10 +37158,19 @@ msgstr "已掃描物料{0}的最大數量"
 msgid "Maximum sample quantity that can be retained"
 msgstr "可保留最大樣品數"
 
+#: frappe/core/doctype/system_settings/system_settings.json
+msgid "Maximum total size a ZIP archive is allowed to expand to when extracted."
+msgstr "ZIP 壓縮檔解壓縮後所允許的總容量上限。"
+
 #: frappe/model/rename_doc.py:681
 #, python-brace-format
 msgid "Maximum {0} rows allowed"
 msgstr "僅允許最多{0}行"
+
+#: frappe/desk/doctype/event/event.json
+#: frappe/desk/doctype/event_participants/event_participants.json
+msgid "Maybe"
+msgstr "或許"
 
 #: frappe/public/js/frappe/list/base_list.js:968
 #: frappe/public/js/frappe/list/list_sidebar_group_by.js:168
@@ -38227,6 +38458,19 @@ msgstr ""
 "<ol><li><b>欄位：[欄位名稱]</b> - 按欄位</li><li><b>自動增量</b> - 使用資料庫的自動增量功能</li><li><b>naming_series：</b> - 按命名系列（名為 naming_series 的欄位必須存在）</li><li><b>提示</b> - 提示使用者輸入名稱</li><li><b>[series]</b> - 按字首排列系列（以點分隔）；例如 PRE。#####</li>\n"
 "<li><b>format:EXAMPLE-{MM}morewords{fieldname1}-{fieldname2}-{#####}</b> - 將所有括號內的單詞（欄位名稱、日期單詞（DD、MM、YY）、系列）替換為其值。括號外可使用任何字元。</li></ol>"
 
+#, python-brace-format
+msgid ""
+"Naming Options:\n"
+"field:[fieldname] - By Fieldnaming_series: - By Naming Series (field called naming_series must be present)Prompt - Prompt user for a name[series] - Series by prefix (separated by a dot); for example PRE.#####\n"
+"format:EXAMPLE-{MM}morewords{fieldname1}-{fieldname2}-{#####} - Replace all braced words (fieldnames, date words (DD, MM, YY), series) with their value. Outside braces, any characters can be used."
+msgstr ""
+"編號選項：\n"
+"field:[欄位名] － 依欄位值\n"
+"naming_series: － 依編號規則（單據必須有名為 naming_series 的欄位）\n"
+"Prompt － 由使用者輸入名稱\n"
+"[series] － 依前綴編號（以句點分隔），例如 PRE.#####\n"
+"format:EXAMPLE-{MM}morewords{fieldname1}-{fieldname2}-{#####} － 將所有以大括號括起的字詞（欄位名、日期字 DD／MM／YY、流水號）替換為實際值。大括號之外可使用任意字元。"
+
 #: frappe/core/doctype/doctype/doctype.json
 #: frappe/custom/doctype/customize_form/customize_form.json
 msgid "Naming Rule"
@@ -38875,6 +39119,12 @@ msgstr ""
 "以換行符分隔的允許公共客戶端URL列表（例如<code>https://frappe.io</code>），或使用<code>*</code>接受所有來源。\n"
 "<br>\n"
 "預設情況下公共客戶端受到限制。"
+
+msgid ""
+"New line separated list of allowed public client URLs (eg https://frappe.io), or * to accept all.\n"
+"\n"
+"Public clients are restricted by default."
+msgstr "以換行分隔的允許公開用戶端網址清單（例如 https://frappe.io），或填 * 接受全部。"
 
 #: frappe/integrations/doctype/oauth_settings/oauth_settings.json
 msgid "New line separated list of scope values."
@@ -40369,6 +40619,10 @@ msgstr "通知標題"
 msgid "Notification Type"
 msgstr "通知類型"
 
+#: frappe/desk/doctype/notification_type_preference/notification_type_preference.json
+msgid "Notification Type Preference"
+msgstr "通知類型偏好"
+
 #: frappe/public/js/frappe/form/templates/timeline_message_box.html:9
 msgid "Notification sent to"
 msgstr "通知已傳送至"
@@ -40719,6 +40973,9 @@ msgstr "OTP Secret已被重置。下次登入時需要重新註冊。"
 msgid "OTP placeholder should be defined as <code>{{ otp }}</code> "
 msgstr "OTP佔位符應定義為 <code>{{ otp }}</code> "
 
+msgid "OTP placeholder should be defined as {{ otp }}"
+msgstr "一次性密碼的預留位置應寫為 {{ otp }}"
+
 #: frappe/templates/includes/login/login.js:393
 msgid "OTP setup using OTP App was not completed. Please contact Administrator."
 msgstr "使用OTP應用的OTP設定未完成。請聯絡管理員。"
@@ -40910,6 +41167,11 @@ msgstr "勾選後取消單據將以實際取消日記帳，相應月份的報表
 #: erpnext/manufacturing/doctype/production_plan/production_plan.js:725
 msgid "On expanding a row in the Items to Manufacture table, you'll see an option to 'Include Exploded Items'. Ticking this includes raw materials of the sub-assembly items in the production process."
 msgstr "展開待生產物料表格行時，將顯示'包含展開項'選項。勾選後將在生產過程中包含子裝配件的原物料"
+
+#: erpnext/projects/doctype/project/project.json
+#: erpnext/projects/doctype/project/project_list.js:8
+msgid "On hold"
+msgstr "暫停中"
 
 #: frappe/public/js/frappe/ui/filters/filter.js:66
 #: frappe/public/js/frappe/ui/filters/filter.js:72
@@ -41845,6 +42107,10 @@ msgstr "選項3"
 msgid "Option {0} for field {1} is not a child table"
 msgstr "為欄位{1}設定的選項{0}未被定義為是子表"
 
+#: frappe/email/doctype/notification/notification.json
+msgid "Optional body of the in-app notification. Supports Jinja."
+msgstr "應用程式內通知的內文（選填）。支援 Jinja。"
+
 #: erpnext/accounts/doctype/account/account_tree.js:178
 msgid "Optional. Sets company's default currency, if not specified."
 msgstr "可選。設定公司的預設貨幣，如果沒有指定。"
@@ -42018,6 +42284,10 @@ msgstr "在途訂單數量：已下采購訂單尚未收貨的數量。"
 #: erpnext/stock/report/item_shortage_report/item_shortage_report.py:102
 msgid "Ordered Quantity"
 msgstr "採購數量"
+
+#: frappe/core/doctype/recorder/recorder.json
+msgid "Ordered timeline of document lifecycle methods and doc_events handlers that ran during this request, attributed to the app(s) that hook them."
+msgstr "本次請求中執行過的單據生命週期方法與 doc_events 處理常式的時間軸，並標註所屬 App。"
 
 #: erpnext/buying/doctype/supplier/supplier_dashboard.py:11
 #: erpnext/selling/doctype/customer/customer_dashboard.py:20
@@ -47958,6 +48228,9 @@ msgstr "私有檔案備份："
 msgid "ProTip: Add <code>Reference: {{ reference_doctype }} {{ reference_name }}</code> to send document reference"
 msgstr "ProTip：新增<code>Reference: {{ reference_doctype }} {{ reference_name }}</code>傳送單據引用"
 
+msgid "ProTip: Add Reference: {{ reference_doctype }} {{ reference_name }} to send document reference"
+msgstr "小技巧：加入 Reference: {{ reference_doctype }} {{ reference_name }} 即可附帶單據參照"
+
 #: erpnext/crm/doctype/prospect_opportunity/prospect_opportunity.json
 msgid "Probability"
 msgstr "成交機率"
@@ -48668,9 +48941,15 @@ msgstr "受保護檔案"
 msgid "Provide Email Address registered in company"
 msgstr "提供公司註冊信箱地址"
 
+msgid "Provide a list of allowed Doctypes for file uploads. Each line should contain one allowed Doctype. If unset, uploads to all doctypes are allowed. Example: UserItemQuotation"
+msgstr "列出允許上傳檔案的單據類型，每行一種。未設定則不限制。"
+
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Provide a list of allowed file extensions for file uploads. Each line should contain one allowed file type. If unset, all file extensions are allowed. Example: <br>CSV<br>JPG<br>PNG"
 msgstr "提供允許上傳檔案類型的列表。每行填寫一種副檔名。如果留空，則不限制上傳檔案類型。例如： <br>CSV<br>JPG<br>PNG"
+
+msgid "Provide a list of allowed file extensions for file uploads. Each line should contain one allowed file type. If unset, all file extensions are allowed. Example: CSVJPGPNG"
+msgstr "列出允許上傳的副檔名，每行一種。未設定則允許所有檔案類型。"
 
 #: frappe/core/doctype/user_social_login/user_social_login.json
 #: frappe/integrations/doctype/geolocation_settings/geolocation_settings.json
@@ -50847,6 +51126,10 @@ msgstr "應收帳款"
 msgid "Receive"
 msgstr "收款"
 
+#: frappe/desk/doctype/notification_settings/notification_settings.json
+msgid "Receive an email for notifications of these types. Remove a type to stop its emails (in-app notifications are unaffected)."
+msgstr "以下類型的通知將寄送郵件。移除某類型即停止該類型的郵件（不影響應用程式內通知）。"
+
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:123
 #: erpnext/stock/doctype/stock_entry/stock_entry.json
 #: erpnext/stock/doctype/stock_entry_type/stock_entry_type.json
@@ -51073,6 +51356,10 @@ msgstr "沖銷佇列大小"
 #: frappe/workspace_sidebar/system.json
 msgid "Recorder"
 msgstr "程式執行記錄"
+
+#: frappe/core/doctype/recorder_event/recorder_event.json
+msgid "Recorder Event"
+msgstr "記錄器事件"
 
 #: frappe/core/doctype/recorder_query/recorder_query.json
 msgid "Recorder Query"
@@ -52042,6 +52329,10 @@ msgid ""
 msgstr ""
 "在使用BOM的所有其他BOM中替換BOM。 它將替換舊的 BOM 連結，更新成本，並按照新建BOM 重新生成“BOM Explosion item”表。\n"
 "它也更新了所有BOMM的最新價格。"
+
+#: frappe/email/doctype/email_queue/email_queue.json
+msgid "Replace the message body with a placeholder once the email has been sent, so that sensitive content like password reset links is not retained in the queue."
+msgstr "郵件寄出後，將內文替換為預留位置，避免密碼重設連結等敏感內容留存。"
 
 #: frappe/core/doctype/role_replication/role_replication.js:7
 #: frappe/core/doctype/role_replication/role_replication.js:14
@@ -57768,9 +58059,16 @@ msgstr "當日期時間匹配此欄位值時傳送提醒"
 msgid "Send alert if this field's value changes"
 msgstr "如果這個欄位的值改變則傳送預警通知"
 
+#: frappe/website/doctype/contact_us_settings/contact_us_settings.json
+msgid "Send an acknowledgement email to the email address entered in the contact form."
+msgstr "寄送確認郵件至聯絡表單中所填的電子信箱。"
+
 #: frappe/desk/doctype/event/event.json
 msgid "Send an email reminder in the morning"
 msgstr "早上傳送郵件提醒"
+
+msgid "Send at the earliest this number of minutes before or after the reference datetime. The actual sending may be delayed by up to 5 minutes due to the scheduler's trigger cadence."
+msgstr "最早於參照日期時間之前或之後的這個分鐘數寄出。實際寄送時間可能因排程佇列而延後。"
 
 #: frappe/email/doctype/notification/notification.json
 msgid "Send days before or after the reference date"
@@ -58774,6 +59072,15 @@ msgstr "按物料稅範本設定"
 msgid "Set by user"
 msgstr "使用者輸入"
 
+msgid ""
+"Set context before rendering a template. Example:\n"
+"\n"
+"context.project = frappe.get_doc(\"Project\", frappe.form_dict.name)"
+msgstr ""
+"在算繪樣板前設定 context。範例：\n"
+"\n"
+"context.project = frappe.get_doc(\"Project\", frappe.form_dict.name)"
+
 #: erpnext/setup/doctype/company/company.py:550
 msgid "Set default inventory account for perpetual inventory"
 msgstr "設定永續盤存模式下的預設庫存科目"
@@ -58831,6 +59138,44 @@ msgstr "為本業務員設定物料組級的銷售目標"
 msgid "Set the Planned Start Date (an Estimated Date at which you want the Production to begin)"
 msgstr "設定計畫開始日期（預計開始生產的日期）"
 
+#, python-brace-format
+msgid ""
+"Set the filters here. For example:\n"
+"\n"
+"[{\n"
+"\tfieldname: \"company\",\n"
+"\tlabel: __(\"Company\"),\n"
+"\tfieldtype: \"Link\",\n"
+"\toptions: \"Company\",\n"
+"\tdefault: frappe.defaults.get_user_default(\"Company\"),\n"
+"\treqd: 1\n"
+"},\n"
+"{\n"
+"\tfieldname: \"account\",\n"
+"\tlabel: __(\"Account\"),\n"
+"\tfieldtype: \"Link\",\n"
+"\toptions: \"Account\",\n"
+"\treqd: 1\n"
+"}]"
+msgstr ""
+"在此設定篩選條件。範例：\n"
+"\n"
+"[{\n"
+"\tfieldname: \"company\",\n"
+"\tlabel: __(\"Company\"),\n"
+"\tfieldtype: \"Link\",\n"
+"\toptions: \"Company\",\n"
+"\tdefault: frappe.defaults.get_user_default(\"Company\"),\n"
+"\treqd: 1\n"
+"},\n"
+"{\n"
+"\tfieldname: \"account\",\n"
+"\tlabel: __(\"Account\"),\n"
+"\tfieldtype: \"Link\",\n"
+"\toptions: \"Account\",\n"
+"\treqd: 1\n"
+"}]"
+
 #: frappe/desk/doctype/number_card/number_card.json
 #, python-brace-format
 msgid ""
@@ -58872,6 +59217,28 @@ msgstr ""
 "}]\n"
 "</code></pre>"
 
+#, python-brace-format
+msgid ""
+"Set the path to a whitelisted function that will return the data for the number card in the format:\n"
+"\n"
+"\n"
+"{\n"
+"\t\"value\": value,\n"
+"\t\"fieldtype\": \"Currency\",\n"
+"\t\"route_options\": {\"from_date\": \"2023-05-23\"},\n"
+"\t\"route\": [\"query-report\", \"Permitted Documents For User\"]\n"
+"}"
+msgstr ""
+"設定一個 whitelisted 函式的路徑，該函式須以下列格式回傳數字卡的資料：\n"
+"\n"
+"\n"
+"{\n"
+"\t\"value\": value,\n"
+"\t\"fieldtype\": \"Currency\",\n"
+"\t\"route_options\": {\"from_date\": \"2023-05-23\"},\n"
+"\t\"route\": [\"query-report\", \"Permitted Documents For User\"]\n"
+"}"
+
 #: frappe/desk/doctype/number_card/number_card.json
 #, python-brace-format
 msgid ""
@@ -58902,6 +59269,10 @@ msgstr "手工設定狀態"
 #: erpnext/regional/italy/setup.py:231
 msgid "Set this if the customer is a Public Administration company."
 msgstr "如果客戶是公共管理公司，請設定此項。"
+
+#: erpnext/support/doctype/support_settings/support_settings.json
+msgid "Set this value to 0 to disable the feature."
+msgstr "將此值設為 0 可停用本功能。"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
 msgid "Set valuation rate for rejected Materials"
@@ -59981,6 +60352,15 @@ msgstr "簡單Python表示式，示例： <code class=\"language-python\">狀態
 #: erpnext/support/doctype/service_level_agreement/service_level_agreement.json
 msgid "Simple Python Expression, Example: doc.status == 'Open' and doc.issue_type == 'Bug'"
 msgstr "簡單Python表示式，示例：doc.status == 'Open' and doc.issue_type == 'Bug'"
+
+msgid "Simple Python Expression, Example: status == \"Invalid\""
+msgstr "簡易 Python 運算式，範例：status == \"Invalid\""
+
+msgid "Simple Python Expression, Example: status == 'Open' and issue_type == 'Bug'"
+msgstr "簡易 Python 運算式，範例：status == 'Open' and issue_type == 'Bug'"
+
+msgid "Simple Python Expression, Example: status in (\"Closed\", \"Cancelled\")"
+msgstr "簡易 Python 運算式，範例：status in (\"Closed\", \"Cancelled\")"
 
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.json
 msgid "Simple Python Expression, Example: territory != 'All Territories'"
@@ -62010,6 +62390,10 @@ msgstr "外包收貨訂單物料"
 msgid "Subcontracting Inward Order Received Item"
 msgstr "外包收貨訂單收貨物料"
 
+#: erpnext/subcontracting/doctype/subcontracting_inward_order_secondary_item/subcontracting_inward_order_secondary_item.json
+msgid "Subcontracting Inward Order Secondary Item"
+msgstr "委外進料訂單次要物料"
+
 #: erpnext/subcontracting/doctype/subcontracting_inward_order_service_item/subcontracting_inward_order_service_item.json
 msgid "Subcontracting Inward Order Service Item"
 msgstr "外包收貨訂單服務物料"
@@ -63723,6 +64107,9 @@ msgstr "任務描述"
 msgid "Task Name"
 msgstr "任務名稱"
 
+msgid "Task Progress"
+msgstr "任務進度"
+
 #: erpnext/projects/doctype/task_type/task_type.json
 msgid "Task Type"
 msgstr "任務類型"
@@ -64490,6 +64877,13 @@ msgstr "CSV格式區分大小寫"
 msgid "The Campaign '{0}' already exists for the {1} '{2}'"
 msgstr "活動'{0}'已存在於{1}'{2}'中"
 
+msgid ""
+"The Client ID obtained from the Google Cloud Console under \n"
+"\"APIs &amp; Services\" &gt; \"Credentials\""
+msgstr ""
+"自 Google Cloud Console 的\n"
+"「APIs &amp; Services」&gt;「Credentials」取得的用戶端 ID"
+
 #: frappe/integrations/doctype/google_settings/google_settings.json
 msgid ""
 "The Client ID obtained from the Google Cloud Console under <a href=\"https://console.cloud.google.com/apis/credentials\">\n"
@@ -64605,6 +64999,13 @@ msgstr "應用名稱將顯示在登入頁面。"
 #: frappe/public/js/frappe/views/interaction.js:323
 msgid "The attachments could not be correctly linked to the new document"
 msgstr "附件無法正確連結到新單據"
+
+msgid ""
+"The browser API key obtained from the Google Cloud Console under \n"
+"\"APIs &amp; Services\" &gt; \"Credentials\""
+msgstr ""
+"自 Google Cloud Console 的\n"
+"「APIs &amp; Services」&gt;「Credentials」取得的瀏覽器 API 金鑰"
 
 #: frappe/integrations/doctype/google_settings/google_settings.json
 msgid ""
@@ -64913,6 +65314,13 @@ msgstr "允許超訂單需求量發料百分比。例如需求100個，最多允
 #, python-brace-format
 msgid "The process for deletion of {0} data associated with {1} has been initiated."
 msgstr "刪除與{1}關聯的{0}資料的過程已啟動。"
+
+msgid ""
+"The project number obtained from Google Cloud Console under \n"
+"\"IAM &amp; Admin\" &gt; \"Settings\""
+msgstr ""
+"自 Google Cloud Console 的\n"
+"「IAM &amp; Admin」&gt;「Settings」取得的專案編號"
 
 #: frappe/integrations/doctype/google_settings/google_settings.json
 msgid ""
@@ -66039,6 +66447,9 @@ msgstr "分鐘"
 msgid "Time in mins."
 msgstr "分鐘"
 
+msgid "Time in seconds to retain QR code image on server. Min:240"
+msgstr "QR Code 圖片在伺服器上的保留秒數。最小值 240"
+
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Time in seconds to retain QR code image on server. Min:<strong>240</strong>"
 msgstr "在伺服器上保留QR碼影象的秒數。最小： <strong>240</strong>"
@@ -66449,6 +66860,26 @@ msgstr ""
 "\n"
 "<div><pre><code>New {{ doc.doctype }} #{{ doc.name }}</code></pre></div>"
 
+msgid ""
+"To add dynamic subject, use jinja tags like\n"
+"\n"
+"New {{ doc.doctype }} #{{ doc.name }}"
+msgstr ""
+"若需動態主旨，請使用 jinja 標籤，例如\n"
+"\n"
+"新 {{ doc.doctype }} #{{ doc.name }}"
+
+#, python-brace-format
+msgid ""
+"To add dynamic values from the document, use jinja tags like\n"
+"\n"
+"\n"
+"{ \"id\": \"{{ doc.name }}\" }"
+msgstr ""
+"若要帶入單據的動態值，請使用 jinja 標籤，例如\n"
+"\n"
+"{ \"id\": \"{{ doc.name }}\" }"
+
 #: frappe/integrations/doctype/webhook/webhook.json
 #, python-brace-format
 msgid ""
@@ -66572,6 +67003,9 @@ msgstr "要否決此問題，請在公司{1}中啟用“ {0}”"
 msgid "To print output use <code>print(text)</code>"
 msgstr "可呼叫print輸出結果"
 
+msgid "To print output use print(text)"
+msgstr "如需輸出結果請使用 print(text)"
+
 #: frappe/core/doctype/user_type/user_type.py:250
 #, python-brace-format
 msgid "To set the role {0} in the user {1}, kindly set the {2} field as {3} in one of the {4} record."
@@ -66606,9 +67040,15 @@ msgstr "使用Google聯絡人需啟用{0}"
 msgid "To use Google Indexing, enable <a href=\"/desk/google-settings\">Google Settings</a>."
 msgstr "啟用<a href=\"/desk/google-settings\">Google設定</a>以使用Google索引服務。"
 
+msgid "To use Google Indexing, enable Google Settings."
+msgstr "若要使用 Google 索引功能，請先啟用 Google 設定。"
+
 #: frappe/email/doctype/notification/notification.json
 msgid "To use Slack Channel, add a <a href=\"#List/Slack%20Webhook%20URL/List\">Slack Webhook URL</a>."
 msgstr "要使用 Slack 頻道, 請新增 <a href=\"#List/Slack%20Webhook%20URL/List\">Slack Webhook URL</a>。"
+
+msgid "To use Slack Channel, add a Slack Webhook URL."
+msgstr "若要使用 Slack 頻道，請先新增 Slack Webhook URL。"
 
 #: erpnext/accounts/report/asset_depreciation_ledger/asset_depreciation_ledger.py:48
 #: erpnext/assets/report/fixed_asset_register/fixed_asset_register.py:234
@@ -67593,6 +68033,15 @@ msgstr "追蹤誰檢視過"
 msgid "Track each unit with a unique serial number for warranty and return tracking. Cannot be changed after a stock transaction exists."
 msgstr "以唯一序號追蹤每一單位，供保固與退貨追蹤使用。已存在庫存交易後不可變更。"
 
+msgid ""
+"Track if your email has been opened by the recipient.\n"
+"\n"
+"Note: If you're sending to multiple recipients, even if 1 recipient reads the email, it'll be considered \"Opened\""
+msgstr ""
+"追蹤收件者是否已開啟您的郵件。\n"
+"\n"
+"注意：若寄送給多位收件者，只要其中 1 位開啟，即會標記為已開啟。"
+
 #: frappe/email/doctype/email_account/email_account.json
 msgid ""
 "Track if your email has been opened by the recipient.\n"
@@ -67665,6 +68114,10 @@ msgstr "交易記錄刪除明細"
 #: erpnext/setup/doctype/transaction_deletion_record_item/transaction_deletion_record_item.json
 msgid "Transaction Deletion Record Item"
 msgstr "業務交易刪除記錄明細"
+
+#: erpnext/setup/doctype/transaction_deletion_record_to_delete/transaction_deletion_record_to_delete.json
+msgid "Transaction Deletion Record To Delete"
+msgstr "待刪除的交易刪除紀錄"
 
 #: erpnext/accounts/doctype/gl_entry/gl_entry.json
 #: erpnext/accounts/doctype/payment_request/payment_request.json
@@ -68381,6 +68834,11 @@ msgstr ""
 "使用者允許存取後接收授權程式碼的 URI，以及失敗回應。通常是客戶端應用程式公開的 REST 端點。\n"
 "<br>例如 http://hostname/api/method/frappe.integrations.oauth2_logins.login_via_facebook"
 
+msgid ""
+"URIs for receiving authorization code once the user allows access, as well as failure responses. Typically a REST endpoint exposed by the Client App.\n"
+"e.g. http://hostname/api/method/frappe.integrations.oauth2_logins.login_via_facebook"
+msgstr "使用者授權後用以接收授權碼及失敗回應的 URI，通常是 REST 端點。"
+
 #: frappe/desk/doctype/workspace/workspace.json
 #: frappe/desk/doctype/workspace_shortcut/workspace_shortcut.json
 #: frappe/desk/doctype/workspace_sidebar_item/workspace_sidebar_item.json
@@ -68644,6 +69102,12 @@ msgstr "未處理郵件"
 #: frappe/custom/doctype/customize_form_field/customize_form_field.json
 msgid "Unique"
 msgstr "唯一"
+
+msgid ""
+"Unique ID assigned by the client developer used to identify the client software to be dynamically registered.\n"
+"\n"
+"Should remain same across multiple versions or updates of the software."
+msgstr "由用戶端開發者指定的唯一識別碼，用於識別欲動態註冊的用戶端軟體。"
 
 #: frappe/integrations/doctype/oauth_client/oauth_client.json
 msgid ""
@@ -71807,6 +72271,10 @@ msgstr "您目前使用什麼系統？"
 msgid "What kind of work do you do?"
 msgstr "您從事哪一類業務？"
 
+#: frappe/desk/doctype/notification_log/notification_log.json
+msgid "What the recipient receives by email when this notification fires. Mirrors Title/Description by default; set these to make the email differ from the in-app text."
+msgstr "此通知觸發時收件者所收到的郵件內容。預設與標題／描述相同；若要讓郵件內容不同於應用程式內通知，請另行設定。"
+
 #: frappe/public/js/frappe/ui/notifications/notifications.js:78
 msgid "What's New"
 msgstr "最新動態"
@@ -71831,6 +72299,10 @@ msgstr "勾選後僅套用累計門檻"
 #: erpnext/accounts/doctype/tax_withholding_category/tax_withholding_category.json
 msgid "When checked, only transaction threshold will be applied for transaction individually"
 msgstr "勾選後僅就個別交易套用單筆交易門檻"
+
+#: erpnext/setup/doctype/global_defaults/global_defaults.json
+msgid "When checked, the system will use the posting datetime of the document for naming the document instead of the creation datetime of the document."
+msgstr "勾選後，系統將以單據的過帳日期時間（而非建立日期時間）來編製單據編號。"
 
 #: erpnext/stock/doctype/item/item.js:1303
 msgid "When creating an Item, entering a value for this field will automatically create an Item Price at the backend."

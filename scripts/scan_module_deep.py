@@ -62,11 +62,16 @@ for r in rows:
     if r.fieldtype=="Select" and r.options:
         # naming_series 是單據編號規則，不是顯示文字 —— 翻譯會破壞單據編號。
         # 依欄位名稱判斷，比用字串樣式比對可靠（例如 "DT-" 不含 # 或 .YYYY.）。
-        bucket = "下拉選項(編號格式,不可翻)" if r.fieldname == "naming_series" else "下拉選項"
+        # 編號規則欄位不只叫 naming_series（例如 Import Supplier Invoice.invoice_series），
+        # 因此同時比對欄位名結尾與選項樣式，兩者任一符合即視為編號格式。
+        is_series_field = (r.fieldname or "").endswith("series")
+        bucket = "下拉選項"
         for opt in r.options.split("\n"):
             opt=opt.strip()
+            looks_like_series = bool(re.search(r'[-.]#|\.YYYY\.|\.MM\.|\.YY\.', opt))
+            b = "下拉選項(編號格式,不可翻)" if (is_series_field or looks_like_series) else bucket
             if un(opt) and opt not in seen:
-                seen.add(opt); out[bucket].append(f"{r.parent}.{r.fieldname} :: {opt}")
+                seen.add(opt); out[b].append(f"{r.parent}.{r.fieldname} :: {opt}")
 
 print(f"  目標 DocType {len(targets)} 個、Report {len(reports)} 個\n")
 for k in ("DocType 名稱","Report 名稱","欄位標籤","下拉選項","下拉選項(編號格式,不可翻)","欄位說明"):
