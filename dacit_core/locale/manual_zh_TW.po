@@ -2163,3 +2163,237 @@ msgstr "在伺服器端運算的 Python 運算式。以 doc.欄位名 取得本�
 msgid "Enter the Item Code that this customer uses at their end. This will be shown in Sales Orders for the customer's reference."
 msgstr "輸入本客戶端所使用的物料編號。此編號將顯示在銷售訂單上供客戶對照。"
 
+
+# ==========================================================
+# Selling / Buying / Manufacturing 模組深度掃描
+# 下拉選項、DocType 名稱與欄位說明
+#
+# 刻意未翻譯：naming_series 單據編號格式（依 fieldname 判別，含無 # 或 .YYYY. 樣式者如 'DT-'）
+#             國際條碼標準 EAN/EAN-13/EAN-8/UPC-A/GTIN-14/ISBN-10/ISBN-13
+# ==========================================================
+
+msgid "Under Withheld"
+msgstr "短扣繳"
+
+msgid "Over Withheld"
+msgstr "溢扣繳"
+
+msgid "Threshold Exemption"
+msgstr "門檻豁免"
+
+msgid "Job Card Secondary Item"
+msgstr "工單卡次要物料"
+
+msgid "Work Order Additional Item"
+msgstr "生產工單額外物料"
+
+msgid "Issue a debit note against an existing Sales Invoice to adjust the rate. The quantity will be retained from the original invoice."
+msgstr "針對既有銷售發票開立借項通知單以調整單價。數量將沿用原發票。"
+
+msgid "If checked, updates inventory; stock and accounting entries are created together. Leave unchecked if a Delivery Note is created separately."
+msgstr "勾選後會更新庫存，庫存與會計分錄一併產生。若另行建立送貨單則不要勾選。"
+
+msgid "Applicable on POS Invoice"
+msgstr "適用於 POS 發票"
+
+msgid "Transaction from which tax is withheld"
+msgstr "扣繳稅款的來源交易"
+
+msgid "Transaction for which tax is withheld"
+msgstr "被扣繳稅款的交易"
+
+msgid "Controls which tax template is auto-applied when this customer is selected on a transaction."
+msgstr "控制選用此客戶時自動套用哪一個稅率範本。"
+
+msgid "Numbers this customer uses to identify your company in their own system."
+msgstr "此客戶在其系統中用來識別貴公司的編號。"
+
+msgid "Pre-filled on payment entries for this customer. Must be a company account."
+msgstr "建立此客戶的收付款分錄時自動帶入。必須是公司科目。"
+
+msgid "All invoices and orders for this customer will be created in this currency."
+msgstr "此客戶的所有發票與訂單都將以此幣別建立。"
+
+msgid "Classify the type of market this customer belongs to, used for sales analysis and targeting."
+msgstr "歸類此客戶所屬的市場類型，用於銷售分析與目標設定。"
+
+msgid "Internal notes about this customer. Not visible on transactions or the portal."
+msgstr "關於此客戶的內部註記。不會顯示在交易單據或入口網站。"
+
+msgid "TDS/TCS is calculated at the rate defined here on every payment from this customer."
+msgstr "此客戶的每筆付款都會依此處設定的稅率計算扣繳稅額。"
+
+msgid "Users listed here can log into the customer portal to view their orders, invoices, and deliveries."
+msgstr "此處列出的使用者可登入客戶入口網站，檢視其訂單、發票與出貨紀錄。"
+
+msgid "Transactions are blocked when the outstanding balance exceeds the credit limit. When Restrict Customer Over Billing is enabled, new invoices are also blocked when the customer's overdue amount exceeds the Overdue Limit."
+msgstr "未結餘額超過信用額度時將阻擋交易。若已啟用「限制客戶超額請款」，新發票也會一併被阻擋。"
+
+msgid "Split commission credit across multiple sales persons."
+msgstr "將佣金拆分給多位業務人員。"
+
+msgid "Fetched automatically on sales orders and invoices for this customer."
+msgstr "建立此客戶的銷售訂單與發票時自動帶入。"
+
+msgid "Commission paid to the Sales Partner on transactions with this customer."
+msgstr "與此客戶交易時支付給銷售夥伴的佣金。"
+
+msgid "Mark if this customer represents an internal company. Enables inter-company transactions."
+msgstr "若此客戶代表集團內部公司請勾選，以啟用關係企業間交易。"
+
+msgid "Blocks this customer from being used on any new transaction."
+msgstr "禁止此客戶用於任何新交易。"
+
+msgid "Defines when payment is due (e.g. Net 30, 50% advance). Applied automatically on invoices for this customer."
+msgstr "定義付款到期時點（例如月結 30 天、預付 50%）。建立此客戶的發票時自動套用。"
+
+msgid "Blocks all further accounting entries on this customer's account. Only users with the frozen-entries role can override."
+msgstr "凍結此客戶科目的所有後續會計分錄。僅具備凍結分錄權限的使用者可覆寫。"
+
+msgid "If set, accounting entries for this customer will post to these accounts instead of the company default."
+msgstr "若已設定，此客戶的會計分錄將過帳至這些科目，而非公司預設科目。"
+
+msgid "Select the group first to filter the applicable withholding categories below."
+msgstr "請先選擇群組，以篩選下方適用的扣繳類別。"
+
+msgid "Loyalty scheme this customer earns points under. Auto-assigned if a matching program exists."
+msgstr "此客戶累積點數所屬的會員方案。若有相符方案將自動指派。"
+
+msgid "Current tier based on accumulated points. Updated automatically on each invoice."
+msgstr "依累積點數判定的目前等級。每次開立發票時自動更新。"
+
+msgid "Applying a Discount Amount? When this Sales Order is partially fulfilled through multiple Delivery Notes and Sales Invoices, the Discount Amount is allocated on a FIFO basis. The earlier transactions receive a larger share of the discount. To spread the discount proportionally across item prices, use Additional Discount Percentage instead."
+msgstr "有套用折扣金額嗎？當此銷售訂單分批透過多張送貨單與銷售發票履行時，折扣金額將按比例分攤。"
+
+msgid "If checked, Stock will be reserved on Submit"
+msgstr "勾選後將於提交時預留庫存"
+
+msgid "This allows creation of sales orders from quotations that have passed their expiration date, providing flexibility in processing orders despite outdated quotes."
+msgstr "允許以逾期報價單建立銷售訂單，讓報價已過期時仍能彈性處理訂單。"
+
+msgid "Allow sales transactions with zero quantities if the rate is fixed but the quantities are not. e.g. Rate Contracts"
+msgstr "當單價已定但數量未定時，允許數量為零的銷售交易。例如：價格合約。"
+
+msgid "If enabled, system will set incoming rate as zero for stand-alone credit notes with expired batch item."
+msgstr "啟用後，含逾期批號物料的獨立貸項通知單，其進貨單價將設為零。"
+
+msgid "Enabling this will do the following:\n\nMake the rate column of all Packed/Bundle Items tables editable.\nCalculate the prices of all Product Bundles in the Items table, based on the prices of its child Items, specified in the Packed/Bundle Items table. \n\nNote: If this is enabled, updating the rate of the Product Bundle in the Items table will not change its price. It will get reset to the price based on its Child Items on saving the doc."
+msgstr "啟用後將產生以下效果：\n\n使所有包裝／組合物料表格的單價欄位可編輯。\n依子項物料的單價計算所有組合商品的價格。"
+
+msgid "Manage sales partner's and sales team's commissions"
+msgstr "管理銷售夥伴與業務團隊的佣金"
+
+msgid "If no Item Price is found for an item in the Price List set in the transaction, prices from the Default Price List will be fetched."
+msgstr "若交易所設定的價目表中找不到該物料的價格，將改用預設價目表的價格。"
+
+msgid "Warn or stop if Item rate is changed in Delivery Notes and Sales Invoices generated from a Sales Order."
+msgstr "由銷售訂單產生的送貨單與銷售發票若變更物料單價，發出警告或直接阻擋。"
+
+msgid "Prevents the automatic reservation of stock quantities from sales orders when processing sales returns."
+msgstr "處理銷售退回時，不自動預留銷售訂單的庫存數量。"
+
+msgid "When enabled, it adds a cutoff date filter to Delivery Notes created in bulk from Sales Orders. This allows you to process orders only with a transaction date up to the specified cutoff date, which is useful for period-end processing and batch fulfillment."
+msgstr "啟用後，由銷售訂單批次建立送貨單時會加上截止日篩選，讓您只處理特定交易日期之前的訂單。"
+
+msgid "Enable this option to permit the use of negative rates for items in sales transactions. This setting is useful for applying substantial discounts, processing refunds or returns, and handling special promotional pricing."
+msgstr "啟用後允許銷售交易的物料使用負單價。適用於大幅折扣、促銷或特殊價格調整。"
+
+msgid "Most Customers have a unique Tax ID that is fetched into selling transactions. Enable this setting if you do not want Customer Tax IDs to appear in sales transactions."
+msgstr "多數客戶都有專屬的統一編號，會帶入銷售交易。若不希望統一編號出現在銷售單據上，請啟用此設定。"
+
+msgid "Enable Urchin Tracking Module parameters in Quotation, Sales Order, Sales Invoice, POS Invoice, Lead,  and Delivery Note."
+msgstr "在報價單、銷售訂單、銷售發票、POS 發票、潛在客戶與送貨單中啟用 UTM 追蹤參數。"
+
+msgid "If enabled, the Secondary Items generated against a Finished Good will also be added in the Stock Entry when delivering that Finished Good."
+msgstr "啟用後，出貨成品時，該成品所產生的次要物料也會一併加入庫存異動。"
+
+msgid "The frequency at which project progress and company transaction details will be updated. Set it to daily or monthly if you post a lot of transactions."
+msgstr "專案進度與公司交易明細的更新頻率。若交易量大，請設為每日或每月。"
+
+msgid "Enable this to block transactions where the selling price is less than the purchase or valuation rate"
+msgstr "啟用後，售價低於進價或計價單價的交易將被阻擋"
+
+msgid "New Sales Invoices are blocked when the customer's overdue amount exceeds this. Requires 'Restrict Customer Over Billing' in Accounts Settings."
+msgstr "客戶逾期金額超過此上限時，將阻擋新的銷售發票。需先於會計設定啟用「限制客戶超額請款」。"
+
+msgid "If checked, updates inventory; stock and accounting entries are created together. Leave unchecked if a Purchase Receipt is created separately."
+msgstr "勾選後會更新庫存，庫存與會計分錄一併產生。若另行建立採購入庫單則不要勾選。"
+
+msgid "The percentage by which you are allowed to order more on a Purchase Order than the quantity requested on the originating Material Request. For example, if the Material Request has 100 units and the allowance is 10%, you can order up to 110 units"
+msgstr "採購訂單可超出原請購單數量的百分比。例如：請購 100 件、容許值 10%，則最多可採購 110 件。"
+
+msgid "Prevents the system from automatically using the rate from the last purchase transaction when creating new purchase orders or transactions."
+msgstr "建立新採購訂單或交易時，不自動帶入最近一次採購交易的單價。"
+
+msgid "Warn or stop if Item rate is changed in Purchase Invoice or Purchase Receipt generated from a Purchase Order."
+msgstr "由採購訂單產生的採購發票或採購入庫單若變更物料單價，發出警告或直接阻擋。"
+
+msgid "Raw materials consumed qty will be validated based on FG BOM required qty"
+msgstr "原物料耗用數量將依成品物料清單的需求量進行驗證"
+
+msgid "TDS / withholding tax category applied when paying this supplier"
+msgstr "支付此供應商款項時套用的扣繳稅額類別"
+
+msgid "Supplier's tax identification number (e.g. PAN, VAT, GST)"
+msgstr "供應商的稅籍編號（在台灣即統一編號）"
+
+msgid "Used to pick the correct rate row inside the Tax Withholding Category for this supplier (e.g. Company vs Individual rates)"
+msgstr "用於在扣繳類別中挑選適用於此供應商的稅率列（例如公司與個人適用不同稅率）"
+
+msgid "Enable to make this supplier selectable as a transporter on Delivery Notes and Stock Entries"
+msgstr "啟用後，此供應商可在送貨單與庫存異動中被選為運送業者"
+
+msgid "When enabled, transactions with this supplier will be blocked based on the Hold Type below"
+msgstr "啟用後，與此供應商的交易將依下方的暫停類型被阻擋"
+
+msgid "Scorecard variables can be used, as well as:\n{total_score} (the total score from that period),\n{period_number} (the number of periods to present day)"
+msgstr "可使用計分卡變數，另外還有：\n{total_score}（該期間的總分）、\n{period_number}（至今的期數）"
+
+msgid "Frozen suppliers block ledger entries until unfrozen. Use this to temporarily lock accounting activity without disabling the supplier."
+msgstr "已凍結的供應商在解除凍結前無法產生分類帳分錄。可用於暫時鎖定帳務活動而不必停用該供應商。"
+
+msgid "Account / customer numbers assigned to your companies by this supplier (for reconciliation on their statements)"
+msgstr "此供應商指派給貴公司各法人的帳號／客戶編號（用於核對其對帳單）"
+
+msgid "Override the default payable / advance accounts on a per-company basis. Leave blank to use each company's defaults from Company settings."
+msgstr "依各公司分別覆寫預設的應付款／預付款科目。留空則沿用各公司設定中的預設值。"
+
+msgid "Determines which tax rules apply to this supplier"
+msgstr "決定此供應商適用哪些稅務規則"
+
+msgid "Disabled suppliers are hidden from selection in new transactions but remain in historical records"
+msgstr "已停用的供應商不會出現在新交易的選單中，但仍保留於歷史紀錄。"
+
+msgid "General information about your Supplier"
+msgstr "供應商的一般資訊"
+
+msgid "Used for inter-company transactions"
+msgstr "用於關係企業間交易"
+
+msgid "If you want to run operations in parallel, keep the same sequence ID for them."
+msgstr "若要平行執行工序，請將它們設為相同的順序編號。"
+
+msgid "The final item that will be produced using this BOM."
+msgstr "使用此物料清單將生產出的最終物料。"
+
+msgid "Users can make manufacture entry against Job Cards"
+msgstr "使用者可針對工單卡建立生產入庫分錄"
+
+msgid "Controls how raw materials are consumed during the ‘Manufacture’ stock entry."
+msgstr "控制「生產」類庫存異動時原物料的耗用方式。"
+
+msgid "How many units of the final product this BOM makes."
+msgstr "此物料清單可生產出多少單位的最終產品。"
+
+msgid "To include sub-assembly costs and secondary items in Finished Goods on a work order without using a job card, when the 'Use Multi-Level BOM' option is enabled."
+msgstr "在未使用工單卡的情況下，若生產工單已啟用「使用多階物料清單」，可將半成品成本與次要物料計入成品。"
+
+msgid "If enabled, the system will allow users to edit the raw materials and their quantities in the Work Order. The system will not reset the quantities as per the BOM, if the user has changed them."
+msgstr "啟用後，使用者可在生產工單中編輯原物料及其數量，系統不會重設這些數量。"
+
+msgid "If enabled, formula for Qty to Order: \nRequired Qty (BOM) - Projected Qty.  This helps avoid over-ordering."
+msgstr "啟用後，訂購數量的計算公式為：\n物料清單需求量 － 預計數量。這有助於避免過量訂購。"
+
+msgid "If enabled, formula for Required Qty: \nRequired Qty (BOM) - Projected Qty.  This helps avoid over-ordering."
+msgstr "啟用後，需求數量的計算公式為：\n物料清單需求量 － 預計數量。這有助於避免過量訂購。"
+

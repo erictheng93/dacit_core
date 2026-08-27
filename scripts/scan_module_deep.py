@@ -51,13 +51,16 @@ for r in rows:
         if un(d) and d not in seen:
             seen.add(d); out["欄位說明"].append(d)
     if r.fieldtype=="Select" and r.options:
+        # naming_series 是單據編號規則，不是顯示文字 —— 翻譯會破壞單據編號。
+        # 依欄位名稱判斷，比用字串樣式比對可靠（例如 "DT-" 不含 # 或 .YYYY.）。
+        bucket = "下拉選項(編號格式,不可翻)" if r.fieldname == "naming_series" else "下拉選項"
         for opt in r.options.split("\n"):
             opt=opt.strip()
             if un(opt) and opt not in seen:
-                seen.add(opt); out["下拉選項"].append(f"{r.parent}.{r.fieldname} :: {opt}")
+                seen.add(opt); out[bucket].append(f"{r.parent}.{r.fieldname} :: {opt}")
 
 print(f"  目標 DocType {len(targets)} 個、Report {len(reports)} 個\n")
-for k in ("DocType 名稱","Report 名稱","欄位標籤","下拉選項","欄位說明"):
-    print(f"  {k:<12}{len(out[k]):>5} 條")
+for k in ("DocType 名稱","Report 名稱","欄位標籤","下拉選項","下拉選項(編號格式,不可翻)","欄位說明"):
+    print(f"  {k:<26}{len(out[k]):>5} 條")
 json.dump(out, open(f"/tmp/{MODULE.lower().replace(chr(32),chr(95))}_untranslated.json","w"),
           ensure_ascii=False, indent=1)
