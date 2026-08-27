@@ -6,6 +6,7 @@
 
 import re
 import sys
+import urllib.request
 from pathlib import Path
 
 import opencc
@@ -16,6 +17,19 @@ BENCH = Path("/home/tesla/frappe-bench")
 SRC_APPS = ["frappe", "erpnext"]
 OUT = BENCH / "apps/dacit_core/dacit_core/locale/zh_TW.po"
 MANUAL = BENCH / "apps/dacit_core/dacit_core/locale/manual_zh_TW.po"
+
+# 第四層來源：Crowdin 上游 develop 分支的 zh_TW。
+#
+# 該檔掛著 zh_TW 之名，實測 70.3% 內容是簡體字（zh-CN 被填入 zh-TW 欄位），
+# 因此不能直接採用；但它是一份 10,395 條的額外語料，經 OpenCC + TW_RULES
+# 轉換後可補上 version-16 的 zh.po 未涵蓋的字串。
+#
+# 僅作為 zh.po 沒有翻譯時的遞補，優先序低於 zh.po。
+CROWDIN_SOURCES = {
+    "erpnext": "https://raw.githubusercontent.com/frappe/erpnext/develop/erpnext/locale/zh_TW.po",
+    "frappe": "https://raw.githubusercontent.com/frappe/frappe/develop/frappe/locale/zh_TW.po",
+}
+CACHE = Path(__file__).resolve().parent / ".cache"
 
 cc = opencc.OpenCC("s2twp")
 
@@ -125,6 +139,36 @@ def load(app, lang):
         return read_po(f)
 
 
+def load_crowdin(app, refresh=False):
+    """取得上游 develop 分支的 zh_TW，含本地快取。
+
+    網路不通或下載失敗時回傳空 dict —— 這一層是加分項，
+    不應讓整個產生流程失敗。
+    """
+    url = CROWDIN_SOURCES.get(app)
+    if not url:
+        return {}
+    CACHE.mkdir(parents=True, exist_ok=True)
+    cached = CACHE / f"{app}_develop_zh_TW.po"
+    if refresh or not cached.exists():
+        try:
+            with urllib.request.urlopen(url, timeout=60) as r:
+                cached.write_bytes(r.read())
+        except Exception as e:
+            if not cached.exists():
+                print(f"  !! {app}: 無法取得上游 develop zh_TW（{e}），略過此來源",
+                      file=sys.stderr)
+                return {}
+            print(f"  !! {app}: 更新失敗，改用既有快取（{e}）", file=sys.stderr)
+    try:
+        with open(cached, "rb") as f:
+            return {(m.id, m.context): m.string
+                    for m in read_po(f) if m.id and m.string}
+    except Exception as e:
+        print(f"  !! {app}: 快取解析失敗（{e}），略過此來源", file=sys.stderr)
+        return {}
+
+
 def main():
     out = Catalog(
         locale="zh_TW",
@@ -142,7 +186,9 @@ def main():
                 if m.id and m.string:
                     manual[(m.id, m.context)] = m.string
 
-    stats = {"manual": 0, "kept": 0, "converted": 0, "identical": 0, "skipped": 0}
+    stats = {"manual": 0, "kept": 0, "converted": 0, "identical": 0,
+             "crowdin": 0, "skipped": 0}
+    refresh = "--refresh" in sys.argv
     polished = 0
     seen = set()
 
@@ -159,6 +205,8 @@ def main():
                 if m.id and m.string:
                     tw_map[(m.id, m.context)] = m.string
 
+        crowdin = load_crowdin(app, refresh=refresh)
+
         for msg in zh:
             if not msg.id:  # header
                 continue
@@ -174,9 +222,14 @@ def main():
                 continue
 
             src = msg.string
+            kind_override = None
             if not src:
-                stats["skipped"] += 1
-                continue
+                # zh 沒翻譯時，改用上游 develop 的 zh_TW 作為語料
+                src = crowdin.get(key)
+                if not src:
+                    stats["skipped"] += 1
+                    continue
+                kind_override = "crowdin"
 
             human = tw_map.get(key)
             if human:
@@ -186,7 +239,7 @@ def main():
                 final = tw_polish(converted, msg.id)
                 if final != converted:
                     polished += 1
-                kind = "identical" if final == src else "converted"
+                kind = kind_override or ("identical" if final == src else "converted")
 
             seen.add(key)
             stats[kind] += 1
@@ -209,6 +262,7 @@ def main():
     print(f"  人工翻譯層採用      : {stats['manual']}")
     print(f"  官方真人 zh_TW 保留 : {stats['kept']}")
     print(f"  OpenCC 已轉換       : {stats['converted']}")
+    print(f"  取自上游 develop    : {stats['crowdin']}")
     print(f"  轉換後無差異        : {stats['identical']}")
     print(f"  zh 未翻譯而略過     : {stats['skipped']}")
     print(f"  再經台灣用語校正    : {polished} 條")
