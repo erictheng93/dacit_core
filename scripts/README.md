@@ -28,4 +28,17 @@ Frappe/ERPNext 官方的 `zh_TW.po` 幾乎是空的（frappe 0.7%、erpnext 0.0%
 機器轉換，會計與製造業術語仍需人工校對。
 個別詞彙修正建議用 Frappe 的 `Translation` DocType（優先級高於所有 .po），
 不要直接手改本檔 —— 重新產生時會被覆蓋。
-系統性的用字問題請加進腳本裡的 `TW_FIXES`。
+系統性的用字問題請加進腳本裡的 `TW_RULES`。
+
+## TW_RULES 規則引擎
+
+每條規則為 `(pattern, replacement, when)`：
+
+- `pattern` — 正規表示式，支援 lookahead 保護（如 `工作流(?!程)` 避免產生「工作流程程」）
+- `when` — `None` 表無條件；否則為 `callable(msgid) -> bool`，依**原文**判斷是否套用
+
+`when` 用於處理一詞多義。例如「訪問」在 ERPNext 同時有 Access(存取) 與
+Visit(到訪) 兩義，規則以 `_src_lacks("visit")` 限定，避免
+`Enter Visit Details` 被誤改為「輸入存取明細」。
+
+新增規則前請先掃描實際出現的語境，不要憑印象套用兩岸詞表。
