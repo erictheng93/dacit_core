@@ -668,3 +668,1267 @@ msgstr "收款憑單"
 
 msgid "Cheque Printing Format"
 msgstr "支票列印格式"
+
+# ============================================================
+# DocField 欄位標籤 — Accounts 會計
+# 來源：scan_untranslated_field.py
+# ============================================================
+
+msgid "Account Category Name"
+msgstr "科目類別名稱"
+
+msgid "Accounts Receivable / Payable Report"
+msgstr "應收／應付帳款報表"
+
+msgid "Accounts Receivable / Payable remarks length"
+msgstr "應收／應付帳款備註長度"
+
+msgid "Action if same rate is not maintained throughout internal transaction"
+msgstr "內部交易未維持相同單價時的處理方式"
+
+msgid "Advanced Filtering"
+msgstr "進階篩選"
+
+msgid "Allocate Full Amount to Stock Items"
+msgstr "將全額分攤至庫存物料"
+
+msgid "Allow multi-currency invoices against single party account"
+msgstr "允許單一往來科目使用多幣別發票"
+
+msgid "Allowed DocTypes"
+msgstr "允許的單據類型"
+
+msgid "Analytical Accounting"
+msgstr "分析性會計"
+
+msgid "Auto Reconciliation job trigger"
+msgstr "自動沖銷作業觸發方式"
+
+msgid "Auto reconcile Payments"
+msgstr "自動沖銷收付款"
+
+msgid "Automatically add Taxes and Charges from Item Tax Template"
+msgstr "自動由物料稅率範本帶入稅金與費用"
+
+msgid "Automatically add taxes from Taxes and Charges Template"
+msgstr "自動由稅金與費用範本帶入稅金"
+
+msgid "Automatically fetch Payment Terms from Order/Quotation"
+msgstr "自動由訂單／報價單帶入付款條件"
+
+msgid "Automatically process deferred Accounting entry"
+msgstr "自動處理遞延會計分錄"
+
+msgid "Automatically run rules on unreconciled transactions"
+msgstr "自動對未沖銷交易執行規則"
+
+msgid "Balance Sheet Closing Balance"
+msgstr "資產負債表期末餘額"
+
+msgid "Balance Type"
+msgstr "餘額類型"
+
+msgid "Bank Entry Type"
+msgstr "銀行分錄類型"
+
+msgid "Base Tax Withheld"
+msgstr "本位幣扣繳稅額"
+
+msgid "Base Taxable Amount"
+msgstr "本位幣應稅金額"
+
+msgid "Body"
+msgstr "內容"
+
+msgid "Bold Text"
+msgstr "粗體文字"
+
+msgid "Book Asset Depreciation entry automatically"
+msgstr "自動入帳資產折舊分錄"
+
+msgid "Book Deferred entries based on"
+msgstr "遞延分錄入帳依據"
+
+msgid "Book Stock Expense GL Entries"
+msgstr "入帳庫存費用總帳分錄"
+
+msgid "Book deferred entries via Journal Entry"
+msgstr "以日記帳分錄入帳遞延項目"
+
+msgid "Book tax loss on early payment discount"
+msgstr "提前付款折扣的稅損入帳"
+
+msgid "Budget Distribution"
+msgstr "預算分攤"
+
+msgid "Budget Distribution Total"
+msgstr "預算分攤合計"
+
+msgid "Budget Start Date"
+msgstr "預算起始日"
+
+msgid "Budget End Date"
+msgstr "預算結束日"
+
+msgid "Check Supplier invoice number uniqueness"
+msgstr "檢查供應商發票號碼是否重複"
+
+msgid "Classify As"
+msgstr "歸類為"
+
+msgid "Column Mapping"
+msgstr "欄位對應"
+
+msgid "Consider for Tax Withholding"
+msgstr "納入扣繳計算"
+
+msgid "Create payment requests in Draft status"
+msgstr "以草稿狀態建立付款要求"
+
+msgid "Created By Migration"
+msgstr "由資料轉移建立"
+
+msgid "Cumulative Threshold"
+msgstr "累計門檻"
+
+msgid "Custom Remark"
+msgstr "自訂備註"
+
+msgid "Data Source"
+msgstr "資料來源"
+
+msgid "Data fetch method"
+msgstr "資料擷取方式"
+
+msgid "Dates to Process"
+msgstr "待處理日期"
+
+msgid "Deduct Tax On Basis"
+msgstr "扣稅計算基礎"
+
+msgid "Deducted From"
+msgstr "扣抵來源"
+
+msgid "Default Ageing Range"
+msgstr "預設帳齡區間"
+
+msgid "Delete Accounting and Stock Ledger entries on deletion of transaction"
+msgstr "刪除交易時一併刪除會計與庫存分類帳分錄"
+
+msgid "Delivered by Supplier"
+msgstr "由供應商直接出貨"
+
+msgid "Description Rules"
+msgstr "摘要規則"
+
+msgid "Detected Amount Format"
+msgstr "偵測到的金額格式"
+
+msgid "Detected Date Format"
+msgstr "偵測到的日期格式"
+
+msgid "Detected Header Index"
+msgstr "偵測到的標題列位置"
+
+msgid "Detected Transaction Starting Index"
+msgstr "偵測到的交易起始列位置"
+
+msgid "Detected Transaction Ending Index"
+msgstr "偵測到的交易結束列位置"
+
+msgid "Determine Address Tax Category from"
+msgstr "地址稅務類別判定依據"
+
+msgid "Disable"
+msgstr "停用"
+
+msgid "Disable \"Consider Accounting Dimension\" Filter"
+msgstr "停用「納入會計維度」篩選"
+
+msgid "Disable Cumulative Threshold"
+msgstr "停用累計門檻"
+
+msgid "Disable Transaction Threshold"
+msgstr "停用單筆交易門檻"
+
+msgid "Display Name"
+msgstr "顯示名稱"
+
+msgid "Distribute Equally"
+msgstr "平均分攤"
+
+msgid "Distribution Frequency"
+msgstr "分攤頻率"
+
+msgid "Document Naming"
+msgstr "單據編號方式"
+
+msgid "Don't Recompute Tax"
+msgstr "不重新計算稅額"
+
+msgid "Edit Tax Withholding Entries"
+msgstr "編輯扣繳分錄"
+
+msgid "Enable Accounting Dimensions"
+msgstr "啟用會計維度"
+
+msgid "Enable Discounts and Margin"
+msgstr "啟用折扣與加成"
+
+msgid "Enable Loyalty Point Program"
+msgstr "啟用會員點數方案"
+
+msgid "Enable Subscription"
+msgstr "啟用訂閱"
+
+msgid "Excluded Fee"
+msgstr "排除的手續費"
+
+msgid "Included Fee"
+msgstr "內含的手續費"
+
+msgid "Exempted Role"
+msgstr "豁免角色"
+
+msgid "Extended Bank Statement"
+msgstr "延伸銀行對帳單"
+
+msgid "Fetch Payment Schedule in Payment Request"
+msgstr "付款要求帶入付款排程"
+
+msgid "Fetch valuation rate for internal Transaction"
+msgstr "內部交易帶入計價單價"
+
+msgid "Formula or Account Filter"
+msgstr "公式或科目篩選"
+
+msgid "General Ledger Report"
+msgstr "總分類帳報表"
+
+msgid "General Ledger remarks length"
+msgstr "總分類帳備註長度"
+
+msgid "Grand Total (Company Currency"
+msgstr "總計（公司幣別）"
+
+msgid "Totals (Company Currency)"
+msgstr "合計（公司幣別）"
+
+msgid "Group Name"
+msgstr "群組名稱"
+
+msgid "Header Text"
+msgstr "標題文字"
+
+msgid "Hidden Line (Internal Use Only)"
+msgstr "隱藏列（僅供內部使用）"
+
+msgid "Hide If Zero"
+msgstr "為零時隱藏"
+
+msgid "Ignore Account closing balance"
+msgstr "忽略科目期末餘額"
+
+msgid "Ignore Tax Withholding Threshold"
+msgstr "忽略扣繳門檻"
+
+msgid "Include in Charts"
+msgstr "納入圖表"
+
+msgid "Income and Expense"
+msgstr "收入與費用"
+
+msgid "Indent Level"
+msgstr "縮排層級"
+
+msgid "Is Credit Card"
+msgstr "是否為信用卡"
+
+msgid "Is Rule Evaluated"
+msgstr "規則是否已評估"
+
+msgid "Italic Text"
+msgstr "斜體文字"
+
+msgid "Item Row"
+msgstr "物料列"
+
+msgid "Tax Row"
+msgstr "稅金列"
+
+msgid "Item Wise Tax Details"
+msgstr "各物料稅金明細"
+
+msgid "Line Reference"
+msgstr "行參照"
+
+msgid "Maintain same rate throughout internal Transaction"
+msgstr "內部交易維持相同單價"
+
+msgid "Maps To"
+msgstr "對應至"
+
+msgid "Margin"
+msgstr "加成"
+
+msgid "Match transfers within 'N' days"
+msgstr "比對 N 日內的轉帳"
+
+msgid "Matched Transaction Rule"
+msgstr "已比對的交易規則"
+
+msgid "Merge similar Account Heads"
+msgstr "合併相似科目"
+
+msgid "Miscellaneous"
+msgstr "其他"
+
+msgid "Module (for Export)"
+msgstr "模組（匯出用）"
+
+msgid "Normal Balances"
+msgstr "正常餘額方向"
+
+msgid "Number of Transactions"
+msgstr "交易筆數"
+
+msgid "Only Deduct Tax On Excess Amount"
+msgstr "僅就超額部分扣稅"
+
+msgid "P&L Closing Balance"
+msgstr "損益表期末餘額"
+
+msgid "PCV"
+msgstr "期末結轉憑單"
+
+msgid "PCV Job Timeout (seconds)"
+msgstr "期末結轉作業逾時（秒）"
+
+msgid "PDF Tables"
+msgstr "PDF 表格"
+
+msgid "POS Configurations"
+msgstr "POS 設定"
+
+msgid "POS Item Details"
+msgstr "POS 物料明細"
+
+msgid "POS Item Selector"
+msgstr "POS 物料選擇器"
+
+msgid "Party ID"
+msgstr "往來對象代號"
+
+msgid "Payment Options"
+msgstr "付款方式選項"
+
+msgid "Posting Date inheritance for exchange gain / loss"
+msgstr "兌換損益的過帳日期繼承方式"
+
+msgid "Prevent Sales Invoice when Customer is Overdue"
+msgstr "客戶逾期時禁止開立銷售發票"
+
+msgid "Price List & Currency"
+msgstr "價目表與幣別"
+
+msgid "Processing Date"
+msgstr "處理日期"
+
+msgid "Reconciliation Type"
+msgstr "沖銷類型"
+
+msgid "Reconciliation queue size"
+msgstr "沖銷佇列大小"
+
+msgid "Report Line Items"
+msgstr "報表明細列"
+
+msgid "Repost"
+msgstr "重新過帳"
+
+msgid "Reposting Status"
+msgstr "重新過帳狀態"
+
+msgid "Reverse Sign"
+msgstr "正負號反轉"
+
+msgid "Revision Of"
+msgstr "修訂自"
+
+msgid "Role Allowed to Bypass Over Billing Restriction"
+msgstr "可略過超額請款限制的角色"
+
+msgid "Role Allowed to over bill"
+msgstr "可超額請款的角色"
+
+msgid "Role allowed to bypass credit limit"
+msgstr "可略過信用額度限制的角色"
+
+msgid "Role allowed to override stop action"
+msgstr "可覆寫停止動作的角色"
+
+msgid "Role to Notify on Depreciation Failure"
+msgstr "折舊失敗時通知的角色"
+
+msgid "Round tax amount row-wise"
+msgstr "逐列四捨五入稅額"
+
+msgid "Select Dispatch Address"
+msgstr "選擇出貨地址"
+
+msgid "Show Payment Schedule in print"
+msgstr "列印時顯示付款排程"
+
+msgid "Show balances in Chart of Accounts"
+msgstr "於會計科目表顯示餘額"
+
+msgid "Show inclusive tax in print"
+msgstr "列印時顯示內含稅"
+
+msgid "Show taxes as table in print"
+msgstr "列印時以表格顯示稅金"
+
+msgid "Statement Format"
+msgstr "對帳單格式"
+
+msgid "Statement PDF Password"
+msgstr "對帳單 PDF 密碼"
+
+msgid "Stock Expense Accounting"
+msgstr "庫存費用會計處理"
+
+msgid "Submit Journal entries"
+msgstr "提交日記帳分錄"
+
+msgid "Tax Withholding Entries"
+msgstr "扣繳分錄"
+
+msgid "Tax Withholding Entry"
+msgstr "扣繳分錄"
+
+msgid "Taxable Date"
+msgstr "課稅日期"
+
+msgid "Taxable Document Name"
+msgstr "課稅單據名稱"
+
+msgid "Taxable Document Type"
+msgstr "課稅單據類型"
+
+msgid "Withholding Date"
+msgstr "扣繳日期"
+
+msgid "Withholding Document Name"
+msgstr "扣繳單據名稱"
+
+msgid "Withholding Document Type"
+msgstr "扣繳單據類型"
+
+msgid "Under Withheld Reason"
+msgstr "短扣原因"
+
+msgid "Template Name"
+msgstr "範本名稱"
+
+msgid "Total Credit Transactions"
+msgstr "貸方交易筆數"
+
+msgid "Total Debit Transactions"
+msgstr "借方交易筆數"
+
+msgid "Total Credits"
+msgstr "貸方合計"
+
+msgid "Total Debits"
+msgstr "借方合計"
+
+msgid "Transaction Threshold"
+msgstr "單筆交易門檻"
+
+msgid "UTM Analytics"
+msgstr "UTM 成效分析"
+
+msgid "Unlink Advance Payment on cancellation of order"
+msgstr "取消訂單時解除預付款連結"
+
+msgid "Unlink Payment on cancellation of invoice"
+msgstr "取消發票時解除收付款連結"
+
+msgid "Use legacy Budget Controller"
+msgstr "使用舊版預算控管邏輯"
+
+msgid "Use legacy controller for Period Closing Voucher"
+msgstr "期末結轉憑單使用舊版邏輯"
+
+msgid "Value Type"
+msgstr "數值類型"
+
+# ============================================================
+# DocField 欄位標籤 — Stock 庫存
+# ============================================================
+
+msgid "Action if Quality Inspection is not submitted"
+msgstr "品質檢驗未提交時的處理方式"
+
+msgid "Action if Quality Inspection is rejected"
+msgstr "品質檢驗不合格時的處理方式"
+
+msgid "Activate Serial / Batch No for Item"
+msgstr "啟用物料的序號／批號管理"
+
+msgid "Allow UOM with conversion rate defined in Item"
+msgstr "允許使用物料中已定義換算率的計量單位"
+
+msgid "Allow internal transfers at user-defined rate"
+msgstr "允許內部調撥使用自訂單價"
+
+msgid "Allow negative stock"
+msgstr "允許負庫存"
+
+msgid "Allow negative stock for Batch"
+msgstr "允許批號負庫存"
+
+msgid "Allow partial reservation"
+msgstr "允許部分預留"
+
+msgid "Allow to edit stock UOM qty for Purchase documents"
+msgstr "允許編輯採購單據的庫存單位數量"
+
+msgid "Allow to edit stock UOM qty for Sales documents"
+msgstr "允許編輯銷售單據的庫存單位數量"
+
+msgid "Allow to edit stock UOM qty for Stock Entry"
+msgstr "允許編輯庫存異動的庫存單位數量"
+
+msgid "Allow to make Quality Inspection after Purchase / Delivery"
+msgstr "允許於採購／出貨後執行品質檢驗"
+
+msgid "Auto Created (Reorder)"
+msgstr "自動建立（再訂購）"
+
+msgid "Auto Repost Incorrect Valuation Entries (Weekly)"
+msgstr "自動重新過帳錯誤計價分錄（每週）"
+
+msgid "Auto Reposting of Incorrect Valuation"
+msgstr "錯誤計價自動重新過帳"
+
+msgid "Auto create Serial and Batch Bundle for outward"
+msgstr "出庫時自動建立序號與批號組合"
+
+msgid "Auto create assets on purchase"
+msgstr "採購時自動建立資產"
+
+msgid "Auto insert Item Price if missing"
+msgstr "物料價格不存在時自動新增"
+
+msgid "Auto reserve Serial and Batch Nos"
+msgstr "自動預留序號與批號"
+
+msgid "Auto reserve Stock for Sales Order on Purchase"
+msgstr "採購入庫時自動為銷售訂單預留庫存"
+
+msgid "Auto reserve stock"
+msgstr "自動預留庫存"
+
+msgid "Available / Future Inventory"
+msgstr "可用／未來庫存"
+
+msgid "Reserved Inventory"
+msgstr "已預留庫存"
+
+msgid "Projected On Hand"
+msgstr "預計在庫量"
+
+msgid "BOM Secondary Item"
+msgstr "物料清單次要物料"
+
+msgid "Batch Item settings"
+msgstr "批號物料設定"
+
+msgid "Serial Item settings"
+msgstr "序號物料設定"
+
+msgid "Serial Nos / Batches"
+msgstr "序號／批號"
+
+msgid "Check Availability in Warehouse"
+msgstr "檢查倉庫可用量"
+
+msgid "Configure Series"
+msgstr "設定編號規則"
+
+msgid "Naming Series options"
+msgstr "單據編號規則選項"
+
+msgid "Have default Naming Series for Batch ID?"
+msgstr "批號代碼是否使用預設編號規則？"
+
+msgid "Convert Item description to clean HTML in transactions"
+msgstr "交易中將物料說明轉為純淨 HTML"
+
+msgid "Disable Serial No and Batch selector"
+msgstr "停用序號與批號選擇器"
+
+msgid "Display & Data Formatting"
+msgstr "顯示與資料格式"
+
+msgid "Do not fetch incoming rate from Serial No"
+msgstr "不由序號帶入進貨單價"
+
+msgid "Do not update Serial / Batch on creation of auto bundle"
+msgstr "自動建立組合時不更新序號／批號"
+
+msgid "Do not use Batch-wise Valuation"
+msgstr "不使用批號別計價"
+
+msgid "Enable Parallel Reposting"
+msgstr "啟用平行重新過帳"
+
+msgid "Enable Separate Reposting for GL"
+msgstr "啟用總帳獨立重新過帳"
+
+msgid "Enable stock reservation"
+msgstr "啟用庫存預留"
+
+msgid "Expenses Added To Stock Account"
+msgstr "計入庫存科目的費用"
+
+msgid "Expenses Added To Stock Contra Account"
+msgstr "計入庫存對沖科目的費用"
+
+msgid "Finished Good Quantity"
+msgstr "成品數量"
+
+msgid "Freeze stocks older than (days)"
+msgstr "凍結早於指定天數的庫存"
+
+msgid "Stock frozen up to"
+msgstr "庫存凍結截止日"
+
+msgid "Has Operating Cost"
+msgstr "含作業成本"
+
+msgid "Internal Transfer Rules"
+msgstr "內部調撥規則"
+
+msgid "Inventory Valuation"
+msgstr "庫存計價"
+
+msgid "Recalculate Valuation Rate"
+msgstr "重新計算計價單價"
+
+msgid "Is Legacy Scrap Item"
+msgstr "為舊版廢料物料"
+
+msgid "Item Attributes"
+msgstr "物料屬性"
+
+msgid "Variants"
+msgstr "變體"
+
+msgid "Ledgers Posted"
+msgstr "已過帳分類帳"
+
+msgid "Total Ledgers"
+msgstr "分類帳總數"
+
+msgid "Logo"
+msgstr "標誌"
+
+msgid "Mandatory Depends On (Backend)"
+msgstr "必填條件（後端）"
+
+msgid "Negative Stock"
+msgstr "負庫存"
+
+msgid "No of Items to Repost"
+msgstr "待重新過帳的物料數"
+
+msgid "No of Parallel Reposting (Per Item)"
+msgstr "平行重新過帳數（每項物料）"
+
+msgid "Notify by email on creation of automatic Material Request"
+msgstr "自動建立請購單時以郵件通知"
+
+msgid "Over Picking Allowance (%)"
+msgstr "超額揀貨容許值（%）"
+
+msgid "Quantity Tolerance"
+msgstr "數量容差"
+
+msgid "Prices HTML"
+msgstr "價格 HTML"
+
+msgid "Stock Levels HTML"
+msgstr "庫存水位 HTML"
+
+msgid "Purchase Tax Withholding Category"
+msgstr "採購扣繳類別"
+
+msgid "Sales Tax Withholding Category"
+msgstr "銷售扣繳類別"
+
+msgid "Raise Material Request when stock reaches re-order level"
+msgstr "庫存達再訂購點時開立請購單"
+
+msgid "Repost Only Accounting Ledgers"
+msgstr "僅重新過帳會計分類帳"
+
+msgid "Reposting Item and Warehouse"
+msgstr "重新過帳的物料與倉庫"
+
+msgid "Reposting Reference"
+msgstr "重新過帳參照"
+
+msgid "Reposting Vouchers"
+msgstr "重新過帳憑單"
+
+msgid "Role allowed to create/edit back-dated transactions"
+msgstr "可建立／編輯補登日期交易的角色"
+
+msgid "Role allowed to edit frozen stock"
+msgstr "可編輯凍結庫存的角色"
+
+msgid "Show barcode field in stock transactions"
+msgstr "庫存交易顯示條碼欄位"
+
+msgid "Source Stock Entry (Manufacture)"
+msgstr "來源庫存異動（生產）"
+
+msgid "Transferred Qty (in Stock UOM)"
+msgstr "已轉移數量（庫存單位）"
+
+msgid "UOM Conversion Details"
+msgstr "計量單位換算明細"
+
+msgid "UOM Defaults"
+msgstr "計量單位預設值"
+
+msgid "Warehouse Defaults"
+msgstr "倉庫預設值"
+
+msgid "Update Price List based on"
+msgstr "價目表更新依據"
+
+msgid "Update existing Price List Rate"
+msgstr "更新既有價目表單價"
+
+msgid "Use Serial / Batch fields"
+msgstr "使用序號／批號欄位"
+
+msgid "Validate Material Transfer warehouses"
+msgstr "驗證物料調撥倉庫"
+
+# ============================================================
+# DocField 欄位標籤 — Selling / Buying / Manufacturing / Subcontracting
+# ============================================================
+
+# --- Selling 銷售 ---
+msgid "Action if same rate is not maintained throughout sales cycle"
+msgstr "銷售流程未維持相同單價時的處理方式"
+
+msgid "Maintain same rate throughout sales cycle"
+msgstr "銷售流程維持相同單價"
+
+msgid "Advanced Features"
+msgstr "進階功能"
+
+msgid "Alias"
+msgstr "別名"
+
+msgid "Allow Quotation with zero quantity"
+msgstr "允許數量為零的報價單"
+
+msgid "Allow Sales Order with zero quantity"
+msgstr "允許數量為零的銷售訂單"
+
+msgid "Zero-Quantity Line Items"
+msgstr "數量為零的明細列"
+
+msgid "Allow Sales Order creation for expired Quotation"
+msgstr "允許以逾期報價單建立銷售訂單"
+
+msgid "Allow delivery of overproduced quantity"
+msgstr "允許出貨超產數量"
+
+msgid "Allow editing Price List rate in transactions"
+msgstr "允許在交易中編輯價目表單價"
+
+msgid "Allow multiple Sales Orders against a customer's Purchase Order"
+msgstr "允許同一客戶採購訂單對應多張銷售訂單"
+
+msgid "Allow negative rates for Items"
+msgstr "允許物料單價為負值"
+
+msgid "Allow sales invoice creation without delivery note"
+msgstr "允許未開送貨單即建立銷售發票"
+
+msgid "Allow sales invoice creation without sales order"
+msgstr "允許未開銷售訂單即建立銷售發票"
+
+msgid "Allow same Item to be added multiple times in a transaction"
+msgstr "允許同一物料在單筆交易中重複加入"
+
+msgid "Allowed to transact with"
+msgstr "允許往來對象"
+
+msgid "Blanket Orders"
+msgstr "總括訂單"
+
+msgid "Bypass credit limit check at sales order"
+msgstr "銷售訂單略過信用額度檢查"
+
+msgid "Calculate Product Bundle price based on child Item's rates"
+msgstr "依子項物料單價計算組合商品價格"
+
+msgid "Credit & Overdue Limits"
+msgstr "信用額度與逾期上限"
+
+msgid "Overdue Limit"
+msgstr "逾期上限"
+
+msgid "Customer POS ID"
+msgstr "客戶 POS 代號"
+
+msgid "Deliver secondary Items"
+msgstr "出貨次要物料"
+
+msgid "Don't reserve Sales Order qty on sales return"
+msgstr "銷售退回時不預留銷售訂單數量"
+
+msgid "Enable UTM"
+msgstr "啟用 UTM 追蹤"
+
+msgid "Enable cut-off date on creating bulk Delivery Notes"
+msgstr "批次建立送貨單時啟用截止日"
+
+msgid "Enable discount accounting for selling"
+msgstr "啟用銷售折扣會計處理"
+
+msgid "Enable tracking sales commissions"
+msgstr "啟用銷售佣金追蹤"
+
+msgid "Hide Customer's Tax ID from sales transactions"
+msgstr "銷售交易隱藏客戶統一編號"
+
+msgid "How often should sales data be updated in Company/Project?"
+msgstr "公司／專案的銷售資料更新頻率"
+
+msgid "Internal Customer Accounting"
+msgstr "內部客戶會計處理"
+
+msgid "Is Delivery Note required to create Sales Invoice?"
+msgstr "建立銷售發票是否必須先有送貨單？"
+
+msgid "Is Sales Order required to create Sales Invoice/Delivery Note?"
+msgstr "建立銷售發票／送貨單是否必須先有銷售訂單？"
+
+msgid "Set incoming rate as zero for expired Batch"
+msgstr "逾期批號進貨單價設為零"
+
+msgid "Use prices from Default Price List as fallback"
+msgstr "以預設價目表價格作為備援"
+
+msgid "Validate selling price for Item against purchase or valuation rate"
+msgstr "驗證物料售價是否低於進價或計價單價"
+
+# --- Buying 採購 ---
+msgid "Action if same rate is not maintained"
+msgstr "未維持相同單價時的處理方式"
+
+msgid "Maintain same rate throughout the purchase  cycle"
+msgstr "採購流程維持相同單價"
+
+msgid "Advance Paid (Company Currency)"
+msgstr "已付預付款（公司幣別）"
+
+msgid "Allow Item to be added multiple times in a transaction"
+msgstr "允許物料在單筆交易中重複加入"
+
+msgid "Allow purchase invoice creation without purchase order"
+msgstr "允許未開採購訂單即建立採購發票"
+
+msgid "Allow purchase invoice creation without purchase receipt"
+msgstr "允許未開採購入庫單即建立採購發票"
+
+msgid "Auto create Purchase Receipt"
+msgstr "自動建立採購入庫單"
+
+msgid "Auto create Subcontracting Order"
+msgstr "自動建立委外訂單"
+
+msgid "Backflush raw materials of subcontract based on"
+msgstr "委外原物料倒扣料依據"
+
+msgid "Bill for rejected quantity in Purchase Invoice"
+msgstr "採購發票列入不合格數量"
+
+msgid "Disable last purchase rate"
+msgstr "停用最近採購單價"
+
+msgid "How often should project be updated of Total Purchase Cost ?"
+msgstr "專案的採購總成本更新頻率"
+
+msgid "Internal Supplier Details"
+msgstr "內部供應商明細"
+
+msgid "Is Purchase Order required for Purchase Invoice & Receipt creation?"
+msgstr "建立採購發票與入庫單是否必須先有採購訂單？"
+
+msgid "Is Purchase Receipt required for Purchase Invoice creation?"
+msgstr "建立採購發票是否必須先有採購入庫單？"
+
+msgid "Over Order Allowance (%)"
+msgstr "超額訂購容許值（%）"
+
+msgid "Per-Company Accounts"
+msgstr "各公司科目設定"
+
+msgid "Primary Address Preview"
+msgstr "主要地址預覽"
+
+msgid "Purchase Invoice Settings"
+msgstr "採購發票設定"
+
+msgid "RFQ and Purchase Order Settings"
+msgstr "詢價單與採購訂單設定"
+
+msgid "Set valuation rate for rejected Materials"
+msgstr "設定不合格物料的計價單價"
+
+msgid "Show pay button in Purchase Order portal"
+msgstr "採購訂單入口網站顯示付款按鈕"
+
+msgid "Supplier Defaults"
+msgstr "供應商預設值"
+
+msgid "Tax Identification"
+msgstr "稅籍識別"
+
+msgid "Validate consumed quantity (as per BOM)"
+msgstr "驗證耗用數量（依物料清單）"
+
+# --- Manufacturing 生產 ---
+msgid "% Cost Allocation"
+msgstr "成本分攤百分比"
+
+msgid "Cost Allocation"
+msgstr "成本分攤"
+
+msgid "Cost Allocation %"
+msgstr "成本分攤百分比"
+
+msgid "Cost Allocation / Process Loss"
+msgstr "成本分攤／製程損耗"
+
+msgid "Additional Costs (as per BOM)"
+msgstr "額外成本（依物料清單）"
+
+msgid "Allow Editing of Items and Quantities in Work Order"
+msgstr "允許在生產工單中編輯物料與數量"
+
+msgid "BOM Configuration"
+msgstr "物料清單設定"
+
+msgid "BOM Secondary Item Reference"
+msgstr "物料清單次要物料參照"
+
+msgid "Base Cost (Company Currency)"
+msgstr "基本成本（公司幣別）"
+
+msgid "Components"
+msgstr "組成元件"
+
+msgid "Consume Components"
+msgstr "耗用組成元件"
+
+msgid "Is Legacy"
+msgstr "為舊版資料"
+
+msgid "Is Phantom BOM"
+msgstr "為虛設物料清單"
+
+msgid "Is Phantom Item"
+msgstr "為虛設物料"
+
+msgid "Main Item Code"
+msgstr "主要物料編號"
+
+msgid "Secondary Item Code"
+msgstr "次要物料編號"
+
+msgid "Secondary Item Name"
+msgstr "次要物料名稱"
+
+msgid "Secondary Items"
+msgstr "次要物料"
+
+msgid "Secondary Items (as per BOM)"
+msgstr "次要物料（依物料清單）"
+
+msgid "Secondary Items Cost"
+msgstr "次要物料成本"
+
+msgid "Secondary Items Cost (Company Currency)"
+msgstr "次要物料成本（公司幣別）"
+
+msgid "Production Item Info"
+msgstr "生產物料資訊"
+
+msgid "Quantity (Output Qty)"
+msgstr "數量（產出數量）"
+
+msgid "Serial / Batch"
+msgstr "序號／批號"
+
+msgid "Set Operating Cost / Secondary Items From Sub-assemblies"
+msgstr "由半成品帶入作業成本／次要物料"
+
+msgid "Status and Reference"
+msgstr "狀態與參照"
+
+msgid "Sub Assembly Item Reference"
+msgstr "半成品物料參照"
+
+msgid "Unit Of Measure"
+msgstr "計量單位"
+
+# --- Subcontracting 委外 ---
+msgid "Distribute Additional Costs Based On"
+msgstr "額外成本分攤依據"
+
+msgid "Get Secondary Items"
+msgstr "取得次要物料"
+
+msgid "Job Worker Currency"
+msgstr "委外廠商幣別"
+
+msgid "Qty (As per BOM)"
+msgstr "數量（依物料清單）"
+
+msgid "Secondary Items Cost Per Qty"
+msgstr "次要物料單位成本"
+
+msgid "Secondary Items Generated"
+msgstr "已產生次要物料"
+
+# ============================================================
+# DocField 欄位標籤 — Core / Setup / CRM / Website / Desk / Email / Assets
+#
+# 刻意未翻譯：
+#   技術縮寫  CSS HTML JSON Javascript CMD UID UIDNEXT UIDVALIDITY IBAN
+#             API Security.txt Webhook URL
+#   專有名詞  Skype / WhatsApp / Frappe CRM
+#   樹狀內部欄位  Lft / old_parent（巢狀集合演算法用，介面永遠隱藏）
+# ============================================================
+
+# --- Core 核心 ---
+msgid "Allowed Doctypes for Guest Uploads"
+msgstr "訪客可上傳的單據類型"
+
+msgid "Apps Involved"
+msgstr "相關 App"
+
+msgid "DB Tables"
+msgstr "資料表"
+
+msgid "Depth"
+msgstr "深度"
+
+msgid "Disable Prepared Report Automation"
+msgstr "停用預先產生報表自動化"
+
+msgid "Doctype To Sync"
+msgstr "待同步的單據類型"
+
+msgid "Sync In Batches"
+msgstr "分批同步"
+
+msgid "Sync Timeout (Seconds)"
+msgstr "同步逾時（秒）"
+
+msgid "Duration (ms)"
+msgstr "耗時（毫秒）"
+
+msgid "Enable Snapshot Reports"
+msgstr "啟用快照報表"
+
+msgid "Snapshot Report"
+msgstr "快照報表"
+
+msgid "Snapshot Reports"
+msgstr "快照報表"
+
+msgid "Fingerprint"
+msgstr "指紋碼"
+
+msgid "Fingerprint Stats"
+msgstr "指紋碼統計"
+
+msgid "Handlers"
+msgstr "處理常式"
+
+msgid "Max Zip Extract Size (MB)"
+msgstr "Zip 解壓縮大小上限（MB）"
+
+msgid "Number of Events"
+msgstr "事件數"
+
+msgid "Queries"
+msgstr "查詢"
+
+msgid "Raw Method"
+msgstr "原始方法"
+
+msgid "Sequence"
+msgstr "序列"
+
+# --- Setup 設定 ---
+msgid "Child DocTypes"
+msgstr "子單據類型"
+
+msgid "DocTypes To Delete"
+msgstr "待刪除的單據類型"
+
+msgid "Company Field"
+msgstr "公司欄位"
+
+msgid "Copy Attachments to Transaction"
+msgstr "將附件複製到交易單據"
+
+msgid "Create User Automatically"
+msgstr "自動建立使用者"
+
+msgid "Default Sales Contact"
+msgstr "預設銷售聯絡人"
+
+msgid "Default Stock Valuation Method"
+msgstr "預設庫存計價方法"
+
+msgid "Default Work In Progress Warehouse"
+msgstr "預設在製品倉庫"
+
+msgid "Document Count"
+msgstr "單據筆數"
+
+msgid "Is Half Day"
+msgstr "為半日"
+
+msgid "Roles Allowed to Set and Edit Frozen Account Entries"
+msgstr "可設定與編輯凍結科目分錄的角色"
+
+msgid "Stock Expense"
+msgstr "庫存費用"
+
+msgid "Use Posting Datetime for Naming Documents"
+msgstr "以過帳日期時間編製單據編號"
+
+# --- CRM 客戶關係管理 ---
+msgid "Action for Expired Unverified Appointments"
+msgstr "逾期未驗證預約的處理方式"
+
+msgid "Allowed Users"
+msgstr "允許的使用者"
+
+msgid "Appointment Booking Portal Settings"
+msgstr "預約入口網站設定"
+
+msgid "Appointment Scheduling"
+msgstr "預約排程"
+
+msgid "Enable Appointment Booking Through Portal"
+msgstr "啟用透過入口網站預約"
+
+msgid "Created through Portal"
+msgstr "透過入口網站建立"
+
+msgid "Email Campaign For"
+msgstr "郵件行銷活動對象"
+
+msgid "Email Verified"
+msgstr "電子信箱已驗證"
+
+msgid "Enable Frappe CRM Data Synchronization"
+msgstr "啟用 Frappe CRM 資料同步"
+
+msgid "Enable Opportunity Creation from Contact Us"
+msgstr "允許由「聯絡我們」建立商機"
+
+msgid "Stage"
+msgstr "階段"
+
+msgid "Verification Link Expiry Duration"
+msgstr "驗證連結有效期間"
+
+msgid "Verification Token"
+msgstr "驗證權杖"
+
+# --- Website 網站 ---
+msgid "Doc Values"
+msgstr "單據欄位值"
+
+msgid "Web Form Values"
+msgstr "網頁表單欄位值"
+
+msgid "First Used On"
+msgstr "首次使用於"
+
+msgid "Key required"
+msgstr "必須提供金鑰"
+
+msgid "Send Acknowledgement Email"
+msgstr "寄送確認郵件"
+
+msgid "Slug"
+msgstr "網址代稱"
+
+# --- Desk 工作台 ---
+msgid "Attending"
+msgstr "參與中"
+
+msgid "Email me for these notification types"
+msgstr "以下通知類型寄送郵件給我"
+
+msgid "Interval"
+msgstr "間隔"
+
+msgid "Recipient & Status"
+msgstr "收件者與狀態"
+
+msgid "Type Name"
+msgstr "類型名稱"
+
+# --- Email 郵件 ---
+msgid "Notification Title"
+msgstr "通知標題"
+
+msgid "Notification Message"
+msgstr "通知內容"
+
+msgid "Outgoing"
+msgstr "寄出"
+
+msgid "Redact Message After Send"
+msgstr "寄出後遮蔽郵件內容"
+
+# --- Assets 資產 ---
+msgid "Asset Type"
+msgstr "資產類型"
+
+msgid "Available for Use Date"
+msgstr "可供使用日期"
+
+msgid "Connection"
+msgstr "關聯"
+
+msgid "Has Certificate"
+msgstr "具備憑證"
+
+msgid "Ownership"
+msgstr "所有權"
+
+msgid "Task Name"
+msgstr "任務名稱"
+
+msgid "Total Number of Booked Depreciations"
+msgstr "已入帳折舊期數"

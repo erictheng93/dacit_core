@@ -49,9 +49,11 @@ Frappe/ERPNext 官方的 `zh_TW.po` 幾乎是空的（frappe 0.7%、erpnext 0.0%
     cd ~/frappe-bench/sites
     ../env/bin/python ../apps/dacit_core/scripts/scan_untranslated_workspace.py
     ../env/bin/python ../apps/dacit_core/scripts/scan_untranslated_meta.py
+    ../env/bin/python ../apps/dacit_core/scripts/scan_untranslated_field.py
 
 前者掃 Workspace 的 Number Card / Chart / Shortcut / Link / 區塊標題；
-後者掃 DocType / Report / Module Def / Role / Print Format。
+第二支掃 DocType / Report / Module Def / Role / Print Format，
+第三支掃 DocField 與 Custom Field 的欄位標籤（使用者填表時看到的文字）。
 輸出依模組分組，把結果貼進 `manual_zh_TW.po` 翻譯後重新產生即可。
 
 注意：Workspace 區塊標題的 msgid 是**含 HTML 的完整字串**
