@@ -256,3 +256,415 @@ msgstr "檢視生產工單彙總報表"
 
 msgid "Work Order Summary Report"
 msgstr "生產工單彙總報表"
+
+# ============================================================
+# Workspace 元素（Number Card / Dashboard Chart / 區塊標題）
+# 來源：掃描 19 個 Workspace 的實際渲染元素比對翻譯表所得
+# ============================================================
+
+# --- Accounts 會計 ---
+msgid "Accounts Receivable Ageing"
+msgstr "應收帳款帳齡分析"
+
+msgid "Accounts Payable Ageing"
+msgstr "應付帳款帳齡分析"
+
+msgid "Budget Variance"
+msgstr "預算差異"
+
+msgid "Incoming Bills"
+msgstr "應付帳單"
+
+msgid "Incoming Bills (Purchase Invoice)"
+msgstr "應付帳單（採購發票）"
+
+msgid "Outgoing Bills"
+msgstr "應收帳單"
+
+msgid "Outgoing Bills (Sales Invoice)"
+msgstr "應收帳單（銷售發票）"
+
+msgid "Incoming Payment"
+msgstr "收款"
+
+msgid "Outgoing Payment"
+msgstr "付款"
+
+msgid "Total Incoming Bills"
+msgstr "應付帳單總額"
+
+msgid "Total Outgoing Bills"
+msgstr "應收帳單總額"
+
+msgid "Total Incoming Payment"
+msgstr "收款總額"
+
+msgid "Total Outgoing Payment"
+msgstr "付款總額"
+
+# --- Buying 採購 ---
+msgid "Active Suppliers"
+msgstr "有效供應商"
+
+msgid "Annual Purchase"
+msgstr "年度採購額"
+
+msgid "Average Order Values"
+msgstr "平均訂單金額"
+
+msgid "Item Wise Consumption"
+msgstr "各物料耗用量"
+
+msgid "Material Request Analysis"
+msgstr "請購單分析"
+
+msgid "Purchase Orders Count"
+msgstr "採購訂單數"
+
+msgid "Top Suppliers"
+msgstr "主要供應商"
+
+# --- Selling 銷售 ---
+msgid "Active Customers"
+msgstr "有效客戶"
+
+msgid "Annual Sales"
+msgstr "年度銷售額"
+
+msgid "Average Order Value"
+msgstr "平均訂單金額"
+
+msgid "Average Sales Order Value"
+msgstr "平均銷售訂單金額"
+
+msgid "Item-wise Annual Sales"
+msgstr "各物料年度銷售額"
+
+msgid "Sales Orders Count"
+msgstr "銷售訂單數"
+
+msgid "Top Customers"
+msgstr "主要客戶"
+
+# --- CRM 客戶關係管理 ---
+msgid "Incoming Leads"
+msgstr "新進潛在客戶"
+
+msgid "Open Opportunity"
+msgstr "未結案商機"
+
+msgid "Opportunities via Campaigns"
+msgstr "行銷活動帶來的商機"
+
+msgid "Opportunity Trends"
+msgstr "商機趨勢"
+
+msgid "Territory Wise Opportunity Count"
+msgstr "各區域商機數"
+
+msgid "Territory Wise Sales"
+msgstr "各區域銷售額"
+
+# --- Stock 庫存 ---
+msgid "Delivery Trends"
+msgstr "出貨趨勢"
+
+msgid "Item Shortage Summary"
+msgstr "物料短缺彙總"
+
+msgid "Oldest Items"
+msgstr "庫齡最久物料"
+
+msgid "Stock Value by Item Group"
+msgstr "各物料群組庫存金額"
+
+msgid "Warehouse wise Stock Value"
+msgstr "各倉庫庫存金額"
+
+# --- Manufacturing 生產 ---
+msgid "WIP Work Orders"
+msgstr "在製生產工單"
+
+msgid "Manufactured Items Value"
+msgstr "生產完工金額"
+
+# --- Subcontracting 委外 ---
+msgid "<span class=\"h4\"><b>Subcontracting Inward and Outward</b></span>"
+msgstr "<span class=\"h4\"><b>委外進出</b></span>"
+
+msgid "Active Subcontracted Items"
+msgstr "有效委外物料"
+
+msgid "Subcontracting Inward Order Count"
+msgstr "委外進料訂單數"
+
+msgid "Subcontracting Outward Order"
+msgstr "委外發料訂單"
+
+msgid "Subcontracting Outward Order Count"
+msgstr "委外發料訂單數"
+
+# --- Assets 資產 ---
+msgid "Total Assets"
+msgstr "資產總額"
+
+msgid "New Assets (This Year)"
+msgstr "本年度新增資產"
+
+msgid "Category-wise Asset Value"
+msgstr "各類別資產金額"
+
+msgid "Location-wise Asset Value"
+msgstr "各地點資產金額"
+
+# --- Projects 專案 ---
+msgid "Completed Projects"
+msgstr "已完成專案"
+
+msgid "Non Completed Tasks"
+msgstr "未完成任務"
+
+msgid "Timesheet Working Hours"
+msgstr "工時表工作時數"
+
+# --- Quality Management 品質管理 ---
+msgid "Quality Inspections"
+msgstr "品質檢驗"
+
+# --- Core / Desk 系統核心 ---
+msgid "Active RQ Worker"
+msgstr "運作中的佇列工作程序"
+
+msgid "Background Job Activity"
+msgstr "背景作業活動"
+
+msgid "Scheduled Jobs"
+msgstr "排程作業"
+
+msgid "Notifications By Type"
+msgstr "各類型通知數"
+
+msgid "Email Activity"
+msgstr "郵件活動"
+
+msgid "Total System Users"
+msgstr "系統使用者總數"
+
+msgid "Total Website Users"
+msgstr "網站使用者總數"
+
+# --- Website 網站 ---
+msgid "Webpage Views"
+msgstr "網頁瀏覽次數"
+
+# --- Support 客服（v17 將移除）---
+msgid "This module is scheduled for deprecation and will be completely removed in version 17, please use <a href=\"https://frappe.io/helpdesk\">Frappe Helpdesk</a> instead."
+msgstr "本模組已排定淘汰，將於第 17 版完全移除，請改用 <a href=\"https://frappe.io/helpdesk\">Frappe Helpdesk</a>。"
+
+# ============================================================
+# DocType / 報表 / 模組 / 角色 / 列印格式
+# 來源：掃描 DocType、Report、Module Def、Role、Print Format 比對翻譯表
+#
+# 刻意未翻譯者（專有名詞／縮寫，翻譯反而降低辨識度）：
+#   Module "EDI"        — 電子資料交換，業界通用縮寫
+#   Module "Dacit Core" — 本 app 名稱
+# ============================================================
+
+# --- DocType ---
+msgid "Bank Statement Import Log"
+msgstr "銀行對帳單匯入紀錄"
+
+msgid "Bank Transaction Rule"
+msgstr "銀行交易規則"
+
+msgid "Bank Account Balance"
+msgstr "銀行帳戶餘額"
+
+msgid "Process Period Closing Voucher"
+msgstr "期末結轉處理"
+
+msgid "Account Category"
+msgstr "科目類別"
+
+msgid "Financial Report Template"
+msgstr "財務報表範本"
+
+msgid "Tax Withholding Group"
+msgstr "扣繳稅額群組"
+
+msgid "DuckDB Sync"
+msgstr "DuckDB 同步"
+
+msgid "Notification Type"
+msgstr "通知類型"
+
+msgid "Web Form Request"
+msgstr "網頁表單請求"
+
+# --- Report ---
+msgid "Custom Financial Statement"
+msgstr "自訂財務報表"
+
+msgid "BOM Stock Analysis"
+msgstr "物料清單庫存分析"
+
+msgid "BOM Explorer"
+msgstr "物料清單展開檢視"
+
+msgid "IRS 1099"
+msgstr "IRS 1099 申報"
+
+msgid "Item Where Used"
+msgstr "物料使用來源查詢"
+
+msgid "Negative Batch Report"
+msgstr "負批號庫存報表"
+
+msgid "Stock Qty vs Batch Qty"
+msgstr "庫存數量與批號數量對照"
+
+# --- Module ---
+msgid "Bulk Transaction"
+msgstr "批次交易"
+
+msgid "Core"
+msgstr "核心"
+
+msgid "Desk"
+msgstr "工作台"
+
+msgid "ERPNext Integrations"
+msgstr "ERPNext 整合"
+
+msgid "Geo"
+msgstr "地理資訊"
+
+msgid "Telephony"
+msgstr "電話整合"
+
+msgid "Utilities"
+msgstr "公用工具"
+
+# --- Role ---
+msgid "Guest"
+msgstr "訪客"
+
+# --- Print Format：會計 ---
+msgid "Trial Balance Standard"
+msgstr "試算表標準格式"
+
+msgid "Cash Flow Statement Standard"
+msgstr "現金流量表標準格式"
+
+msgid "P&L Statement Standard"
+msgstr "損益表標準格式"
+
+msgid "Balance Sheet Standard"
+msgstr "資產負債表標準格式"
+
+msgid "General Ledger Standard"
+msgstr "總分類帳標準格式"
+
+msgid "Accounts Payable Standard"
+msgstr "應付帳款標準格式"
+
+msgid "Accounts Payable Summary Standard"
+msgstr "應付帳款彙總標準格式"
+
+msgid "Accounts Receivable Standard"
+msgstr "應收帳款標準格式"
+
+msgid "Accounts Receivable Summary Standard"
+msgstr "應收帳款彙總標準格式"
+
+msgid "Purchase Invoice Standard"
+msgstr "採購發票標準格式"
+
+msgid "Purchase Invoice with Item Image"
+msgstr "採購發票（含物料圖片）"
+
+msgid "Sales Invoice Standard"
+msgstr "銷售發票標準格式"
+
+msgid "Sales Invoice with Item Image"
+msgstr "銷售發票（含物料圖片）"
+
+msgid "Sales Invoice Return"
+msgstr "銷售退回發票"
+
+msgid "POS Invoice Standard"
+msgstr "POS 發票標準格式"
+
+msgid "POS Invoice with Item Image"
+msgstr "POS 發票（含物料圖片）"
+
+msgid "Sales Auditing Voucher"
+msgstr "銷售稽核憑單"
+
+msgid "Purchase Auditing Voucher"
+msgstr "採購稽核憑單"
+
+msgid "Journal Auditing Voucher"
+msgstr "日記帳稽核憑單"
+
+msgid "Bank and Cash Payment Voucher"
+msgstr "銀行與現金付款憑單"
+
+# --- Print Format：採購 / 銷售 / 庫存 ---
+msgid "Purchase Order Standard"
+msgstr "採購訂單標準格式"
+
+msgid "Purchase Order with Item Image"
+msgstr "採購訂單（含物料圖片）"
+
+msgid "Request for Quotation with Item Image"
+msgstr "詢價單（含物料圖片）"
+
+msgid "Quotation Standard"
+msgstr "報價單標準格式"
+
+msgid "Quotation with Item Image"
+msgstr "報價單（含物料圖片）"
+
+msgid "Sales Order Standard"
+msgstr "銷售訂單標準格式"
+
+msgid "Sales Order with Item Image"
+msgstr "銷售訂單（含物料圖片）"
+
+msgid "Return POS Invoice"
+msgstr "POS 退貨發票"
+
+msgid "Delivery Note Standard"
+msgstr "送貨單標準格式"
+
+msgid "Delivery Note with Item Image"
+msgstr "送貨單（含物料圖片）"
+
+msgid "Purchase Receipt Serial and Batch Bundle Print"
+msgstr "採購入庫單序號與批號明細列印"
+
+# --- Print Format：區域性 / 其他 ---
+msgid "IRS 1099 Form"
+msgstr "IRS 1099 表單"
+
+msgid "Purchase eInvoice"
+msgstr "採購電子發票"
+
+msgid "Tax Invoice"
+msgstr "稅務發票"
+
+msgid "Detailed Tax Invoice"
+msgstr "稅務發票明細版"
+
+msgid "Simplified Tax Invoice"
+msgstr "簡易稅務發票"
+
+msgid "Drop Shipping Format"
+msgstr "直運出貨格式"
+
+msgid "Payment Receipt Voucher"
+msgstr "收款憑單"
+
+msgid "Cheque Printing Format"
+msgstr "支票列印格式"

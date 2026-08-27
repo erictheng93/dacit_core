@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dacit_core VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-08-27 00:23+0000\n"
+"POT-Creation-Date: 2026-08-27 01:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: zh_TW\n"
@@ -1648,6 +1648,10 @@ msgstr "<span class=\"h4\"><b>主資料 &amp; 報表</b></span>"
 msgid "<span class=\"h4\"><b>Reports &amp; Masters</b></span>"
 msgstr "<span class=\"h4\"><b>報告 &amp; 大師</b></span>"
 
+#: erpnext/subcontracting/workspace/subcontracting/subcontracting.json
+msgid "<span class=\"h4\"><b>Subcontracting Inward and Outward</b></span>"
+msgstr "<span class=\"h4\"><b>委外進出</b></span>"
+
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json
 msgid ""
 "<span class=\"h4\"><b>Your Shortcuts\n"
@@ -2218,6 +2222,13 @@ msgstr "科目"
 msgid "Account Balance"
 msgstr "科目餘額"
 
+#: erpnext/accounts/doctype/account/account.json
+#: erpnext/accounts/doctype/account/account_tree.js:162
+#: erpnext/accounts/doctype/account_category/account_category.json
+#: erpnext/workspace_sidebar/accounts_setup.json
+msgid "Account Category"
+msgstr "科目類別"
+
 #: erpnext/accounts/doctype/account_closing_balance/account_closing_balance.json
 msgid "Account Closing Balance"
 msgstr "科目結帳餘額"
@@ -2754,10 +2765,19 @@ msgstr "會計經理"
 msgid "Accounts Payable"
 msgstr "應付帳款"
 
+msgid "Accounts Payable Ageing"
+msgstr "應付帳款帳齡分析"
+
+msgid "Accounts Payable Standard"
+msgstr "應付帳款標準格式"
+
 #: erpnext/accounts/report/accounts_payable/accounts_payable.js:178
 #: erpnext/accounts/report/accounts_payable_summary/accounts_payable_summary.json
 msgid "Accounts Payable Summary"
 msgstr "應付帳款彙總表"
+
+msgid "Accounts Payable Summary Standard"
+msgstr "應付帳款彙總標準格式"
 
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:12
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:12
@@ -2776,6 +2796,9 @@ msgstr "應收帳款"
 msgid "Accounts Receivable / Payable Tuning"
 msgstr "應收/應付報表效能最佳化"
 
+msgid "Accounts Receivable Ageing"
+msgstr "應收帳款帳齡分析"
+
 #: erpnext/accounts/doctype/invoice_discounting/invoice_discounting.json
 msgid "Accounts Receivable Credit Account"
 msgstr "應收帳款備抵科目"
@@ -2784,10 +2807,16 @@ msgstr "應收帳款備抵科目"
 msgid "Accounts Receivable Discounted Account"
 msgstr "應收帳款貼現科目"
 
+msgid "Accounts Receivable Standard"
+msgstr "應收帳款標準格式"
+
 #: erpnext/accounts/report/accounts_receivable/accounts_receivable.js:205
 #: erpnext/accounts/report/accounts_receivable_summary/accounts_receivable_summary.json
 msgid "Accounts Receivable Summary"
 msgstr "應收帳款彙總"
+
+msgid "Accounts Receivable Summary Standard"
+msgstr "應收帳款彙總標準格式"
 
 #: erpnext/accounts/doctype/invoice_discounting/invoice_discounting.json
 msgid "Accounts Receivable Unpaid Account"
@@ -3019,6 +3048,9 @@ msgstr "啟用"
 msgid "Active"
 msgstr "啟用"
 
+msgid "Active Customers"
+msgstr "有效客戶"
+
 #: frappe/integrations/doctype/ldap_settings/ldap_settings.json
 msgid "Active Directory"
 msgstr "Active Directory"
@@ -3031,6 +3063,9 @@ msgstr "已啟用的行業"
 msgid "Active Leads"
 msgstr "有效銷售線索"
 
+msgid "Active RQ Worker"
+msgstr "運作中的佇列工作程序"
+
 #: frappe/core/doctype/user/user.json
 #: frappe/desk/doctype/system_health_report/system_health_report.json
 #: frappe/www/third_party_apps.html:34
@@ -3040,6 +3075,13 @@ msgstr "活動會話"
 #: erpnext/manufacturing/doctype/workstation/workstation.json
 msgid "Active Status"
 msgstr "在產狀態"
+
+#: erpnext/subcontracting/workspace/subcontracting/subcontracting.json
+msgid "Active Subcontracted Items"
+msgstr "有效委外物料"
+
+msgid "Active Suppliers"
+msgstr "有效供應商"
 
 #: erpnext/crm/doctype/lead/lead.json
 #: erpnext/crm/doctype/opportunity/opportunity.json
@@ -5699,11 +5741,17 @@ msgstr "年度支出"
 msgid "Annual Income"
 msgstr "年營收"
 
+msgid "Annual Purchase"
+msgstr "年度採購額"
+
 #: erpnext/crm/doctype/lead/lead.json
 #: erpnext/crm/doctype/opportunity/opportunity.json
 #: erpnext/crm/doctype/prospect/prospect.json
 msgid "Annual Revenue"
 msgstr "年收入"
+
+msgid "Annual Sales"
+msgstr "年度銷售額"
 
 #: frappe/website/doctype/personal_data_deletion_request/personal_data_deletion_request.json
 msgid "Anonymization Matrix"
@@ -7804,6 +7852,14 @@ msgstr "平均完成"
 msgid "Average Discount"
 msgstr "平均折扣"
 
+#: erpnext/selling/workspace/selling/selling.json
+msgid "Average Order Value"
+msgstr "平均訂單金額"
+
+#: erpnext/buying/workspace/buying/buying.json
+msgid "Average Order Values"
+msgstr "平均訂單金額"
+
 #: erpnext/accounts/report/share_balance/share_balance.py:60
 #: erpnext/stock/doctype/stock_ledger_entry/stock_ledger_entry.json
 msgid "Average Rate"
@@ -7812,6 +7868,9 @@ msgstr "均價"
 #: erpnext/support/doctype/issue/issue.json
 msgid "Average Response Time"
 msgstr "平均回應時間"
+
+msgid "Average Sales Order Value"
+msgstr "平均銷售訂單金額"
 
 #: frappe/public/js/frappe/ui/group_by/group_by.js:345
 #, python-brace-format
@@ -8024,7 +8083,7 @@ msgstr "物料清單號"
 
 #: erpnext/manufacturing/report/bom_explorer/bom_explorer.json
 msgid "BOM Explorer"
-msgstr "BOM Explorer"
+msgstr "物料清單展開檢視"
 
 #: erpnext/manufacturing/doctype/bom_explosion_item/bom_explosion_item.json
 msgid "BOM Explosion Item"
@@ -8093,6 +8152,10 @@ msgstr "BOM稅率"
 #: erpnext/workspace_sidebar/manufacturing.json
 msgid "BOM Search"
 msgstr "物料用途查詢(用在哪個物料清單中)"
+
+#: erpnext/manufacturing/report/bom_stock_analysis/bom_stock_analysis.json
+msgid "BOM Stock Analysis"
+msgstr "物料清單庫存分析"
 
 #: erpnext/manufacturing/doctype/bom_creator/bom_creator.json
 msgid "BOM Tree"
@@ -8248,6 +8311,9 @@ msgstr "背景圖片"
 msgid "Background Job"
 msgstr "背景任務"
 
+msgid "Background Job Activity"
+msgstr "背景作業活動"
+
 #: frappe/core/workspace/build/build.json
 #: frappe/desk/doctype/system_health_report/system_health_report.json
 #: frappe/public/js/frappe/ui/sidebar/sidebar.js:556
@@ -8348,6 +8414,9 @@ msgstr "剩餘序號"
 msgid "Balance Sheet"
 msgstr "資產負債表"
 
+msgid "Balance Sheet Standard"
+msgstr "資產負債表標準格式"
+
 #: erpnext/accounts/doctype/bisect_accounting_statements/bisect_accounting_statements.json
 #: erpnext/accounts/doctype/bisect_nodes/bisect_nodes.json
 msgid "Balance Sheet Summary"
@@ -8424,6 +8493,10 @@ msgstr "銀行帳號"
 #: erpnext/workspace_sidebar/banking.json
 msgid "Bank Account"
 msgstr "銀行戶頭"
+
+#: erpnext/accounts/doctype/bank_account_balance/bank_account_balance.json
+msgid "Bank Account Balance"
+msgstr "銀行帳戶餘額"
 
 #: erpnext/accounts/doctype/payment_order_reference/payment_order_reference.json
 #: erpnext/accounts/doctype/payment_request/payment_request.json
@@ -8558,6 +8631,10 @@ msgstr "銀行對帳工具"
 msgid "Bank Statement Import"
 msgstr "銀行對帳單匯入"
 
+#: erpnext/accounts/doctype/bank_statement_import_log/bank_statement_import_log.json
+msgid "Bank Statement Import Log"
+msgstr "銀行對帳單匯入紀錄"
+
 #: erpnext/accounts/report/bank_reconciliation_statement/bank_reconciliation_statement.py:44
 msgid "Bank Statement balance as per General Ledger"
 msgstr "總帳銀行餘額"
@@ -8577,6 +8654,10 @@ msgstr "銀行交易流水對映關係"
 #: erpnext/accounts/doctype/bank_transaction_payments/bank_transaction_payments.json
 msgid "Bank Transaction Payments"
 msgstr "銀行交易流水付款"
+
+#: erpnext/accounts/doctype/bank_transaction_rule/bank_transaction_rule.json
+msgid "Bank Transaction Rule"
+msgstr "銀行交易規則"
 
 #: erpnext/public/js/bank_reconciliation_tool/dialog_manager.js:508
 #, python-brace-format
@@ -8616,6 +8697,9 @@ msgstr "銀行帳戶{0}已存在，無法再次建立"
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.js:158
 msgid "Bank accounts added"
 msgstr "銀行帳戶補充說"
+
+msgid "Bank and Cash Payment Voucher"
+msgstr "銀行與現金付款憑單"
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:311
 msgid "Bank transaction creation error"
@@ -9666,6 +9750,10 @@ msgstr "預算超支"
 msgid "Budget List"
 msgstr "預算清單"
 
+#: erpnext/workspace_sidebar/budget.json
+msgid "Budget Variance"
+msgstr "預算差異"
+
 #: erpnext/accounts/doctype/cost_center/cost_center_tree.js:77
 #: erpnext/accounts/report/budget_variance_report/budget_variance_report.json
 #: erpnext/accounts/workspace/invoicing/invoicing.json
@@ -9762,6 +9850,9 @@ msgstr "批次匯出PDF"
 #: erpnext/utilities/doctype/rename_tool/rename_tool.js:71
 msgid "Bulk Rename Jobs"
 msgstr "批次重新命名任務"
+
+msgid "Bulk Transaction"
+msgstr "批次交易"
 
 #: erpnext/bulk_transaction/doctype/bulk_transaction_log/bulk_transaction_log.json
 msgid "Bulk Transaction Log"
@@ -11074,6 +11165,9 @@ msgstr "現金流量表"
 msgid "Cash Flow Statement"
 msgstr "現金流量表"
 
+msgid "Cash Flow Statement Standard"
+msgstr "現金流量表標準格式"
+
 #: erpnext/accounts/report/cash_flow/cash_flow.py:187
 msgid "Cash Flow from Financing"
 msgstr "融資現金流"
@@ -11177,6 +11271,9 @@ msgstr "類別明細"
 #: frappe/website/doctype/help_category/help_category.json
 msgid "Category Name"
 msgstr "分類名稱"
+
+msgid "Category-wise Asset Value"
+msgstr "各類別資產金額"
 
 #: erpnext/buying/doctype/purchase_order/purchase_order.py:301
 #: erpnext/buying/doctype/request_for_quotation/request_for_quotation.py:144
@@ -11584,6 +11681,9 @@ msgstr "支票號碼"
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json
 msgid "Cheque Print Template"
 msgstr "支票列印範本"
+
+msgid "Cheque Printing Format"
+msgstr "支票列印格式"
 
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json
 msgid "Cheque Size"
@@ -13047,6 +13147,10 @@ msgstr "完成日期不能晚於今日"
 msgid "Completed Operation"
 msgstr "完成工序"
 
+#: erpnext/projects/workspace/projects/projects.json
+msgid "Completed Projects"
+msgstr "已完成專案"
+
 #: erpnext/manufacturing/doctype/job_card_operation/job_card_operation.json
 #: erpnext/manufacturing/doctype/job_card_time_log/job_card_time_log.json
 #: erpnext/manufacturing/doctype/work_order_operation/work_order_operation.json
@@ -13925,6 +14029,9 @@ msgstr "複製令牌至剪貼簿"
 #: frappe/website/doctype/website_settings/website_settings.json
 msgid "Copyright"
 msgstr "版權"
+
+msgid "Core"
+msgstr "核心"
 
 #: frappe/custom/doctype/customize_form/customize_form.py:127
 msgid "Core DocTypes cannot be customized."
@@ -15584,6 +15691,12 @@ msgstr "自定義欄位只能新增到標準DocType。"
 #: frappe/custom/doctype/custom_field/custom_field.py:280
 msgid "Custom Fields cannot be added to core DocTypes."
 msgstr "自定義欄位無法新增到核心DocType。"
+
+#: erpnext/accounts/doctype/financial_report_template/financial_report_template.json
+#: erpnext/accounts/report/custom_financial_statement/custom_financial_statement.json
+#: erpnext/workspace_sidebar/financial_reports.json
+msgid "Custom Financial Statement"
+msgstr "自訂財務報表"
 
 #: frappe/website/doctype/website_settings/website_settings.json
 msgid "Custom Footer"
@@ -17909,12 +18022,18 @@ msgstr "送貨單號"
 msgid "Delivery Note Packed Item"
 msgstr "交貨單打包物料"
 
+msgid "Delivery Note Standard"
+msgstr "送貨單標準格式"
+
 #: erpnext/selling/workspace/selling/selling.json
 #: erpnext/stock/report/delivery_note_trends/delivery_note_trends.json
 #: erpnext/stock/workspace/stock/stock.json
 #: erpnext/workspace_sidebar/stock.json
 msgid "Delivery Note Trends"
 msgstr "送貨單趨勢"
+
+msgid "Delivery Note with Item Image"
+msgstr "送貨單（含物料圖片）"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1457
 #, python-brace-format
@@ -17975,6 +18094,9 @@ msgstr "目的地"
 #: erpnext/manufacturing/doctype/master_production_schedule/master_production_schedule.js:125
 msgid "Delivery To Date"
 msgstr "交貨截止日期"
+
+msgid "Delivery Trends"
+msgstr "出貨趨勢"
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.js:280
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
@@ -18265,6 +18387,9 @@ msgstr "職位"
 msgid "Designer"
 msgstr "設計師"
 
+msgid "Desk"
+msgstr "工作台"
+
 #: frappe/core/doctype/role/role.json
 msgid "Desk Access"
 msgstr "桌面存取"
@@ -18339,6 +18464,9 @@ msgstr "桌面設定"
 #: erpnext/selling/doctype/quotation/quotation.json
 msgid "Detailed Reason"
 msgstr "詳細原因說明"
+
+msgid "Detailed Tax Invoice"
+msgstr "稅務發票明細版"
 
 #: frappe/core/doctype/module_def/module_def.json
 #: frappe/core/doctype/scheduled_job_log/scheduled_job_log.json
@@ -19844,6 +19972,9 @@ msgstr "駕照類別"
 msgid "Drop Ship"
 msgstr "由供應商交貨（直運）"
 
+msgid "Drop Shipping Format"
+msgstr "直運出貨格式"
+
 #: frappe/public/js/frappe/file_uploader/FileUploader.vue:189
 msgid "Drop files here"
 msgstr "拖拽檔案到這兒"
@@ -19851,6 +19982,10 @@ msgstr "拖拽檔案到這兒"
 #: frappe/core/doctype/navbar_settings/navbar_settings.json
 msgid "Dropdowns"
 msgstr "下拉選單"
+
+#: frappe/core/doctype/duckdb_sync/duckdb_sync.json
+msgid "DuckDB Sync"
+msgstr "DuckDB 同步"
 
 #: frappe/desk/doctype/todo/todo.json
 msgid "Due Date"
@@ -20123,6 +20258,9 @@ msgstr "電流電磁單位"
 #: erpnext/desktop_icon/erpnext.json
 msgid "ERPNext"
 msgstr "ERPNext"
+
+msgid "ERPNext Integrations"
+msgstr "ERPNext 整合"
 
 #: erpnext/desktop_icon/erpnext_settings.json
 #: erpnext/setup/workspace/erpnext_settings/erpnext_settings.json
@@ -20537,6 +20675,9 @@ msgstr "未設定電子郵件帳戶。請透過 設定 > 電子郵件帳戶 建�
 #, python-brace-format
 msgid "Email Account {0} Disabled"
 msgstr "郵件帳戶{0}已停用"
+
+msgid "Email Activity"
+msgstr "郵件活動"
 
 #: frappe/contacts/doctype/address/address.json
 #: frappe/contacts/doctype/contact/contact.json
@@ -23507,6 +23648,11 @@ msgstr "財務經理"
 msgid "Financial Ratios"
 msgstr "財務指標"
 
+#: erpnext/accounts/doctype/financial_report_template/financial_report_template.json
+#: erpnext/workspace_sidebar/financial_reports.json
+msgid "Financial Report Template"
+msgstr "財務報表範本"
+
 #: erpnext/accounts/workspace/financial_reports/financial_reports.json
 #: erpnext/desktop_icon/financial_reports.json
 #: erpnext/workspace_sidebar/financial_reports.json
@@ -25210,6 +25356,9 @@ msgctxt "Warehouse"
 msgid "General Ledger"
 msgstr "會計總帳"
 
+msgid "General Ledger Standard"
+msgstr "總分類帳標準格式"
+
 #: erpnext/setup/doctype/item_group/item_group.json
 msgid "General Settings"
 msgstr "常規設定"
@@ -25286,6 +25435,9 @@ msgstr "正在生成主生產計畫..."
 #: erpnext/accounts/doctype/repost_accounting_ledger/repost_accounting_ledger.js:44
 msgid "Generating Preview"
 msgstr "生成預覽"
+
+msgid "Geo"
+msgstr "地理資訊"
 
 #: frappe/integrations/doctype/geolocation_settings/geolocation_settings.json
 msgid "Geoapify"
@@ -26145,6 +26297,9 @@ msgstr "組"
 #: erpnext/accounts/report/profit_and_loss_statement/profit_and_loss_statement.js:32
 msgid "Growth View"
 msgstr "增長檢視"
+
+msgid "Guest"
+msgstr "訪客"
 
 #: frappe/core/doctype/security_settings/security_settings.json
 msgid "Guidelines and policies on vulnerability reporting. Defaults to `https://frappe.io/security`"
@@ -27040,7 +27195,10 @@ msgstr "IP地址"
 
 #: erpnext/regional/report/irs_1099/irs_1099.json
 msgid "IRS 1099"
-msgstr "IRS 1099"
+msgstr "IRS 1099 申報"
+
+msgid "IRS 1099 Form"
+msgstr "IRS 1099 表單"
 
 #: erpnext/stock/doctype/item_barcode/item_barcode.json
 msgid "ISBN"
@@ -28371,6 +28529,13 @@ msgstr "入站"
 msgid "Incoming (POP/IMAP) Settings"
 msgstr "收郵件設定"
 
+#: erpnext/accounts/workspace/invoicing/invoicing.json
+msgid "Incoming Bills"
+msgstr "應付帳單"
+
+msgid "Incoming Bills (Purchase Invoice)"
+msgstr "應付帳單（採購發票）"
+
 #: erpnext/telephony/doctype/incoming_call_handling_schedule/incoming_call_handling_schedule.json
 msgid "Incoming Call Handling Schedule"
 msgstr "來電回覆排期"
@@ -28382,6 +28547,13 @@ msgstr "來電設定"
 #: frappe/desk/doctype/system_health_report/system_health_report.json
 msgid "Incoming Emails (Last 7 days)"
 msgstr "入站郵件(最近7天)"
+
+msgid "Incoming Leads"
+msgstr "新進潛在客戶"
+
+#: erpnext/accounts/workspace/invoicing/invoicing.json
+msgid "Incoming Payment"
+msgstr "收款"
 
 #: erpnext/stock/doctype/delivery_note_item/delivery_note_item.json
 #: erpnext/stock/doctype/packed_item/packed_item.json
@@ -31253,6 +31425,9 @@ msgstr "物料序號"
 msgid "Item Shortage Report"
 msgstr "缺料報表"
 
+msgid "Item Shortage Summary"
+msgstr "物料短缺彙總"
+
 #: erpnext/stock/doctype/item/item.json
 #: erpnext/stock/doctype/item_supplier/item_supplier.json
 msgid "Item Supplier"
@@ -31369,6 +31544,16 @@ msgstr "網站上顯示的物料詳細規格"
 #: erpnext/stock/doctype/purchase_receipt_item/purchase_receipt_item.json
 msgid "Item Weight Details"
 msgstr "物料重量"
+
+#: erpnext/stock/report/item_where_used/item_where_used.json
+msgid "Item Where Used"
+msgstr "物料使用來源查詢"
+
+#: erpnext/buying/workspace/buying/buying.json
+#: erpnext/stock/report/item_wise_consumption/item_wise_consumption.json
+#: erpnext/workspace_sidebar/buying.json
+msgid "Item Wise Consumption"
+msgstr "各物料耗用量"
 
 #: erpnext/accounts/doctype/item_wise_tax_detail/item_wise_tax_detail.json
 msgid "Item Wise Tax Detail"
@@ -31581,6 +31766,9 @@ msgstr "物料{0}：已生產數量{1}"
 #, python-brace-format
 msgid "Item {} does not exist."
 msgstr "物料{}不存在"
+
+msgid "Item-wise Annual Sales"
+msgstr "各物料年度銷售額"
 
 #: erpnext/stock/report/item_wise_price_list_rate/item_wise_price_list_rate.json
 msgid "Item-wise Price List Rate"
@@ -31932,6 +32120,9 @@ msgstr "焦耳"
 #: erpnext/setup/setup_wizard/data/uom_data.json
 msgid "Joule/Meter"
 msgstr "焦耳/米"
+
+msgid "Journal Auditing Voucher"
+msgstr "日記帳稽核憑單"
 
 #: erpnext/accounts/doctype/exchange_rate_revaluation/exchange_rate_revaluation.js:31
 msgid "Journal Entries"
@@ -33524,6 +33715,9 @@ msgstr "地點詳情"
 msgid "Location Name"
 msgstr "地點名稱"
 
+msgid "Location-wise Asset Value"
+msgstr "各地點資產金額"
+
 #: erpnext/stock/doctype/delivery_stop/delivery_stop.json
 msgid "Locked"
 msgstr "已鎖定"
@@ -34396,6 +34590,10 @@ msgstr "工單入庫"
 msgid "Manufacture against Material Request"
 msgstr "基於物料需求生產"
 
+#: erpnext/manufacturing/workspace/manufacturing/manufacturing.json
+msgid "Manufactured Items Value"
+msgstr "生產完工金額"
+
 #: erpnext/manufacturing/doctype/job_card/job_card.json
 #: erpnext/manufacturing/doctype/work_order/work_order.json
 #: erpnext/manufacturing/report/process_loss_report/process_loss_report.py:88
@@ -34818,6 +35016,9 @@ msgstr "其他入庫"
 #: erpnext/workspace_sidebar/buying.json erpnext/workspace_sidebar/stock.json
 msgid "Material Request"
 msgstr "物料需求"
+
+msgid "Material Request Analysis"
+msgstr "請購單分析"
 
 #: erpnext/buying/report/procurement_tracker/procurement_tracker.py:19
 #: erpnext/manufacturing/doctype/production_plan_material_request/production_plan_material_request.json
@@ -36498,6 +36699,10 @@ msgstr "需具備工作區管理員角色才能編輯其他使用者的私有工
 msgid "Needs Analysis"
 msgstr "需求分析"
 
+#: erpnext/stock/report/negative_batch_report/negative_batch_report.json
+msgid "Negative Batch Report"
+msgstr "負批號庫存報表"
+
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:633
 msgid "Negative Quantity is not allowed"
 msgstr "不能是負數"
@@ -36753,6 +36958,9 @@ msgstr "新地址"
 #: erpnext/assets/doctype/asset_value_adjustment/asset_value_adjustment.json
 msgid "New Asset Value"
 msgstr "新資產價值"
+
+msgid "New Assets (This Year)"
+msgstr "本年度新增資產"
 
 #: erpnext/manufacturing/doctype/bom/bom_tree.js:62
 #: erpnext/manufacturing/doctype/bom_update_log/bom_update_log.json
@@ -38007,6 +38215,10 @@ msgstr "本工作站允許的並行作業卡數量。例如：2表示該工作�
 msgid "Nomatim"
 msgstr "Nomatim（地理編碼服務）"
 
+#: erpnext/projects/workspace/projects/projects.json
+msgid "Non Completed Tasks"
+msgstr "未完成任務"
+
 #: erpnext/quality_management/doctype/non_conformance/non_conformance.json
 #: erpnext/quality_management/workspace/quality/quality.json
 #: erpnext/workspace_sidebar/quality.json
@@ -38487,6 +38699,12 @@ msgstr "通知設定"
 msgid "Notification Subscribed Document"
 msgstr "訂閱通知的文件"
 
+#: frappe/desk/doctype/notification_type/notification_type.json
+#: frappe/desk/doctype/notification_type_preference/notification_type_preference.json
+#: frappe/email/doctype/notification/notification.json
+msgid "Notification Type"
+msgstr "通知類型"
+
 #: frappe/public/js/frappe/form/templates/timeline_message_box.html:9
 msgid "Notification sent to"
 msgstr "通知已傳送至"
@@ -38513,6 +38731,9 @@ msgstr "通知：使用者{0}未設定手機號碼"
 #: frappe/workspace_sidebar/system.json
 msgid "Notifications"
 msgstr "通知"
+
+msgid "Notifications By Type"
+msgstr "各類型通知數"
 
 #: frappe/public/js/frappe/ui/notifications/notifications.js:359
 msgid "Notifications Disabled"
@@ -38910,6 +39131,9 @@ msgstr "新舊欄位名相同。"
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Older backups will be automatically deleted"
 msgstr "舊的備份將被自動刪除"
+
+msgid "Oldest Items"
+msgstr "庫齡最久物料"
 
 #: erpnext/setup/doctype/company/company.json
 msgid "Oldest Of Invoice Or Advance"
@@ -39364,6 +39588,9 @@ msgstr "開啟連結"
 msgid "Open Notifications"
 msgstr "未處理通知"
 
+msgid "Open Opportunity"
+msgstr "未結案商機"
+
 #: erpnext/manufacturing/doctype/master_production_schedule/master_production_schedule.json
 msgid "Open Orders"
 msgstr "未結訂單"
@@ -39791,6 +40018,9 @@ msgstr "按媒介統計的商機"
 msgid "Opportunities by Source"
 msgstr "按來源統計的商機"
 
+msgid "Opportunities via Campaigns"
+msgstr "行銷活動帶來的商機"
+
 #: erpnext/buying/doctype/request_for_quotation/request_for_quotation.js:385
 #: erpnext/buying/doctype/request_for_quotation/request_for_quotation.json
 #: erpnext/buying/doctype/supplier_quotation/supplier_quotation.json
@@ -39861,6 +40091,9 @@ msgstr "商機彙總(按銷售階段)"
 #: erpnext/crm/report/opportunity_summary_by_sales_stage/opportunity_summary_by_sales_stage.json
 msgid "Opportunity Summary by Sales Stage "
 msgstr "按銷售階段彙總商機"
+
+msgid "Opportunity Trends"
+msgstr "商機趨勢"
 
 #: erpnext/crm/doctype/opportunity/opportunity.json
 #: erpnext/crm/doctype/opportunity_type/opportunity_type.json
@@ -40241,9 +40474,20 @@ msgstr "Outgoing"
 msgid "Outgoing (SMTP) Settings"
 msgstr "發郵件設定"
 
+#: erpnext/accounts/workspace/invoicing/invoicing.json
+msgid "Outgoing Bills"
+msgstr "應收帳單"
+
+msgid "Outgoing Bills (Sales Invoice)"
+msgstr "應收帳單（銷售發票）"
+
 #: frappe/desk/doctype/system_health_report/system_health_report.json
 msgid "Outgoing Emails (Last 7 days)"
 msgstr "出站郵件（最近7天）"
+
+#: erpnext/accounts/workspace/invoicing/invoicing.json
+msgid "Outgoing Payment"
+msgstr "付款"
 
 #: erpnext/stock/doctype/serial_and_batch_entry/serial_and_batch_entry.json
 #: erpnext/stock/doctype/stock_ledger_entry/stock_ledger_entry.json
@@ -40426,6 +40670,9 @@ msgstr "概況"
 msgid "Owned"
 msgstr "資"
 
+msgid "P&L Statement Standard"
+msgstr "損益表標準格式"
+
 #: erpnext/regional/doctype/lower_deduction_certificate/lower_deduction_certificate.json
 msgid "PAN No"
 msgstr "永久帳戶號碼"
@@ -40572,6 +40819,9 @@ msgstr "銷售點發票合併日誌"
 msgid "POS Invoice Reference"
 msgstr "銷售點發票參考"
 
+msgid "POS Invoice Standard"
+msgstr "POS 發票標準格式"
+
 #: erpnext/accounts/doctype/pos_closing_entry/pos_closing_entry.py:117
 msgid "POS Invoice is already consolidated"
 msgstr "銷售點發票已合併"
@@ -40589,6 +40839,9 @@ msgstr "銷售點發票非使用者{}建立"
 #, python-brace-format
 msgid "POS Invoice should have the field {0} checked."
 msgstr "銷售點發票應勾選欄位{0}"
+
+msgid "POS Invoice with Item Image"
+msgstr "POS 發票（含物料圖片）"
 
 #: erpnext/accounts/doctype/pos_invoice_merge_log/pos_invoice_merge_log.json
 msgid "POS Invoices"
@@ -42054,6 +42307,9 @@ msgstr "付款計畫"
 #: erpnext/accounts/print_format/payment_receipt_voucher/payment_receipt_voucher.html:4
 msgid "Payment Receipt Note"
 msgstr "付款收據"
+
+msgid "Payment Receipt Voucher"
+msgstr "收款憑單"
 
 #: erpnext/selling/page/point_of_sale/pos_payment.js:359
 msgid "Payment Received"
@@ -45948,6 +46204,10 @@ msgstr "自動核銷收付款日誌"
 msgid "Process Payment Reconciliation Log Allocations"
 msgstr "收付款核銷日誌分派"
 
+#: erpnext/accounts/doctype/process_period_closing_voucher/process_period_closing_voucher.json
+msgid "Process Period Closing Voucher"
+msgstr "期末結轉處理"
+
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts.json
 msgid "Process Statement Of Accounts"
 msgstr "客戶對帳單批處理"
@@ -46701,6 +46961,9 @@ msgstr "採購金額"
 msgid "Purchase Analytics"
 msgstr "採購統計分析"
 
+msgid "Purchase Auditing Voucher"
+msgstr "採購稽核憑單"
+
 #: erpnext/accounts/report/asset_depreciation_ledger/asset_depreciation_ledger.py:211
 #: erpnext/assets/doctype/asset/asset.json
 #: erpnext/assets/report/fixed_asset_register/fixed_asset_register.py:492
@@ -46775,6 +47038,9 @@ msgstr "採購發票預付款"
 msgid "Purchase Invoice Item"
 msgstr "採購發票明細"
 
+msgid "Purchase Invoice Standard"
+msgstr "採購發票標準格式"
+
 #: erpnext/accounts/report/purchase_invoice_trends/purchase_invoice_trends.json
 #: erpnext/accounts/workspace/financial_reports/financial_reports.json
 #: erpnext/buying/workspace/buying/buying.json
@@ -46787,6 +47053,9 @@ msgstr "採購發票趨勢"
 #, python-brace-format
 msgid "Purchase Invoice cannot be made against an existing asset {0}"
 msgstr "採購發票不能基於現存固定資產 {0}"
+
+msgid "Purchase Invoice with Item Image"
+msgstr "採購發票（含物料圖片）"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:2033
 msgid "Purchase Invoices"
@@ -46894,6 +47163,9 @@ msgstr "需要採購訂單"
 msgid "Purchase Order Required for item {}"
 msgstr "物料{}需要採購訂單"
 
+msgid "Purchase Order Standard"
+msgstr "採購訂單標準格式"
+
 #: erpnext/buying/report/purchase_order_trends/purchase_order_trends.json
 #: erpnext/buying/workspace/buying/buying.json
 #: erpnext/workspace_sidebar/buying.json
@@ -46909,6 +47181,9 @@ msgstr "已為所有銷售訂單項建立採購訂單"
 msgid "Purchase Order number required for Item {0}"
 msgstr "請為物料{0}指定採購訂單號"
 
+msgid "Purchase Order with Item Image"
+msgstr "採購訂單（含物料圖片）"
+
 #: erpnext/manufacturing/report/material_requirements_planning_report/material_requirements_planning_report.py:1363
 #, python-brace-format
 msgid "Purchase Order {0} created"
@@ -46922,6 +47197,10 @@ msgstr "採購訂單{0}未提交"
 #: erpnext/buying/doctype/purchase_order/purchase_order.py:940
 msgid "Purchase Orders"
 msgstr "採購訂單"
+
+#: erpnext/buying/workspace/buying/buying.json
+msgid "Purchase Orders Count"
+msgstr "採購訂單數"
 
 #: erpnext/setup/doctype/email_digest/email_digest.json
 msgid "Purchase Orders Items Overdue"
@@ -47008,6 +47287,9 @@ msgstr "需要採購入庫"
 msgid "Purchase Receipt Required for item {}"
 msgstr "物料{}需要採購收貨單"
 
+msgid "Purchase Receipt Serial and Batch Bundle Print"
+msgstr "採購入庫單序號與批號明細列印"
+
 #: erpnext/buying/workspace/buying/buying.json
 #: erpnext/stock/report/purchase_receipt_trends/purchase_receipt_trends.json
 #: erpnext/stock/workspace/stock/stock.json
@@ -47090,6 +47372,9 @@ msgstr "採購憑證編號"
 #: erpnext/stock/report/landed_cost_report/landed_cost_report.py:39
 msgid "Purchase Voucher Type"
 msgstr "採購憑證類型"
+
+msgid "Purchase eInvoice"
+msgstr "採購電子發票"
 
 #: erpnext/utilities/activation.py:105
 msgid "Purchase orders help you plan and follow up on your purchases"
@@ -47552,6 +47837,10 @@ msgstr "品檢範本名稱"
 msgid "Quality Inspection(s)"
 msgstr "品檢單"
 
+#: erpnext/quality_management/workspace/quality/quality.json
+msgid "Quality Inspections"
+msgstr "品質檢驗"
+
 #: erpnext/setup/doctype/company/company.py:508
 msgid "Quality Management"
 msgstr "品質管理"
@@ -47959,6 +48248,9 @@ msgstr "報價失敗原因詳情"
 msgid "Quotation Number"
 msgstr "報價單號"
 
+msgid "Quotation Standard"
+msgstr "報價單標準格式"
+
 #: erpnext/selling/doctype/quotation/quotation.json
 msgid "Quotation To"
 msgstr "報價物件"
@@ -47968,6 +48260,9 @@ msgstr "報價物件"
 #: erpnext/workspace_sidebar/selling.json
 msgid "Quotation Trends"
 msgstr "報價趨勢"
+
+msgid "Quotation with Item Image"
+msgstr "報價單（含物料圖片）"
 
 #: erpnext/selling/doctype/sales_order/sales_order.py:487
 #, python-brace-format
@@ -50278,6 +50573,9 @@ msgstr "詢價物料"
 msgid "Request for Quotation Supplier"
 msgstr "詢價供應商"
 
+msgid "Request for Quotation with Item Image"
+msgstr "詢價單（含物料圖片）"
+
 #: erpnext/selling/doctype/sales_order/sales_order.js:1098
 msgid "Request for Raw Materials"
 msgstr "原物料物料需求"
@@ -51042,6 +51340,9 @@ msgstr "原物料退回"
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.json
 msgid "Return Issued"
 msgstr "被退貨"
+
+msgid "Return POS Invoice"
+msgstr "POS 退貨發票"
 
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.js:329
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.js:127
@@ -53211,6 +53512,9 @@ msgstr "銷售科目"
 msgid "Sales Analytics"
 msgstr "銷售統計分析"
 
+msgid "Sales Auditing Voucher"
+msgstr "銷售稽核憑單"
+
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
 msgid "Sales Contributions and Incentives"
 msgstr "銷售貢獻和激勵措施"
@@ -53302,6 +53606,12 @@ msgstr "銷售發票付款"
 msgid "Sales Invoice Reference"
 msgstr "銷售發票參考"
 
+msgid "Sales Invoice Return"
+msgstr "銷售退回發票"
+
+msgid "Sales Invoice Standard"
+msgstr "銷售發票標準格式"
+
 #: erpnext/accounts/doctype/sales_invoice_timesheet/sales_invoice_timesheet.json
 msgid "Sales Invoice Timesheet"
 msgstr "銷售發票工時表"
@@ -53342,6 +53652,9 @@ msgstr "銷售發票非由使用者{}建立"
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:469
 msgid "Sales Invoice mode is activated in POS. Please create Sales Invoice instead."
 msgstr "POS中已啟用銷售發票模式，請直接建立銷售發票。"
+
+msgid "Sales Invoice with Item Image"
+msgstr "銷售發票（含物料圖片）"
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.py:610
 #, python-brace-format
@@ -53474,6 +53787,9 @@ msgstr "銷售訂單號"
 msgid "Sales Order Schedule"
 msgstr "銷售訂單計畫"
 
+msgid "Sales Order Standard"
+msgstr "銷售訂單標準格式"
+
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json
 msgid "Sales Order Status"
 msgstr "銷售訂單狀態"
@@ -53488,6 +53804,9 @@ msgstr "銷售訂單趨勢"
 #, python-brace-format
 msgid "Sales Order required for Item {0}"
 msgstr "銷售訂單為物料{0}的必須項"
+
+msgid "Sales Order with Item Image"
+msgstr "銷售訂單（含物料圖片）"
 
 #: erpnext/selling/doctype/sales_order/sales_order.py:356
 #, python-brace-format
@@ -53510,6 +53829,9 @@ msgstr "銷售訂單{0}無效"
 #: erpnext/selling/workspace/selling/selling.json
 msgid "Sales Orders"
 msgstr "銷售訂單"
+
+msgid "Sales Orders Count"
+msgstr "銷售訂單數"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:346
 msgid "Sales Orders Required"
@@ -54058,6 +54380,9 @@ msgstr "後臺任務執行日誌"
 #: frappe/workspace_sidebar/system.json
 msgid "Scheduled Job Type"
 msgstr "已排程後臺任務"
+
+msgid "Scheduled Jobs"
+msgstr "排程作業"
 
 #: frappe/core/workspace/build/build.json
 msgid "Scheduled Jobs Logs"
@@ -57511,6 +57836,9 @@ msgstr ""
 "數字例如 2： <b>平均值 &gt; 3.5</b> (填充欄位的平均值)<br>\n"
 "基於值例如：  <b>reading_value in (\"A\", \"B\", \"C\")</b>"
 
+msgid "Simplified Tax Invoice"
+msgstr "簡易稅務發票"
+
 #: erpnext/telephony/doctype/incoming_call_settings/incoming_call_settings.json
 msgid "Simultaneous"
 msgstr "並行"
@@ -58827,6 +59155,10 @@ msgstr "可用數量"
 msgid "Stock Qty"
 msgstr "庫存數量"
 
+#: erpnext/stock/report/stock_qty_vs_batch_qty/stock_qty_vs_batch_qty.json
+msgid "Stock Qty vs Batch Qty"
+msgstr "庫存數量與批號數量對照"
+
 #: erpnext/stock/report/stock_qty_vs_serial_no_count/stock_qty_vs_serial_no_count.json
 msgid "Stock Qty vs Serial No Count"
 msgstr "庫存數量與序號數量對帳"
@@ -59110,6 +59442,10 @@ msgstr "庫存防呆驗證"
 #: erpnext/stock/report/stock_and_account_value_comparison/stock_and_account_value_comparison.py:165
 msgid "Stock Value"
 msgstr "庫存金額"
+
+#: erpnext/stock/workspace/stock/stock.json
+msgid "Stock Value by Item Group"
+msgstr "各物料群組庫存金額"
 
 #: erpnext/stock/report/stock_and_account_value_comparison/stock_and_account_value_comparison.json
 msgid "Stock and Account Value Comparison"
@@ -59420,6 +59756,10 @@ msgstr "外包收貨"
 msgid "Subcontracting Inward Order"
 msgstr "外包收貨訂單"
 
+#: erpnext/subcontracting/workspace/subcontracting/subcontracting.json
+msgid "Subcontracting Inward Order Count"
+msgstr "委外進料訂單數"
+
 #: erpnext/manufacturing/doctype/work_order/work_order.json
 #: erpnext/subcontracting/doctype/subcontracting_inward_order_item/subcontracting_inward_order_item.json
 msgid "Subcontracting Inward Order Item"
@@ -59469,6 +59809,14 @@ msgstr "委外訂單原物料明細"
 #, python-brace-format
 msgid "Subcontracting Order {0} created."
 msgstr "外協訂單{0}已建立"
+
+#: erpnext/subcontracting/workspace/subcontracting/subcontracting.json
+msgid "Subcontracting Outward Order"
+msgstr "委外發料訂單"
+
+#: erpnext/subcontracting/workspace/subcontracting/subcontracting.json
+msgid "Subcontracting Outward Order Count"
+msgstr "委外發料訂單數"
 
 #: erpnext/subcontracting/doctype/subcontracting_order/subcontracting_order.json
 msgid "Subcontracting Purchase Order"
@@ -61216,6 +61564,9 @@ msgstr "納稅登記號"
 msgid "Tax Id: {0}"
 msgstr "稅務編號：{0}"
 
+msgid "Tax Invoice"
+msgstr "稅務發票"
+
 #: erpnext/accounts/workspace/invoicing/invoicing.json
 msgid "Tax Masters"
 msgstr "稅"
@@ -61300,6 +61651,19 @@ msgstr "代扣稅款類別"
 #: erpnext/workspace_sidebar/taxes.json
 msgid "Tax Withholding Details"
 msgstr "代扣代繳明細"
+
+#: erpnext/accounts/doctype/journal_entry/journal_entry.json
+#: erpnext/accounts/doctype/payment_entry/payment_entry.json
+#: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json
+#: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
+#: erpnext/accounts/doctype/tax_withholding_entry/tax_withholding_entry.json
+#: erpnext/accounts/doctype/tax_withholding_group/tax_withholding_group.json
+#: erpnext/accounts/doctype/tax_withholding_rate/tax_withholding_rate.json
+#: erpnext/buying/doctype/supplier/supplier.json
+#: erpnext/selling/doctype/customer/customer.json
+#: erpnext/workspace_sidebar/taxes.json
+msgid "Tax Withholding Group"
+msgstr "扣繳稅額群組"
 
 #: erpnext/accounts/doctype/tax_withholding_rate/tax_withholding_rate.json
 msgid "Tax Withholding Rate"
@@ -61444,6 +61808,9 @@ msgstr "系統使用情況上報"
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:213
 msgid "Telephone Expenses"
 msgstr "電話費"
+
+msgid "Telephony"
+msgstr "電話整合"
 
 #: erpnext/telephony/doctype/telephony_call_type/telephony_call_type.json
 msgid "Telephony Call Type"
@@ -61670,6 +62037,12 @@ msgstr "分割槽域物料組業績達成分析"
 #: erpnext/setup/doctype/territory/territory.json
 msgid "Territory Targets"
 msgstr "區域目標"
+
+msgid "Territory Wise Opportunity Count"
+msgstr "各區域商機數"
+
+msgid "Territory Wise Sales"
+msgstr "各區域銷售額"
 
 #: erpnext/selling/report/territory_wise_sales/territory_wise_sales.json
 msgid "Territory-wise Sales"
@@ -62965,6 +63338,10 @@ msgstr "本方法僅適用於開發者模式"
 msgid "This module is scheduled for deprecation and will be completely removed in version 17, please use <a href=\"https://frappe.io/crm\">Frappe CRM</a> instead."
 msgstr "此模組計畫棄用，將在版本 17 中完全移除，請改用 <a href=\"https://frappe.io/crm\">Frappe CRM</a>。"
 
+#: erpnext/support/workspace/support/support.json
+msgid "This module is scheduled for deprecation and will be completely removed in version 17, please use <a href=\"https://frappe.io/helpdesk\">Frappe Helpdesk</a> instead."
+msgstr "本模組已排定淘汰，將於第 17 版完全移除，請改用 <a href=\"https://frappe.io/helpdesk\">Frappe Helpdesk</a>。"
+
 #: frappe/utils/goal.py:120
 msgid "This month"
 msgstr "這個月"
@@ -63389,6 +63766,9 @@ msgstr "時間表計費摘要"
 #: erpnext/projects/doctype/timesheet_detail/timesheet_detail.json
 msgid "Timesheet Detail"
 msgstr "工時表明細"
+
+msgid "Timesheet Working Hours"
+msgstr "工時表工作時數"
 
 #: erpnext/config/projects.py:55
 msgid "Timesheet for tasks."
@@ -64009,6 +64389,9 @@ msgstr "頂欄條目"
 msgid "Top Center"
 msgstr "頂部中間"
 
+msgid "Top Customers"
+msgstr "主要客戶"
+
 #: frappe/desk/doctype/system_health_report/system_health_report.json
 msgid "Top Errors"
 msgstr "高頻錯誤"
@@ -64023,6 +64406,9 @@ msgstr "頂部左側"
 #: frappe/public/js/print_format_builder/PrintFormatControls.vue:246
 msgid "Top Right"
 msgstr "頂部右側"
+
+msgid "Top Suppliers"
+msgstr "主要供應商"
 
 #: frappe/website/doctype/discussion_reply/discussion_reply.json
 msgid "Topic"
@@ -64134,6 +64520,9 @@ msgstr "總資產"
 #: erpnext/assets/doctype/asset/asset.json
 msgid "Total Asset Cost"
 msgstr "總資產成本"
+
+msgid "Total Assets"
+msgstr "資產總額"
 
 #: frappe/desk/doctype/system_health_report/system_health_report.json
 msgid "Total Background Workers"
@@ -64310,6 +64699,12 @@ msgstr "總收入"
 msgid "Total Income This Year"
 msgstr "本年收入"
 
+msgid "Total Incoming Bills"
+msgstr "應付帳單總額"
+
+msgid "Total Incoming Payment"
+msgstr "收款總額"
+
 #: erpnext/stock/doctype/stock_entry/stock_entry.json
 msgid "Total Incoming Value (Receipt)"
 msgstr "總收到金額 (入庫)"
@@ -64402,9 +64797,15 @@ msgstr "總其它費用"
 msgid "Total Outgoing"
 msgstr "總出庫"
 
+msgid "Total Outgoing Bills"
+msgstr "應收帳單總額"
+
 #: frappe/desk/doctype/system_health_report/system_health_report.json
 msgid "Total Outgoing Emails"
 msgstr "總髮送郵件數"
+
+msgid "Total Outgoing Payment"
+msgstr "付款總額"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.json
 msgid "Total Outgoing Value (Consumption)"
@@ -64532,6 +64933,9 @@ msgstr "使用者總數"
 msgid "Total Supplied Qty"
 msgstr "已供應總量"
 
+msgid "Total System Users"
+msgstr "系統使用者總數"
+
 #: erpnext/selling/report/sales_partner_target_variance_based_on_item_group/item_group_wise_sales_target_variance.py:130
 msgid "Total Target"
 msgstr "總目標"
@@ -64616,6 +65020,9 @@ msgstr "總存取量"
 #: erpnext/stock/workspace/stock/stock.json
 msgid "Total Warehouses"
 msgstr "倉庫總數"
+
+msgid "Total Website Users"
+msgstr "網站使用者總數"
 
 #: erpnext/accounts/doctype/pos_invoice_item/pos_invoice_item.json
 #: erpnext/accounts/doctype/purchase_invoice_item/purchase_invoice_item.json
@@ -65148,6 +65555,9 @@ msgstr "試算平衡表"
 #: erpnext/accounts/report/trial_balance_simple/trial_balance_simple.json
 msgid "Trial Balance (Simple)"
 msgstr "試算平衡簡表"
+
+msgid "Trial Balance Standard"
+msgstr "試算表標準格式"
 
 #: erpnext/accounts/report/trial_balance_for_party/trial_balance_for_party.json
 #: erpnext/accounts/workspace/financial_reports/financial_reports.json
@@ -66954,6 +67364,9 @@ msgstr "啟用負庫存時，若庫存為負將停用先進先出/移動平均�
 msgid "Using this console may allow attackers to impersonate you and steal your information. Do not enter or paste code that you do not understand."
 msgstr "使用此控制檯可能使攻擊者冒充您竊取資訊，請勿輸入或貼上未知程式碼"
 
+msgid "Utilities"
+msgstr "公用工具"
+
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:129
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:215
 msgid "Utility Expenses"
@@ -68024,6 +68437,10 @@ msgstr "在製品倉庫"
 msgid "WIP Warehouse"
 msgstr "車間倉"
 
+#: erpnext/manufacturing/workspace/manufacturing/manufacturing.json
+msgid "WIP Work Orders"
+msgstr "在製生產工單"
+
 #: erpnext/manufacturing/doctype/workstation/test_workstation.py:148
 #: erpnext/patches/v16_0/make_workstation_operating_components.py:50
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:320
@@ -68130,6 +68547,9 @@ msgstr "物料{0}需要指定倉庫"
 #: erpnext/stock/report/warehouse_wise_item_balance_age_and_value/warehouse_wise_item_balance_age_and_value.json
 msgid "Warehouse wise Item Balance Age and Value"
 msgstr "倉庫級物料庫齡和金額報表"
+
+msgid "Warehouse wise Stock Value"
+msgstr "各倉庫庫存金額"
 
 #: erpnext/stock/doctype/warehouse/warehouse.py:94
 #, python-brace-format
@@ -68390,6 +68810,10 @@ msgstr "Web表單欄位"
 msgid "Web Form List Column"
 msgstr "網頁表單列表欄位"
 
+#: frappe/website/doctype/web_form_request/web_form_request.json
+msgid "Web Form Request"
+msgstr "網頁表單請求"
+
 #: frappe/website/doctype/web_page/web_page.json
 #: frappe/workspace_sidebar/website.json
 msgid "Web Page"
@@ -68472,6 +68896,9 @@ msgstr "網路鉤子觸發條件"
 #: frappe/integrations/doctype/slack_webhook_url/slack_webhook_url.json
 msgid "Webhook URL"
 msgstr "Webhook URL"
+
+msgid "Webpage Views"
+msgstr "網頁瀏覽次數"
 
 #: frappe/core/doctype/module_def/module_def.json
 #: frappe/core/doctype/security_settings_contact/security_settings_contact.json

@@ -193,6 +193,15 @@ def main():
             out.add(msg.id, final, context=msg.context,
                     locations=msg.locations, flags=msg.flags)
 
+    # 人工層中不存在於任何 zh.po 的 msgid（例如僅出現在 Workspace 的字串），
+    # 上面的迴圈走不到，必須在此補上，否則會被靜默丟棄。
+    for (msgid, ctx), text in manual.items():
+        if (msgid, ctx) in seen:
+            continue
+        seen.add((msgid, ctx))
+        stats["manual"] += 1
+        out.add(msgid, text, context=ctx)
+
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with open(OUT, "wb") as f:
         write_po(f, out, width=None, sort_output=True)

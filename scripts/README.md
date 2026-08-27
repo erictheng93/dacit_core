@@ -42,6 +42,22 @@ Frappe/ERPNext 官方的 `zh_TW.po` 幾乎是空的（frappe 0.7%、erpnext 0.0%
     bench --site <site> compile-po-to-mo --app dacit_core --force
     bench --site <site> clear-cache
 
+## 掃描工具
+
+找出畫面上仍未翻譯的字串，不必逐頁瀏覽：
+
+    cd ~/frappe-bench/sites
+    ../env/bin/python ../apps/dacit_core/scripts/scan_untranslated_workspace.py
+    ../env/bin/python ../apps/dacit_core/scripts/scan_untranslated_meta.py
+
+前者掃 Workspace 的 Number Card / Chart / Shortcut / Link / 區塊標題；
+後者掃 DocType / Report / Module Def / Role / Print Format。
+輸出依模組分組，把結果貼進 `manual_zh_TW.po` 翻譯後重新產生即可。
+
+注意：Workspace 區塊標題的 msgid 是**含 HTML 的完整字串**
+（如 `<span class="h4"><b>Reports &amp; Masters</b></span>`），
+剝掉 HTML 後查表會得到偽陽性。
+
 ## 已知限制
 
 機器轉換，會計與製造業術語仍需人工校對。
