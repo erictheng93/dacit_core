@@ -3,7 +3,7 @@ app_title = "Dacit Core"
 app_publisher = "Dacit"
 app_description = "Dacit custom customisations for ERPNext v16"
 app_email = "service@dacit.net"
-app_license = "mit"
+app_license = "gpl-3.0"
 
 # Apps
 # ------------------

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dacit_core VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-08-27 08:17+0000\n"
+"POT-Creation-Date: 2026-08-27 08:31+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: zh_TW\n"
@@ -18,6 +18,22 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.18.0\n"
+
+#: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.py:1707
+#, python-brace-format
+msgid ""
+"\n"
+"\t\t\tThe Batch {0} of an item {1} has negative stock in the warehouse {2}{3}.\n"
+"\t\t\tPlease add a stock quantity of {4} to proceed with this entry.\n"
+"\t\t\tIf it is not possible to make an adjustment entry, please enable 'Allow Negative Stock for Batch' in the batch {0} or in the Stock Settings to proceed.\n"
+"\t\t\tHowever, enabling this setting may lead to negative stock in the system.\n"
+"\t\t\tSo please ensure the stock levels are adjusted as soon as possible to maintain the correct valuation rate."
+msgstr ""
+"\n"
+"\t\t\t物料 {1} 的批號 {0} 在倉庫 {2}{3} 中庫存為負。\n"
+"\t\t\t請先增加 {4} 的庫存數量才能繼續此筆分錄。\n"
+"\t\t\t若仍要繼續，請取消勾選「{5}」。\n"
+"\t\t"
 
 #: erpnext/selling/doctype/quotation/quotation.js:82
 msgid " Address"
@@ -542,6 +558,11 @@ msgstr "**失敗：{0} {1}：{2}"
 #: frappe/public/js/frappe/views/kanban/kanban_settings.js:121
 msgid "+ Add / Remove Fields"
 msgstr "新增/移除欄位"
+
+#: erpnext/stock/doctype/item/item_prices.html:128
+#: erpnext/stock/doctype/item/item_prices.html:136
+msgid "+ Add Price"
+msgstr "＋ 新增價格"
 
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts.html:112
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts_accounts_receivable.html:360
@@ -1495,6 +1516,26 @@ msgstr "<li>以下行{0}需要付款憑證：</li>"
 #, python-brace-format
 msgid "<li>{}</li>"
 msgstr "<li>{}</li>"
+
+#: frappe/email/doctype/notification/notification.json
+msgid ""
+"<p><strong>{{ __(\"Condition Examples\") }}:</strong></p>\n"
+"<pre><code class=\"language-python\">doc.status==\"Open\"<br>doc.due_date==nowdate()<br>doc.total &gt; 40000\n"
+"</code></pre>\n"
+msgstr ""
+"<p><strong>{{ __(\"Condition Examples\") }}:</strong></p>\n"
+"<pre><code class=\"language-python\">doc.status==\"Open\"<br>doc.due_date==nowdate()<br>doc.total &gt; 40000\n"
+"</code></pre>"
+
+#: frappe/integrations/doctype/webhook/webhook.json
+msgid ""
+"<p><strong>{{ __(\"Condition Examples\") }}:</strong></p>\n"
+"<pre>doc.status==\"Open\"<br>doc.due_date==nowdate()<br>doc.total &gt; 40000\n"
+"</pre>"
+msgstr ""
+"<p><strong>{{ __(\"Condition Examples\") }}:</strong></p>\n"
+"<pre>doc.status==\"Open\"<br>doc.due_date==nowdate()<br>doc.total &gt; 40000\n"
+"</pre>"
 
 #: erpnext/controllers/accounts_controller.py:2299
 msgid "<p>Cannot overbill for the following Items:</p>"
@@ -3820,6 +3861,10 @@ msgstr "新增序號/批號"
 msgid "Add Serial / Batch No (Rejected Qty)"
 msgstr "新增序號/批號(拒收數量)"
 
+#: frappe/public/js/frappe/ui/naming_series.js:26
+msgid "Add Series Prefix"
+msgstr "新增編號前綴"
+
 #: frappe/email/doctype/email_account/email_account.json
 #: frappe/public/js/frappe/views/communication.js:152
 msgid "Add Signature"
@@ -3963,6 +4008,10 @@ msgstr "新增您要拆分此交易的所有科目。"
 #: erpnext/accounts/doctype/repost_accounting_ledger/repost_accounting_ledger.py:92
 msgid "Add atleast one voucher to repost."
 msgstr "請至少新增一張優惠券才能重新發文。"
+
+#: frappe/public/js/frappe/form/controls/attachment_gallery.js:205
+msgid "Add attachment"
+msgstr "新增附件"
 
 #: frappe/public/js/form_builder/components/Section.vue:271
 #: frappe/public/js/print_format_builder/PrintFormatSection.vue:115
@@ -5791,6 +5840,10 @@ msgstr "允許的嵌入域名"
 msgid "Allowed primary roles are 'Customer' and 'Supplier'. Please select one of these roles only."
 msgstr "主角色僅限'客戶'與'供應商'，請選擇其中一種"
 
+#: frappe/public/js/frappe/ui/naming_series.js:86
+msgid "Allowed special characters are '/' and '-'"
+msgstr "允許的特殊字元為 '/' 與 '-'"
+
 #: erpnext/buying/doctype/supplier/supplier.json
 #: erpnext/selling/doctype/customer/customer.json
 msgid "Allowed to transact with"
@@ -5832,13 +5885,61 @@ msgstr "允許客戶端在查詢<code>/.well-known/oauth-protected-resource</cod
 msgid "Allows enabled Social Login Key Base URL to be shown as authorization server."
 msgstr "允許將已啟用的社交登入金鑰基礎URL顯示為授權伺服器。"
 
+#: frappe/core/page/permission_manager/permission_manager_help.html:52
+msgid "Allows printing or PDF download of documents."
+msgstr "允許列印單據或下載 PDF。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:77
+msgid "Allows sharing document access with other users."
+msgstr "允許與其他使用者分享單據存取權。"
+
 #: frappe/integrations/doctype/oauth_settings/oauth_settings.json
 msgid "Allows skipping authorization if a user has active tokens."
 msgstr "若使用者持有有效令牌，允許跳過授權流程。"
 
+#: frappe/core/page/permission_manager/permission_manager_help.html:62
+msgid "Allows the user to access reports related to the document."
+msgstr "允許使用者存取與該單據相關的報表。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:42
+msgid "Allows the user to create new documents."
+msgstr "允許使用者建立新單據。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:47
+msgid "Allows the user to delete documents."
+msgstr "允許使用者刪除單據。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:37
+msgid "Allows the user to edit existing records they have access to."
+msgstr "允許使用者編輯其有權存取的既有紀錄。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:57
+msgid "Allows the user to email from the document."
+msgstr "允許使用者由該單據寄送郵件。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:67
+msgid "Allows the user to export data from the Report view."
+msgstr "允許使用者由報表檢視匯出資料。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:27
+msgid "Allows the user to search and see records."
+msgstr "允許使用者搜尋並檢視紀錄。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:72
+msgid "Allows the user to use Data Import tool to create / update records."
+msgstr "允許使用者以資料匯入工具建立／更新紀錄。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:32
+msgid "Allows the user to view the document."
+msgstr "允許使用者檢視該單據。"
+
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "Allows to keep aside a specific quantity of inventory for a particular order."
 msgstr "允許為特定訂單保留特定數量的庫存"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:82
+msgid "Allows users to enable the mask property for any field of the respective doctype."
+msgstr "允許使用者為該單據類型的任一欄位啟用遮蔽屬性。"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
 msgid "Allows users to submit Purchase Orders with zero quantity. Useful when rates are fixed but the quantities are not. Eg. Rate Contracts."
@@ -6445,6 +6546,10 @@ msgstr "應用程式名稱"
 msgid "App Name (Client Name)"
 msgstr "應用名稱（客戶端名稱）"
 
+#: frappe/integrations/frappe_providers/cloud_marketplace.py:108
+msgid "App name is required."
+msgstr "App 名稱為必填。"
+
 #: frappe/modules/utils.py:343
 #, python-brace-format
 msgid "App not found for module: {0}"
@@ -6458,6 +6563,11 @@ msgstr "產生此通知的 App，用於區隔各 App 專屬面板。未設定時
 #, python-brace-format
 msgid "App {0} is not installed"
 msgstr "未安裝應用程式{0}"
+
+#: frappe/apps.py:95
+#, python-brace-format
+msgid "App {} is not installed"
+msgstr "App {} 尚未安裝"
 
 #: erpnext/setup/setup_wizard/data/industry_type.txt:6
 msgid "Apparel & Accessories"
@@ -7000,6 +7110,10 @@ msgstr "確定啟動後臺任務？"
 msgid "Are you sure you want to relink this communication to {0}?"
 msgstr "您確定要重新連結該通訊{0}？"
 
+#: frappe/core/doctype/communication/communication.js:166
+msgid "Are you sure you want to relink this communication?"
+msgstr "確定要重新連結這則通訊紀錄嗎？"
+
 #: frappe/core/doctype/rq_job/rq_job_list.js:10
 msgid "Are you sure you want to remove all failed jobs?"
 msgstr "確定刪除所有執行出錯的任務?"
@@ -7008,6 +7122,10 @@ msgstr "確定刪除所有執行出錯的任務?"
 #, python-brace-format
 msgid "Are you sure you want to remove the {0} filter?"
 msgstr "確定要移除 {0} 篩選條件嗎？"
+
+#: frappe/core/doctype/user_invitation/user_invitation.js:18
+msgid "Are you sure you want to resend the invitation?"
+msgstr "確定要重新寄送這封邀請嗎？"
 
 #: frappe/public/js/frappe/views/dashboard/dashboard_view.js:268
 msgid "Are you sure you want to reset all customizations?"
@@ -7998,6 +8116,10 @@ msgstr "附件"
 msgid "Attachment Gallery"
 msgstr "附件圖庫"
 
+#: frappe/core/doctype/doctype/doctype.py:1765 frappe/desk/form/load.py:217
+msgid "Attachment Gallery filters must target File."
+msgstr "附件圖庫的篩選條件必須指向 File 單據類型。"
+
 #: frappe/email/doctype/email_account/email_account.json
 #: frappe/email/doctype/email_domain/email_domain.json
 msgid "Attachment Limit (MB)"
@@ -8045,6 +8167,10 @@ msgstr "出勤和休假"
 #: erpnext/setup/doctype/employee/employee.json
 msgid "Attendance Device ID (Biometric/RF tag ID)"
 msgstr "考勤裝置(生物識別/RFID)"
+
+#: frappe/desk/doctype/event/event.py:261
+msgid "Attendee not found in this event."
+msgstr "找到"
 
 #: frappe/desk/doctype/event/event.json
 #: frappe/desk/doctype/event_participants/event_participants.json
@@ -9145,6 +9271,10 @@ msgstr "返回主頁（桌面）"
 msgid "Back to Home"
 msgstr "返回首頁"
 
+#: frappe/www/login.html:188 frappe/www/update-password.html:92
+msgid "Back to sign in"
+msgstr "返回登入"
+
 #: erpnext/stock/doctype/stock_ledger_entry/stock_ledger_entry.py:344
 msgid "Backdated Stock Entry"
 msgstr "倒填庫存交易"
@@ -9532,6 +9662,10 @@ msgstr "銀行名稱"
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:309
 msgid "Bank Overdraft Account"
 msgstr "銀行透支帳戶"
+
+#: erpnext/workspace_sidebar/banking.json
+msgid "Bank Reconciliation"
+msgstr "銀行調節"
 
 #: banking/src/components/features/BankReconciliation/BankReconciliationStatement.tsx:208
 #: banking/src/pages/BankReconciliation.tsx:117
@@ -10132,6 +10266,10 @@ msgstr "核銷前"
 msgid "Begin On (Days)"
 msgstr "幾天後開始"
 
+#: frappe/public/js/frappe/ui/awesomplete.js:8
+msgid "Begin typing for results."
+msgstr "開始輸入以顯示結果。"
+
 #: frappe/website/doctype/help_article/help_article.json
 msgid "Beginner"
 msgstr "初學者"
@@ -10483,8 +10621,16 @@ msgstr "鎖定模組"
 msgid "Block Supplier"
 msgstr "臨時凍結供應商"
 
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "Block a new Sales Invoice when the customer's overdue amount exceeds the Overdue Limit set on the customer."
+msgstr "當客戶逾期金額超過其設定的逾期上限時，禁止開立新的銷售發票。"
+
 msgid "Blocks all further accounting entries on this customer's account. Only users with the frozen-entries role can override."
 msgstr "凍結此客戶科目的所有後續會計分錄。僅具備凍結分錄權限的使用者可覆寫。"
+
+#: erpnext/selling/doctype/customer/customer.json
+msgid "Blocks all further accounting entries on this customer's account. Only users with the frozen-entries role can override.\n"
+msgstr "凍結此客戶科目的所有後續會計分錄。僅具備凍結分錄權限的使用者可覆寫。\n"
 
 #: erpnext/selling/doctype/customer/customer.json
 msgid "Blocks this customer from being used on any new transaction."
@@ -11181,6 +11327,10 @@ msgstr "抄送至"
 msgid "CMD"
 msgstr "CMD"
 
+#: erpnext/workspace_sidebar/accounts_setup.json
+msgid "COA Importer"
+msgstr "會計科目表匯入工具"
+
 #: erpnext/stock/doctype/item_barcode/item_barcode.json
 msgid "CODE-39"
 msgstr "CODE-39條碼"
@@ -11831,6 +11981,11 @@ msgstr "無法將文件狀態從0（草稿）更改為2（已取消）"
 msgid "Cannot change docstatus from 1 (Submitted) to 0 (Draft)"
 msgstr "無法將文件狀態從1（已提交）更改為0（草稿）"
 
+#: frappe/database/mariadb/schema.py:189
+#, python-brace-format
+msgid "Cannot change field type in {0}: some existing values cannot be converted to the new type"
+msgstr "無法變更 {0} 的欄位型態：部分既有值無法轉換為新型態"
+
 #: frappe/public/js/workflow_builder/utils.js:170
 #, python-brace-format
 msgid "Cannot change state of Cancelled Document <b>({0} State)</b>"
@@ -11849,6 +12004,10 @@ msgstr "定製表單不支援修改自增編號"
 #, python-brace-format
 msgid "Cannot complete task {0} as its dependant task {1} are not completed / cancelled."
 msgstr "依賴任務{1}未完成/取消，無法完成任務{0}"
+
+#: frappe/desk/doctype/global_search_settings/global_search_settings.py:176
+msgid "Cannot configure Core DocTypes for Global Search."
+msgstr "核心單據類型無法設定全域搜尋。"
 
 #: erpnext/accounts/doctype/cost_center/cost_center.py:61
 msgid "Cannot convert Cost Center to ledger as it has child nodes"
@@ -12079,6 +12238,11 @@ msgstr "未找到匹配此條碼的物料或倉庫"
 msgid "Cannot find Item with this Barcode"
 msgstr "找不到該條碼對應的物料"
 
+#: erpnext/controllers/accounts_controller.py:3810
+#, python-brace-format
+msgid "Cannot find a default warehouse for item {0}. Please select one in the Update Items dialog, or set a default in the Item Master or in Stock Settings."
+msgstr "找不到物料 {0} 的預設倉庫。請於「更新物料」對話框中選擇，或在物料主檔或庫存設定中設定預設值。"
+
 #: frappe/core/doctype/file/file.py:343
 #, python-brace-format
 msgid "Cannot find file {} on disk"
@@ -12147,6 +12311,10 @@ msgstr "無法將數量減至低於已訂購或已採購數量"
 #: erpnext/public/js/controllers/accounts.js:117
 msgid "Cannot refer row number greater than or equal to current row number for this Charge type"
 msgstr "此收取類型不能引用大於或等於本行的資料。"
+
+#: frappe/utils/xlsxutils.py:151
+msgid "Cannot register an empty XLSX style"
+msgstr "無法註冊空白的 XLSX 樣式"
 
 #: frappe/public/js/frappe/views/reports/report_view.js:1028
 msgid "Cannot remove ID field"
@@ -13111,6 +13279,10 @@ msgstr "選擇圖示"
 msgid "Choose authentication method to be used by all users"
 msgstr "選擇所有使用者使用的身份驗證方法"
 
+#: frappe/desk/doctype/notification_settings/notification_settings.js:45
+msgid "Choose which notification types are emailed to you. Unchecked types still show as in-app notifications."
+msgstr "選擇哪些通知類型要以郵件寄送給您。未勾選的類型仍會以應用程式內通知顯示。"
+
 #: erpnext/projects/doctype/task/task.py:263
 msgid "Circular Reference Error"
 msgstr "迴圈引用錯誤"
@@ -13182,6 +13354,10 @@ msgstr "清除過濾條件"
 msgid "Clear Last Scanned Warehouse"
 msgstr "清除最後掃描的倉庫"
 
+#: frappe/public/js/frappe/form/controls/link.js:18
+msgid "Clear Link"
+msgstr "清除連結"
+
 #: frappe/core/doctype/logs_to_clear/logs_to_clear.json
 msgid "Clear Logs After (days)"
 msgstr "日誌保留天數"
@@ -13197,6 +13373,14 @@ msgstr "清除表格"
 #: frappe/core/doctype/user_permission/user_permission_list.js:144
 msgid "Clear User Permissions"
 msgstr "清除使用者權限限制"
+
+#: frappe/public/js/frappe/list/base_list.js:1407
+msgid "Clear all filters"
+msgstr "清除所有篩選"
+
+#: frappe/public/js/frappe/ui/keyboard.js:281
+msgid "Clear cache and reload"
+msgstr "清除快取並重新載入"
 
 #: frappe/public/js/frappe/views/communication.js:490
 msgid "Clear the email message and add the template"
@@ -13254,6 +13438,10 @@ msgstr "清除結束日期，因為釋出的頁面不能在過去。"
 #: frappe/public/js/frappe/views/dashboard/dashboard_view.js:195
 msgid "Click On Customize to add your first widget"
 msgstr "點選自定義新增第一個小部件"
+
+#: frappe/templates/emails/user_invitation.html:5
+msgid "Click below to accept your invitation and get started."
+msgstr "請點擊下方接受邀請並開始使用。"
 
 #: frappe/website/doctype/web_form/templates/web_form.html:165
 msgid "Click here"
@@ -13316,6 +13504,15 @@ msgstr "單擊{0}以生成重新整理令牌。"
 #: frappe/website/doctype/web_form/web_form.js:248
 msgid "Click table to edit"
 msgstr "點選表格進行編輯"
+
+#: frappe/templates/emails/new_user.html:10
+msgid "Click the button below to complete your registration and set a new password."
+msgstr "請點擊下方按鈕完成註冊並設定新密碼。"
+
+#: frappe/templates/emails/login_with_email_link.html:2
+#, python-brace-format
+msgid "Click the button below to sign in to your account. This link will expire in {0} minutes."
+msgstr "請點擊下方按鈕登入您的帳號。此連結將於 {0} 分鐘後失效。"
 
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.json
 msgid "Click this button if you encounter a negative stock error for a serial or batch item. The system will fetch the available serials or batches automatically."
@@ -13582,6 +13779,11 @@ msgstr "截至 {0} 的銀行對帳單期末餘額"
 #: banking/src/components/features/BankReconciliation/BankBalance.tsx:232
 msgid "Closing balance set."
 msgstr "已設定期末餘額。"
+
+#: frappe/desk/page/desktop/desktop.html:29
+#: frappe/desk/page/desktop/desktop.html:30
+msgid "Cloud settings"
+msgstr "雲端設定"
 
 #: frappe/templates/discussions/comment_box.html:25
 #: frappe/templates/discussions/reply_section.html:53
@@ -14281,6 +14483,10 @@ msgstr "公司"
 msgid "Company Abbreviation"
 msgstr "公司簡稱"
 
+#: frappe/public/js/frappe/ui/naming_series.js:108
+msgid "Company Abbreviation (requires ERPNext to be installed)"
+msgstr "公司簡稱（需安裝 ERPNext）"
+
 #: erpnext/public/js/setup_wizard.js:269
 msgid "Company Abbreviation cannot have more than 5 characters"
 msgstr "公司簡稱不能超過5個字元"
@@ -14556,6 +14762,10 @@ msgctxt "Finish the setup wizard"
 msgid "Complete Setup"
 msgstr "完成設定"
 
+#: frappe/templates/emails/new_user.html:1
+msgid "Complete your registration"
+msgstr "完成註冊"
+
 #: frappe/automation/doctype/auto_repeat/auto_repeat.json
 #: frappe/core/doctype/doctype/boilerplate/controller_list.html:31
 #: frappe/core/doctype/prepared_report/prepared_report.json
@@ -14822,6 +15032,14 @@ msgstr "設定傳票的比對篩選條件"
 #: banking/src/components/features/Settings/Rules/RuleList.tsx:202
 msgid "Configure rules to save time when reconciling transactions."
 msgstr "設定規則以在對帳交易時節省時間。"
+
+#: frappe/desk/doctype/global_search_settings/global_search_settings.js:12
+msgid "Configure search fields"
+msgstr "設定搜尋欄位"
+
+#: frappe/public/js/frappe/ui/toolbar/search.js:62
+msgid "Configure search settings"
+msgstr "設定搜尋選項"
 
 #: banking/src/components/features/Settings/Preferences.tsx:44
 msgid "Configure settings for the banking module"
@@ -15980,6 +16198,11 @@ msgstr "無法解析欄位：{0}"
 msgid "Could not re-extract the table."
 msgstr "無法重新擷取表格。"
 
+#: frappe/integrations/frappe_providers/cloud_settings.py:62
+#, python-brace-format
+msgid "Could not reach your server: {0}"
+msgstr "無法連線至您的伺服器：{0}"
+
 #: erpnext/accounts/report/dimension_wise_accounts_balance_report/dimension_wise_accounts_balance_report.py:125
 #: erpnext/accounts/report/financial_statements.py:242
 #, python-brace-format
@@ -16015,6 +16238,11 @@ msgstr "無法啟動："
 #: banking/src/components/features/BankStatementImporter/PDF/PDFTableEditor.tsx:158
 msgid "Could not update the header row."
 msgstr "無法更新標題列。"
+
+#: frappe/desk/page/desktop/desktop.js:467
+#: frappe/desk/page/desktop/desktop.js:477
+msgid "Couldn't open Cloud settings. Please try again."
+msgstr "無法開啟雲端設定，請重試。"
 
 #: frappe/public/js/frappe/web_form/web_form.js:384
 msgid "Couldn't save, please check the data you have entered"
@@ -16138,6 +16366,10 @@ msgstr "建立"
 #: frappe/core/doctype/doctype/doctype_list.js:103
 msgid "Create & Continue"
 msgstr "建立並繼續"
+
+#: frappe/templates/includes/login/login.js:152 frappe/templates/signup.html:18
+msgid "Create Account"
+msgstr "建立帳號"
 
 #: frappe/public/js/frappe/ui/address_autocomplete/autocomplete_dialog.js:49
 msgid "Create Address"
@@ -16560,6 +16792,9 @@ msgstr "在提交「期間結算憑證」之前，請為整個公司建立「庫
 #: banking/src/components/features/BankReconciliation/MatchAndReconcile.tsx:683
 msgid "Create a journal entry for expenses, income or split transactions"
 msgstr "為費用、收入或拆分交易建立日記帳分錄"
+
+msgid "Create a new document"
+msgstr "建立新單據"
 
 #: banking/src/components/features/BankReconciliation/MatchAndReconcile.tsx:689
 msgid "Create a new entry based on the rule"
@@ -17149,6 +17384,10 @@ msgstr "貨幣和價格表"
 msgid "Currency can not be changed after making entries using some other currency"
 msgstr "貨幣不能使用其他貨幣進行輸入後更改"
 
+#: erpnext/accounts/doctype/financial_report_template/financial_report_engine.py:258
+msgid "Currency filters are currently unsupported in Custom Financial Report."
+msgstr "自訂財務報表目前不支援幣別篩選。"
+
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:1625
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:1693
 #: erpnext/accounts/utils.py:2527
@@ -17267,6 +17506,10 @@ msgstr "當前序號/批號"
 #: erpnext/stock/doctype/stock_reconciliation_item/stock_reconciliation_item.json
 msgid "Current Serial No"
 msgstr "當前序號"
+
+#: frappe/public/js/frappe/ui/naming_series.js:248
+msgid "Current Series"
+msgstr "目前編號"
 
 #: erpnext/accounts/doctype/share_balance/share_balance.json
 msgid "Current State"
@@ -18494,6 +18737,10 @@ msgstr "星期幾"
 msgid "Day of Week"
 msgstr "星期幾"
 
+#: frappe/public/js/frappe/ui/naming_series.js:101
+msgid "Day of month"
+msgstr "日"
+
 #: erpnext/projects/doctype/project/project.json
 msgid "Day to Send"
 msgstr "傳送日"
@@ -18780,6 +19027,10 @@ msgstr "扣抵來源"
 #: erpnext/regional/doctype/lower_deduction_certificate/lower_deduction_certificate.json
 msgid "Deductee Details"
 msgstr "扣除方明細"
+
+#: erpnext/workspace_sidebar/taxes.json
+msgid "Deduction Certificate"
+msgstr "扣繳憑單"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.json
 msgid "Deductions or Loss"
@@ -19501,6 +19752,11 @@ msgstr "刪除示範資料"
 msgid "Delete Dimension"
 msgstr "刪除輔助核算"
 
+#: frappe/public/js/frappe/legacy_gravatar_cleanup.js:13
+#: frappe/public/js/frappe/legacy_gravatar_cleanup.js:39
+msgid "Delete Gravatar URLs"
+msgstr "刪除 Gravatar 網址"
+
 #: frappe/public/js/frappe/views/kanban/kanban_view.js:117
 msgid "Delete Kanban Board"
 msgstr "刪除看板"
@@ -19513,6 +19769,10 @@ msgstr "刪除銷售線索與地址"
 msgid "Delete Permanently"
 msgstr "永久刪除"
 
+#: frappe/public/js/frappe/form/controls/text_editor.js:177
+msgid "Delete Row"
+msgstr "刪除列"
+
 #: frappe/public/js/form_builder/components/Section.vue:125
 msgctxt "Title of confirmation dialog"
 msgid "Delete Section"
@@ -19522,6 +19782,10 @@ msgstr "刪除節段"
 msgctxt "Title of confirmation dialog"
 msgid "Delete Tab"
 msgstr "刪除頁籤"
+
+#: frappe/public/js/frappe/form/controls/text_editor.js:179
+msgid "Delete Table"
+msgstr "刪除表格"
 
 #: erpnext/setup/doctype/company/company.js:179
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.json
@@ -20395,6 +20659,10 @@ msgstr "沒有新增"
 #: frappe/core/page/permission_manager/permission_manager.js:440
 msgid "Did not remove"
 msgstr "沒有刪除"
+
+#: frappe/www/login.html:219
+msgid "Didn't receive the link?"
+msgstr "沒有收到連結？"
 
 #: erpnext/setup/doctype/vehicle/vehicle.json
 msgid "Diesel"
@@ -21523,6 +21791,10 @@ msgstr "文件連結第 #{0} 行：內部連結必須指定表欄位名"
 msgid "Document Name"
 msgstr "單據編號"
 
+#: frappe/desk/doctype/global_search_settings/global_search_settings.py:134
+msgid "Document Name (ID)"
+msgstr "單據名稱（ID）"
+
 #: frappe/client.py:437
 msgid "Document Name must not be empty"
 msgstr "單據編號不能為空"
@@ -21650,6 +21922,11 @@ msgstr "憑證類型不可匯入"
 msgid "Document Type is not submittable"
 msgstr "單據類型不可提交"
 
+#: frappe/desk/doctype/global_search_settings/global_search_settings.py:126
+#: frappe/desk/doctype/global_search_settings/global_search_settings.py:174
+msgid "Document Type is required"
+msgstr "單據類型為必填"
+
 #: frappe/automation/doctype/milestone_tracker/milestone_tracker.json
 msgid "Document Type to Track"
 msgstr "要跟蹤的單據類型"
@@ -21774,6 +22051,10 @@ msgstr "域名"
 #: frappe/core/doctype/domain_settings/domain_settings.json
 msgid "Domain Settings"
 msgstr "行業設定"
+
+#: frappe/integrations/frappe_providers/cloud_settings.py:406
+msgid "Domain is required."
+msgstr "網域為必填。"
 
 #: frappe/core/doctype/domain_settings/domain_settings.json
 msgid "Domains HTML"
@@ -22593,6 +22874,10 @@ msgstr "編輯快速列表"
 msgid "Edit Receipt"
 msgstr "編輯收據"
 
+#: frappe/printing/page/print_format_builder/print_format_builder.js:414
+msgid "Edit Section"
+msgstr "編輯區段"
+
 #: frappe/public/js/frappe/widgets/widget_dialog.js:40
 msgid "Edit Shortcut"
 msgstr "編輯快捷方式"
@@ -22649,6 +22934,11 @@ msgstr "使用工作流程設計器視覺化編輯工作流程"
 #, python-brace-format
 msgid "Edit {0}"
 msgstr "編輯{0}"
+
+#: frappe/public/js/frappe/form/grid.js:256
+#, python-brace-format
+msgid "Edit {0} rows"
+msgstr "編輯 {0} 列"
 
 #: frappe/core/doctype/doctype/doctype.json
 #: frappe/core/doctype/doctype/doctype_list.js:58
@@ -23019,6 +23309,11 @@ msgstr "電子信箱已驗證"
 msgid "Email couldn't be sent."
 msgstr "無法寄送電子郵件。"
 
+#: frappe/desk/doctype/notification_type/notification_type.js:16
+#, python-brace-format
+msgid "Email everyone for <b>{0}</b> notifications? This adds it to every user's email preferences. Users can still opt out individually afterwards."
+msgstr "要為所有人啟用 <b>{0}</b> 通知的郵件嗎？此操作會將其加入每位使用者的郵件偏好設定，使用者之後仍可個別取消。"
+
 #: frappe/core/doctype/communication/communication.js:345
 msgid "Email has been marked as spam"
 msgstr "電子郵件已被標記為垃圾郵件"
@@ -23038,6 +23333,10 @@ msgstr "建立使用者需要電子郵件"
 #: erpnext/setup/doctype/employee/employee.js:72
 msgid "Email is required to create a user."
 msgstr "建立使用者需要電子郵件。"
+
+#: frappe/templates/includes/login/login.js:24
+msgid "Email is required."
+msgstr "電子信箱為必填。"
 
 #: frappe/desk/doctype/notification_settings/notification_settings.json
 msgid "Email me for these notification types"
@@ -23386,6 +23685,10 @@ msgstr "啟用動態客戶端註冊"
 msgid "Enable Email Notifications"
 msgstr "啟用郵件通知"
 
+#: frappe/desk/doctype/notification_type/notification_type.js:13
+msgid "Enable Email Notifications for All Users"
+msgstr "為所有使用者啟用郵件通知"
+
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.json
 msgid "Enable European Access"
 msgstr "啟用歐洲存取"
@@ -23620,6 +23923,10 @@ msgstr "啟用往來物件名稱／說明模糊比對"
 msgid "Enable stock reservation"
 msgstr "啟用庫存預留"
 
+#: frappe/desk/doctype/notification_type/notification_type.py:92
+msgid "Enable the notification type before emailing it to users."
+msgstr "請先啟用該通知類型，才能以郵件寄送給使用者。"
+
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.json
 msgid "Enable this checkbox even if you want to set the zero priority"
 msgstr "勾選表示即使優先順序為0也啟用優先順序規則"
@@ -23690,6 +23997,11 @@ msgstr "從列表介面可切換到日曆和甘特圖"
 #: frappe/email/doctype/email_account/email_account.js:295
 msgid "Enabling auto reply on an incoming email account will send automated replies to all the synchronized emails. Do you wish to continue?"
 msgstr "啟用自動回覆將會對所有同步過來的郵件生效，確認繼續？"
+
+#: frappe/desk/doctype/notification_type/notification_type.py:103
+#, python-brace-format
+msgid "Enabling email for {0} across all users in the background."
+msgstr "正在背景為所有使用者啟用 {0} 的郵件通知。"
 
 #: erpnext/projects/doctype/projects_settings/projects_settings.json
 msgid "Enabling the check box will fetch timesheet on select of a Project in Sales Invoice"
@@ -24261,6 +24573,10 @@ msgstr "解析巢狀過濾條件時出錯：{0}。{1}"
 msgid "Error uploading attachments"
 msgstr "上傳附件時發生錯誤"
 
+#: frappe/desk/search.py:285
+msgid "Error validating \"Ignore User Permissions\""
+msgstr "權限"
+
 #: frappe/email/doctype/email_account/email_account.py:769
 #, python-brace-format
 msgid "Error while connecting to email account {0}"
@@ -24468,6 +24784,10 @@ msgstr "如設定為24:00,則會24:00後自動將使用者登出"
 msgid "Example: {{ subject }}"
 msgstr "示例：{{subject}}"
 
+#: frappe/public/js/frappe/ui/naming_series.js:112
+msgid "Examples:"
+msgstr "範例："
+
 #: frappe/core/doctype/data_export/data_export.json
 msgid "Excel"
 msgstr "Excel"
@@ -24672,6 +24992,14 @@ msgstr "現有公司 "
 #: erpnext/setup/setup_wizard/data/marketing_source.txt:1
 msgid "Existing Customer"
 msgstr "存量客戶"
+
+#: frappe/public/js/frappe/legacy_gravatar_cleanup.js:28
+msgid "Existing Gravatar URLs may still be stored on User and Contact records. Do you want to delete these URLs now?"
+msgstr "使用者與聯絡人紀錄中可能仍存有既有的 Gravatar 網址。要現在刪除這些網址嗎？"
+
+#: frappe/public/js/frappe/legacy_gravatar_cleanup.js:25
+msgid "Existing Gravatar URLs may still be stored on User, Contact, and Lead records. Do you want to delete these URLs now?"
+msgstr "使用者、聯絡人與潛在客戶紀錄中可能仍存有既有的 Gravatar 網址。要現在刪除這些網址嗎？"
 
 #: frappe/core/doctype/role_replication/role_replication.json
 msgid "Existing Role"
@@ -25181,6 +25509,10 @@ msgstr "先進先出佇列(數量，單價)"
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:121
 msgid "FIFO/LIFO Queue"
 msgstr "先進先出/後進先出佇列"
+
+#: erpnext/workspace_sidebar/accounts_setup.json
+msgid "FX Revaluation"
+msgstr "外幣重評價"
 
 #: frappe/integrations/doctype/social_login_key/social_login_key.json
 msgid "Facebook"
@@ -26112,6 +26444,10 @@ msgstr "銷售訂單篩選條件"
 msgid "Filters missing"
 msgstr "缺少篩選條件"
 
+#: frappe/desk/form/load.py:215
+msgid "Filters must be four-value rows with string doctypes, fields, and operators."
+msgstr "篩選條件必須是四個值一組，且單據類型、欄位與運算子皆須為字串。"
+
 #: frappe/public/js/frappe/views/kanban/kanban_view.js:234
 msgid "Filters saved"
 msgstr "已儲存過濾條件"
@@ -26467,6 +26803,10 @@ msgstr "問題首次回應時間"
 msgid "First Response Time for Opportunity"
 msgstr "商機首次回應時間"
 
+#: frappe/core/doctype/error_log/error_log.js:63
+msgid "First Seen"
+msgstr "首次出現"
+
 #: frappe/core/doctype/success_action/success_action.json
 msgid "First Success Message"
 msgstr "首次成功訊息"
@@ -26511,6 +26851,10 @@ msgstr "財政制度是強制性的，請在公司{0}設定財政制度"
 #: erpnext/workspace_sidebar/accounts_setup.json
 msgid "Fiscal Year"
 msgstr "財年"
+
+#: frappe/public/js/frappe/ui/naming_series.js:107
+msgid "Fiscal Year (requires ERPNext to be installed)"
+msgstr "會計年度（需安裝 ERPNext）"
 
 #: erpnext/accounts/doctype/fiscal_year_company/fiscal_year_company.json
 msgid "Fiscal Year Company"
@@ -27223,6 +27567,10 @@ msgstr "外貿資訊"
 msgid "Forgot Password?"
 msgstr "忘了密碼？"
 
+#: frappe/www/login.html:48
+msgid "Forgot password?"
+msgstr "忘記密碼？"
+
 #: frappe/core/doctype/doctype/doctype.json
 #: frappe/custom/doctype/client_script/client_script.json
 #: frappe/custom/doctype/customize_form/customize_form.json
@@ -27284,6 +27632,10 @@ msgstr "公式或科目篩選"
 msgid "Fortnightly"
 msgstr "雙週"
 
+#: frappe/public/js/frappe/ui/toolbar/about.js:26
+msgid "Forum"
+msgstr "論壇"
+
 #: erpnext/templates/pages/help.html:35
 msgid "Forum Activity"
 msgstr "論壇活動"
@@ -27337,6 +27689,10 @@ msgstr "Frappe CRM 允許的使用者"
 msgid "Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext."
 msgstr "ERPNext 上未啟用 Frappe CRM 資料同步。請聯絡 ERPNext 的系統管理員。"
 
+#: frappe/public/js/frappe/ui/toolbar/about.js:35
+msgid "Frappe Framework Version"
+msgstr "Frappe Framework 版本"
+
 #: frappe/public/js/frappe/ui/theme_switcher.js:59
 msgid "Frappe Light"
 msgstr "Frappe Light主題"
@@ -27360,6 +27716,10 @@ msgstr "Frappe School"
 #: frappe/hooks.py frappe/public/js/frappe/ui/toolbar/about.js:46
 msgid "Frappe Support"
 msgstr "Frappe支援"
+
+#: frappe/public/js/frappe/legacy_gravatar_cleanup.js:18
+msgid "Frappe no longer uses Gravatar because it can disclose hashed email addresses to a third-party service. To fully stop this behavior, existing Gravatar image URLs must be deleted."
+msgstr "Frappe 已不再使用 Gravatar，因為它可能將雜湊後的電子信箱洩漏給第三方服務。若要完全停止此行為，既有的 Gravatar 網址必須一併刪除。"
 
 #: frappe/website/doctype/web_page/web_page.js:97
 msgid "Frappe page builder using components"
@@ -27803,6 +28163,10 @@ msgstr "全寬"
 #: erpnext/accounts/doctype/journal_entry_account/journal_entry_account.json
 msgid "Full and Final Statement"
 msgstr "離職結算"
+
+#: frappe/templates/includes/login/login.js:53
+msgid "Full name is required."
+msgstr "姓名為必填。"
 
 #: erpnext/selling/doctype/sales_order/sales_order.json
 msgid "Fully Billed"
@@ -28496,6 +28860,11 @@ msgstr "返回"
 msgid "Go to <a href='/banking/statement-importer' target='_blank' style='text-decoration: underline;'>Bank Statement Importer</a> in the Banking module to use this importer."
 msgstr "請前往「銀行」模組中的 <a href='/banking/statement-importer' target='_blank' style='text-decoration: underline;'>銀行對帳單匯入工具</a> 使用此匯入工具。"
 
+#: frappe/website/doctype/web_form/web_form.js:394
+#: frappe/website/doctype/web_form/web_form.js:398
+msgid "Go to Access Control section"
+msgstr "前往存取控制區段"
+
 #: banking/src/pages/BankReconciliation.tsx:96
 msgid "Go to Desktop"
 msgstr "前往桌面"
@@ -28567,6 +28936,10 @@ msgstr "目標和程式"
 #: erpnext/quality_management/doctype/quality_procedure/quality_procedure.json
 msgid "Goals"
 msgstr "績效指標"
+
+#: frappe/www/update-password.html:288
+msgid "Good"
+msgstr "良好"
 
 #: erpnext/stock/doctype/shipment/shipment.json
 msgid "Goods"
@@ -28652,6 +29025,10 @@ msgstr "Google日曆ID"
 #: frappe/integrations/doctype/google_calendar/google_calendar.py:181
 msgid "Google Calendar has been configured."
 msgstr "谷歌日曆已配置"
+
+#: frappe/workspace_sidebar/integrations.json
+msgid "Google Calender"
+msgstr "Google 日曆"
 
 #: frappe/contacts/doctype/contact/contact.json
 #: frappe/integrations/doctype/google_contacts/google_contacts.json
@@ -28839,10 +29216,22 @@ msgstr "授權類型"
 msgid "Graph"
 msgstr "圖表"
 
+#: frappe/public/js/frappe/legacy_gravatar_cleanup.js:54
+msgid "Gravatar URL deletion has been queued."
+msgstr "Gravatar 網址刪除作業已排入佇列。"
+
+#: frappe/public/js/frappe/legacy_gravatar_cleanup.js:59
+msgid "Gravatar URLs will not be deleted."
+msgstr "不會刪除 Gravatar 網址。"
+
 #: frappe/core/doctype/doctype_state/doctype_state.json
 #: frappe/desk/doctype/kanban_board_column/kanban_board_column.json
 msgid "Gray"
 msgstr "灰色(美式)"
+
+#: frappe/www/update-password.html:289
+msgid "Great!"
+msgstr "很好！"
 
 #: frappe/public/js/frappe/ui/filters/filter.js:23
 msgid "Greater Than"
@@ -29057,6 +29446,11 @@ msgstr "增長檢視"
 
 msgid "Guest"
 msgstr "訪客"
+
+#: frappe/handler.py:141
+#, python-brace-format
+msgid "Guests are not allowed to upload files for {0} Doctype"
+msgstr "訪客不得為 {0} 單據類型上傳檔案"
 
 #: frappe/core/doctype/security_settings/security_settings.json
 msgid "Guidelines and policies on vulnerability reporting. Defaults to `https://frappe.io/security`"
@@ -29384,6 +29778,30 @@ msgstr "請求頭必須為字典類型"
 #: frappe/website/doctype/website_slideshow_item/website_slideshow_item.json
 msgid "Heading"
 msgstr "標題"
+
+#: frappe/public/js/frappe/form/controls/text_editor.js:164
+msgid "Heading 1"
+msgstr "標題 1"
+
+#: frappe/public/js/frappe/form/controls/text_editor.js:165
+msgid "Heading 2"
+msgstr "標題 2"
+
+#: frappe/public/js/frappe/form/controls/text_editor.js:166
+msgid "Heading 3"
+msgstr "標題 3"
+
+#: frappe/public/js/frappe/form/controls/text_editor.js:167
+msgid "Heading 4"
+msgstr "標題 4"
+
+#: frappe/public/js/frappe/form/controls/text_editor.js:168
+msgid "Heading 5"
+msgstr "標題 5"
+
+#: frappe/public/js/frappe/form/controls/text_editor.js:169
+msgid "Heading 6"
+msgstr "標題 6"
 
 #: frappe/email/doctype/notification/notification.json
 msgid "Headline of the in-app notification. Falls back to Subject if left blank. Supports Jinja."
@@ -30172,6 +30590,10 @@ msgstr "若工序被拆分為子工序，可在此處新增"
 msgid "If blank, parent Warehouse Account or company default will be considered in transactions"
 msgstr "如果為空，則取父倉庫或公司主資料裡預設的存貨科目"
 
+#: frappe/core/doctype/report/report.json
+msgid "If checked, <i>Prepared Report</i> will not be enabled automatically on slow runs."
+msgstr "勾選後，執行緩慢時不會自動啟用<i>預先產生報表</i>。"
+
 msgid "If checked, Prepared Report will not be enabled automatically on slow runs."
 msgstr "勾選後，執行緩慢時不會自動啟用「預先產生報表」。"
 
@@ -30422,6 +30844,10 @@ msgstr "若啟用，系統將使用物料主資料、物料組或品牌中設定
 msgid "If enabled, the system will use the moving average valuation method to calculate the valuation rate for the batched items and will not consider the individual batch-wise incoming rate."
 msgstr "啟用後，系統將採用移動平均計價法計算批次物料計價匯率，不考慮單個批次入庫匯率"
 
+#: frappe/website/doctype/web_form/web_form.json
+msgid "If enabled, the web form can only be used with a <i>Key</i> from a corresponding <b>Web Form Request</b>."
+msgstr "啟用後，此網頁表單僅能搭配對應<b>網頁表單請求</b>所產生的<i>金鑰</i>使用。"
+
 msgid "If enabled, the web form can only be used with a Key from a corresponding Web Form Request."
 msgstr "啟用後，此網頁表單僅能搭配對應「網頁表單請求」所產生的金鑰使用。"
 
@@ -30555,6 +30981,14 @@ msgstr "若再訂購檢查設定在群組倉庫層級，可用數量將是其所
 msgid "If the selected BOM has Operations mentioned in it, the system will fetch all Operations from BOM, these values can be changed."
 msgstr "若所選物料清單包含工序，系統將從中取得所有工序，這些值可修改"
 
+#: frappe/core/page/permission_manager/permission_manager_help.html:83
+msgid "If the user enables the mask property for the phone number field, the value will be displayed in a masked format (e.g., 811XXXXXXX)."
+msgstr "若使用者為電話號碼欄位啟用遮蔽屬性，該值將以遮蔽格式顯示（例如 811XXXXXXX）。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:63
+msgid "If the user has access to Employee and Report is enabled, they can view Employee-based reports."
+msgstr "若使用者有員工資料的存取權且已啟用報表權限，即可檢視以員工為基礎的報表。"
+
 #: frappe/core/doctype/user/user.json
 msgid "If the user has any role checked, then the user becomes a \"System User\". \"System User\" has access to the desktop"
 msgstr "如果使用者檢查了任何角色，則該使用者將成為“系統使用者”。 “系統使用者”可以存取桌面"
@@ -30574,6 +31008,10 @@ msgstr "如果這些說明沒有說明，請在Github提交你的建議。"
 #: erpnext/accounts/doctype/payment_terms_template/payment_terms_template.json
 msgid "If this checkbox is checked, paid amount will be splitted and allocated as per the amounts in payment schedule against each payment term"
 msgstr "如勾選，則金額根據付款計畫明細中的付款條款進行拆分"
+
+#: frappe/website/web_form/request_data/request_data.json
+msgid "If this email is registered with us, a download link will be sent to it."
+msgstr "若此電子信箱已在我們這裡註冊，下載連結將寄送至該信箱。"
 
 #: frappe/core/doctype/user/user.py:1170
 msgid "If this email is registered with us, we have sent password reset instructions to it. Please check your inbox."
@@ -30658,6 +31096,18 @@ msgstr "上傳新紀錄時，如果有單據編號範本欄位，那麼“單據
 msgid "If you are uploading new records, leave the \"name\" (ID) column blank."
 msgstr "如果你在上傳新紀錄，那麼單據編號(ID)列必須留空。"
 
+#: frappe/templates/emails/password_reset.html:6
+msgid "If you did not request a password reset, please ignore this email. Your password will remain unchanged."
+msgstr "若您並未要求重設密碼，請忽略此郵件，您的密碼將維持不變。"
+
+#: frappe/templates/emails/verification_code.html:4
+msgid "If you did not request this code, you can safely ignore this email."
+msgstr "若您並未要求此驗證碼，可以安心忽略此郵件。"
+
+#: frappe/templates/emails/login_with_email_link.html:6
+msgid "If you didn't request this link, you can ignore this email. Someone may have entered your email address by mistake."
+msgstr "若您並未要求此連結，可以忽略此郵件。可能是有人誤填了您的電子信箱。"
+
 #: frappe/templates/emails/user_invitation.html:10
 msgid "If you have any questions, reach out to your system administrator."
 msgstr "如有任何疑問，請聯絡系統管理員。"
@@ -30673,6 +31123,11 @@ msgstr "可以手工勾選匹配，否則按時間先後自動匹配"
 #: frappe/website/doctype/top_bar_item/top_bar_item.json
 msgid "If you set this, this Item will come in a drop-down under the selected parent."
 msgstr "如果維護此上級選單資訊，本選單項僅作為下級選單。"
+
+#: erpnext/manufacturing/doctype/production_plan/production_plan.py:1096
+#, python-brace-format
+msgid "If you still want to proceed, please disable '{0}' checkbox."
+msgstr "若仍要繼續，請取消勾選「{0}」。"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:1854
 #, python-brace-format
@@ -31325,6 +31780,26 @@ msgstr "在此情況下，金額將計算為交易金額的 25%。若交易金�
 msgid "In this section, you can define Company-wide transaction-related defaults for this Item. Eg. Default Warehouse, Default Price List, Supplier, etc."
 msgstr "此處可定義此物料在公司範圍內的交易預設值，如預設倉庫、價格表、供應商等"
 
+#: frappe/public/js/frappe/form/save.js:223
+#, python-brace-format
+msgid "In {0}, {1} is required in every row."
+msgstr "在 {0} 中，每一列的 {1} 皆為必填。"
+
+#: frappe/public/js/frappe/form/save.js:229
+#, python-brace-format
+msgid "In {0}, {1} is required in row {2}."
+msgstr "在 {0} 中，第 {2} 列的 {1} 為必填。"
+
+#: frappe/public/js/frappe/form/save.js:238
+#, python-brace-format
+msgid "In {0}, {1} is required in rows {2}."
+msgstr "在 {0} 中，第 {2} 列的 {1} 為必填。"
+
+#: frappe/public/js/frappe/form/save.js:245
+#, python-brace-format
+msgid "In {0}, {1} is required in {2} rows."
+msgstr "在 {0} 中，有 {2} 列的 {1} 為必填。"
+
 #: frappe/core/doctype/recorder/recorder_list.js:222
 msgid "Inactive"
 msgstr "失效"
@@ -31667,6 +32142,10 @@ msgstr "郵件收件箱帳號不正確"
 msgid "Incompatible Setting Detected"
 msgstr "檢測到不相容設定"
 
+#: frappe/database/mariadb/schema.py:192
+msgid "Incompatible Values"
+msgstr "值不相容"
+
 #: frappe/model/virtual_doctype.py:79 frappe/model/virtual_doctype.py:92
 msgid "Incomplete Virtual Doctype Implementation"
 msgstr "虛擬文件類型實現不完整"
@@ -31986,6 +32465,14 @@ msgstr "下面插入"
 msgid "Insert Column Before {0}"
 msgstr "在{0}之前插入列"
 
+#: frappe/public/js/frappe/form/controls/text_editor.js:176
+msgid "Insert Column Left"
+msgstr "在左側插入欄"
+
+#: frappe/public/js/frappe/form/controls/text_editor.js:175
+msgid "Insert Column Right"
+msgstr "在右側插入欄"
+
 #: frappe/public/js/frappe/form/controls/markdown_editor.js:82
 msgid "Insert Image in Markdown"
 msgstr "在Markdown中插入圖片"
@@ -31994,9 +32481,21 @@ msgstr "在Markdown中插入圖片"
 msgid "Insert New Records"
 msgstr "插入新記錄"
 
+#: frappe/public/js/frappe/form/controls/text_editor.js:173
+msgid "Insert Row Above"
+msgstr "在上方插入列"
+
+#: frappe/public/js/frappe/form/controls/text_editor.js:174
+msgid "Insert Row Below"
+msgstr "在下方插入列"
+
 #: frappe/website/doctype/web_page/web_page.json
 msgid "Insert Style"
 msgstr "插入樣式"
+
+#: frappe/public/js/frappe/form/controls/text_editor.js:172
+msgid "Insert Table"
+msgstr "插入表格"
 
 #: erpnext/manufacturing/report/quality_inspection_summary/quality_inspection_summary.js:33
 #: erpnext/manufacturing/report/quality_inspection_summary/quality_inspection_summary.py:109
@@ -32613,6 +33112,16 @@ msgstr "類型 {1} 的欄位 {0} 連結欄位篩選條件無效，請點選欄�
 msgid "Invalid Filter Value"
 msgstr "過濾值無效"
 
+#: frappe/core/doctype/doctype/doctype.py:1757
+#, python-brace-format
+msgid "Invalid Filters for field {0}. Filters must be a list of filters, where each filter is a list with four values: doctype, fieldname, operator, and value."
+msgstr "欄位 {0} 的篩選條件無效。篩選條件必須是一個清單，其中每筆為包含四個值的清單：單據類型、欄位名稱、運算子與值。"
+
+#: frappe/core/doctype/doctype/doctype.py:1748
+#, python-brace-format
+msgid "Invalid Filters for field {0}. Filters must be valid JSON."
+msgstr "欄位 {0} 的篩選條件無效。篩選條件必須是有效的 JSON。"
+
 #: erpnext/stock/doctype/quality_inspection/quality_inspection.py:374
 #: erpnext/stock/doctype/quality_inspection/quality_inspection.py:379
 msgid "Invalid Formula"
@@ -32634,6 +33143,10 @@ msgstr "無效物料"
 #: erpnext/stock/doctype/item/item.py:1544
 msgid "Invalid Item Defaults"
 msgstr "無效物料預設值"
+
+#: frappe/website/doctype/web_form_request/web_form_request.py:84
+msgid "Invalid JSON"
+msgstr "JSON 格式無效"
 
 #: erpnext/accounts/report/invalid_ledger_entries/invalid_ledger_entries.json
 msgid "Invalid Ledger Entries"
@@ -32693,6 +33206,10 @@ msgstr "無效覆蓋"
 #: erpnext/accounts/doctype/pos_closing_entry/pos_closing_entry.py:142
 msgid "Invalid POS Invoices"
 msgstr "無效的POS發票"
+
+#: frappe/core/doctype/package_import/package_import.py:49
+msgid "Invalid Package Name"
+msgstr "套件名稱無效"
 
 #: frappe/integrations/doctype/connected_app/connected_app.py:212
 msgid "Invalid Parameters."
@@ -32834,9 +33351,20 @@ msgstr "無效值"
 msgid "Invalid Warehouse"
 msgstr "無效的倉庫"
 
+#: frappe/website/doctype/web_form/web_form.py:520
+#: frappe/website/doctype/web_form/web_form.py:988
+#: frappe/website/doctype/web_form_request/web_form_request.py:133
+#: frappe/website/doctype/web_form_request/web_form_request.py:145
+msgid "Invalid Web Form Request"
+msgstr "網頁表單請求無效"
+
 #: frappe/integrations/doctype/webhook/webhook.py:120
 msgid "Invalid Webhook Secret"
 msgstr "Webhook金鑰無效"
+
+#: frappe/utils/legacy_gravatar_cleanup.py:82
+msgid "Invalid action"
+msgstr "動作無效"
 
 #: frappe/desk/reportview.py:194
 msgid "Invalid aggregate function"
@@ -32866,6 +33394,10 @@ msgstr "引數格式無效：{0}。僅允許帶引號的字串字面量或簡單
 msgid "Invalid argument type: {0}. Only strings, numbers, dicts, and None are allowed."
 msgstr "無效的引數類型：{0}。僅允許字串、數字、字典和 None。"
 
+#: frappe/utils/response.py:289
+msgid "Invalid backup path"
+msgstr "備份路徑無效"
+
 #: frappe/database/query.py:860
 #, python-brace-format
 msgid "Invalid characters in fieldname: {0}. Only letters, numbers, and underscores are allowed."
@@ -32883,6 +33415,10 @@ msgstr "無效的條件表示式"
 #, python-brace-format
 msgid "Invalid condition type in nested filters: {0}"
 msgstr "巢狀篩選器中條件類型無效：{0}"
+
+#: frappe/templates/includes/login/login.js:328
+msgid "Invalid credentials, try again."
+msgstr "帳號或密碼錯誤，請重試。"
 
 #: erpnext/accounts/doctype/bank_transaction_rule/bank_transaction_rule.py:38
 #: erpnext/accounts/doctype/bank_transaction_rule/bank_transaction_rule.py:41
@@ -32968,6 +33504,11 @@ msgstr "無效的篩選公式。請檢查語法。"
 #, python-brace-format
 msgid "Invalid filter: {0}"
 msgstr "無效過濾器：{0}"
+
+#: frappe/utils/preview.py:34
+#, python-brace-format
+msgid "Invalid format. Supported formats are {0}"
+msgstr "格式無效。支援的格式為 {0}"
 
 #: frappe/database/query.py:2272
 #, python-brace-format
@@ -33196,9 +33737,17 @@ msgstr "邀請已被接受"
 msgid "Invitation already exists"
 msgstr "邀請已存在"
 
+#: frappe/templates/emails/user_invitation_cancelled.html:1
+msgid "Invitation cancelled"
+msgstr "邀請已取消"
+
 #: frappe/core/api/user_invitation.py:101
 msgid "Invitation cannot be cancelled"
 msgstr "邀請無法取消"
+
+#: frappe/templates/emails/user_invitation_expired.html:1
+msgid "Invitation expired"
+msgstr "邀請已過期"
 
 #: frappe/core/doctype/user_invitation/user_invitation.py:127
 msgid "Invitation is cancelled"
@@ -33213,6 +33762,10 @@ msgstr "邀請已過期"
 #: frappe/core/api/user_invitation.py:121
 msgid "Invitation not found"
 msgstr "未找到邀請"
+
+#: frappe/core/doctype/user_invitation/user_invitation.js:25
+msgid "Invitation resent"
+msgstr "邀請已重新寄送"
 
 #: frappe/core/doctype/user_invitation/user_invitation.py:57
 #, python-brace-format
@@ -33384,6 +33937,10 @@ msgstr "發票功能"
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.json
 msgid "Inward"
 msgstr "收款"
+
+#: erpnext/workspace_sidebar/subcontracting.json
+msgid "Inward Order"
+msgstr "進料訂單"
 
 #: frappe/public/js/frappe/ui/filters/filter.js:22
 msgid "Is"
@@ -35233,6 +35790,10 @@ msgstr "物料過濾"
 msgid "Items Required"
 msgstr "所需物料"
 
+#: erpnext/workspace_sidebar/subcontracting.json
+msgid "Items To Be Received"
+msgstr "待收貨物料"
+
 #: erpnext/buying/workspace/buying/buying.json
 #: erpnext/stock/report/items_to_be_requested/items_to_be_requested.json
 #: erpnext/workspace_sidebar/buying.json
@@ -35325,6 +35886,10 @@ msgstr "JSON"
 #: frappe/integrations/doctype/webhook/webhook.json
 msgid "JSON Request Body"
 msgstr "JSON請求體"
+
+#: frappe/website/doctype/web_form_request/web_form_request.py:87
+msgid "JSON value must be an object"
+msgstr "JSON 值必須是物件"
 
 #: frappe/templates/signup.html:5
 msgid "Jane Doe"
@@ -35665,6 +36230,10 @@ msgstr "看板檢視"
 msgid "Keep Closed"
 msgstr "保持關閉"
 
+#: frappe/public/js/frappe/legacy_gravatar_cleanup.js:40
+msgid "Keep Gravatar URLs"
+msgstr "保留 Gravatar 網址"
+
 #: erpnext/crm/doctype/campaign/campaign.json
 msgid "Keep Track of Sales Campaigns. Keep track of Leads, Quotations, Sales Order etc from Campaigns to gauge Return on Investment. "
 msgstr "跟蹤銷售活動，透過活動中的線索、報價單、銷售訂單等評估投資回報率"
@@ -35697,6 +36266,10 @@ msgstr "鍵值"
 #: erpnext/stock/workspace/stock/stock.json
 msgid "Key Reports"
 msgstr "關鍵報表"
+
+#: frappe/website/doctype/web_form/web_form.js:399
+msgid "Key Required"
+msgstr "需要金鑰"
 
 #: frappe/website/doctype/web_form/web_form.json
 msgid "Key required"
@@ -36114,6 +36687,15 @@ msgstr "最後通訊日期"
 msgid "Last Completion Date"
 msgstr "最後完成日期"
 
+#: frappe/public/js/frappe/form/sidebar/form_sidebar.js:151
+msgid "Last Edited By You"
+msgstr "最後由您編輯"
+
+#: frappe/public/js/frappe/form/sidebar/form_sidebar.js:152
+#, python-brace-format
+msgid "Last Edited By {0}"
+msgstr "最後由 {0} 編輯"
+
 #: frappe/core/doctype/scheduled_job_type/scheduled_job_type.json
 msgid "Last Execution"
 msgstr "最後執行"
@@ -36225,6 +36807,10 @@ msgstr "最後執行"
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.json
 msgid "Last Scanned Warehouse"
 msgstr "最後掃描的倉庫"
+
+#: frappe/core/doctype/error_log/error_log.js:64
+msgid "Last Seen"
+msgstr "最後出現"
 
 #: erpnext/stock/doctype/stock_ledger_entry/stock_ledger_entry.py:332
 #, python-brace-format
@@ -36611,6 +37197,10 @@ msgstr "讓我們避免重複的字、詞"
 #: frappe/desk/page/setup_wizard/setup_wizard.js:480
 msgid "Let's set up your account"
 msgstr "設定帳號"
+
+#: frappe/www/login.html:151
+msgid "Let's setup your account."
+msgstr "來設定您的帳號。"
 
 #: frappe/public/js/frappe/widgets/onboarding_widget.js:263
 #: frappe/public/js/frappe/widgets/onboarding_widget.js:304
@@ -37110,6 +37700,10 @@ msgstr "正在載入篩選器..."
 msgid "Loading Invoices! Please Wait..."
 msgstr "正在載入發票，請稍候..."
 
+#: frappe/core/doctype/error_log/error_log.js:25
+msgid "Loading error stats..."
+msgstr "正在載入錯誤統計…"
+
 #: frappe/core/doctype/data_import/data_import.js:283
 msgid "Loading import file..."
 msgstr "載入上傳檔案..."
@@ -37199,6 +37793,11 @@ msgstr "日誌單據類型"
 msgid "Log Entries"
 msgstr "日誌條目"
 
+#: frappe/templates/emails/login_with_email_link.html:4
+#, python-brace-format
+msgid "Log In to {0}"
+msgstr "登入 {0}"
+
 #: frappe/core/doctype/data_import_log/data_import_log.json
 msgid "Log Index"
 msgstr "日誌索引"
@@ -37215,6 +37814,11 @@ msgstr "日誌設定"
 #: frappe/www/desk.py:23
 msgid "Log in to access this page."
 msgstr "請登入後存取該網頁"
+
+#: frappe/templates/emails/login_with_email_link.html:1
+#, python-brace-format
+msgid "Log in to {0}"
+msgstr "登入 {0}"
 
 #: frappe/website/doctype/website_settings/website_settings.py:182
 msgid "Log out"
@@ -37289,6 +37893,11 @@ msgstr "在瀏覽器中登入和檢視"
 msgid "Login not allowed at this time"
 msgstr "不允許在這個時候登入"
 
+#: frappe/website/doctype/web_form/web_form.js:402
+#, python-brace-format
+msgid "Login or a request key is required to see web form list view. Enable {0} to see list settings"
+msgstr "需登入或提供請求金鑰才能檢視網頁表單的清單檢視。請啟用 {0} 以查看清單設定"
+
 #: frappe/website/doctype/web_form/web_form.json
 msgid "Login required"
 msgstr "需要登入"
@@ -37328,6 +37937,10 @@ msgstr "啟用郵件中連結登入"
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Login with email link expiry (in minutes)"
 msgstr "信箱連結登入過期時間（分鐘）"
+
+#: frappe/www/login.html:224
+msgid "Login with password"
+msgstr "以密碼登入"
 
 #: frappe/auth.py:150
 msgid "Login with username and password is not allowed."
@@ -37927,6 +38540,10 @@ msgstr "因無法核銷，不建議在日記帳憑證中包括預收/付款科�
 #: frappe/desk/page/setup_wizard/install_fixtures.py:28
 msgid "Male"
 msgstr "男性"
+
+#: frappe/email/receive.py:520
+msgid "Malformed Address Header"
+msgstr "位址標頭格式錯誤"
 
 #: frappe/www/me.html:56
 msgid "Manage 3rd party apps"
@@ -38713,6 +39330,10 @@ msgstr "客戶提供物料"
 msgid "Material to Supplier"
 msgstr "委外原物料"
 
+#: erpnext/workspace_sidebar/subcontracting.json
+msgid "Materials To Be Transferred"
+msgstr "待調撥物料"
+
 #: erpnext/controllers/subcontracting_controller.py:1589
 #, python-brace-format
 msgid "Materials are already received against the {0} {1}"
@@ -38920,6 +39541,10 @@ msgstr "或許"
 #: frappe/public/js/frappe/list/list_sidebar_group_by.js:168
 msgid "Me"
 msgstr "我"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:14
+msgid "Meaning of Different Permission Types"
+msgstr "各種權限類型的意義"
 
 #: frappe/desk/doctype/todo/todo.json
 #: frappe/public/js/frappe/form/sidebar/assign_to.js:232
@@ -39759,6 +40384,11 @@ msgstr "模組集合"
 msgid "Module Profile Name"
 msgstr "模組集合名稱"
 
+#: frappe/core/doctype/doctype/doctype.py:879
+#, python-brace-format
+msgid "Module changed to {0}. Files in the previous module were not moved and remain at {1}, remove or relocate them manually."
+msgstr "模組已變更為 {0}。原模組中的檔案並未移動，仍位於 {1}，請自行移除或搬移。"
+
 #: frappe/desk/doctype/module_onboarding/module_onboarding.py:70
 msgid "Module onboarding progress reset"
 msgstr "模組入門進度已重置"
@@ -40298,6 +40928,10 @@ msgstr "單據編號範本是必填欄位"
 msgid "Naming Series options"
 msgstr "單據編號規則選項"
 
+#: frappe/public/js/frappe/ui/naming_series.js:216
+msgid "Naming Series updated"
+msgstr "編號規則已更新"
+
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.py:950
 #, python-brace-format
 msgid "Naming series '{0}' for DocType '{1}' does not contain standard '.' or '{{' separator. Using fallback extraction."
@@ -40378,6 +41012,10 @@ msgstr "需要說明？"
 #: frappe/desk/doctype/workspace/workspace.py:370
 msgid "Need Workspace Manager role to edit private workspace of other users."
 msgstr "需具備工作區管理員角色才能編輯其他使用者的私有工作區."
+
+#: frappe/desk/doctype/workspace/workspace.py:367
+msgid "Need Workspace Manager role to edit public workspaces."
+msgstr "需具備工作區管理員角色才能編輯公開工作區。"
 
 #: erpnext/setup/setup_wizard/data/sales_stage.txt:3
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:442
@@ -41524,6 +42162,10 @@ msgstr "今天無預警通知"
 msgid "No attachment found for the prepared report"
 msgstr "未找到已準備報表的附件"
 
+#: frappe/public/js/frappe/form/controls/attachment_gallery.js:55
+msgid "No attachments"
+msgstr "沒有附件"
+
 #: frappe/core/doctype/recorder/recorder.py:197
 msgid "No automatic optimization suggestions available."
 msgstr "暫無自動最佳化建議"
@@ -41632,6 +42274,10 @@ msgstr "未發現庫存科目{0}存在差異"
 #, python-brace-format
 msgid "No documents found tagged with {0}"
 msgstr "未找到標記為{0}的文件"
+
+#: frappe/public/js/frappe/form/grid.js:1153
+msgid "No editable fields available for bulk edit."
+msgstr "沒有可供批次編輯的欄位。"
 
 #: frappe/public/js/frappe/views/inbox/inbox_view.js:21
 msgid "No email account associated with the User. Please add an account under User > Email Inbox."
@@ -41743,6 +42389,10 @@ msgstr "右側無更多子節點"
 msgid "No more items to display"
 msgstr "沒有更多要顯示的條目"
 
+#: frappe/public/js/frappe/ui/naming_series.js:417
+msgid "No naming series defined"
+msgstr "尚未定義編號規則"
+
 #: frappe/utils/password_strength.py:45
 msgid "No need for symbols, digits, or uppercase letters."
 msgstr "無需符號，數字和大寫字母。"
@@ -41840,6 +42490,10 @@ msgstr "無未關閉事件"
 msgid "No open task"
 msgstr "無未關閉任務"
 
+#: frappe/public/js/frappe/ui/toolbar/search.js:730
+msgid "No other document types."
+msgstr "沒有其他單據類型。"
+
 #: erpnext/accounts/doctype/exchange_rate_revaluation/exchange_rate_revaluation.py:355
 msgid "No outstanding invoices found"
 msgstr "沒有找到未完成的發票"
@@ -41881,6 +42535,10 @@ msgstr "沒有讀取{0}的權限"
 #, python-brace-format
 msgid "No permission to {0} {1} {2}"
 msgstr "無權{0} {1} {2}"
+
+#: frappe/public/js/frappe/ui/toolbar/search.js:718
+msgid "No pinned document types."
+msgstr "沒有已釘選的單據類型。"
 
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts.py:504
 #, python-brace-format
@@ -42133,6 +42791,10 @@ msgstr "物料數量或金額無任何變化。"
 msgid "None: End of Workflow"
 msgstr "無：工作流程結束"
 
+#: frappe/tests/test_translate.py:84
+msgid "Noop Source"
+msgstr "無作用來源"
+
 #: frappe/public/js/frappe/form/controls/text_editor.js:163
 msgid "Normal"
 msgstr "一般"
@@ -42297,6 +42959,10 @@ msgstr "未指定"
 msgid "Not Started"
 msgstr "未開始"
 
+#: frappe/website/doctype/web_form_request/web_form_request_list.js:13
+msgid "Not Used"
+msgstr "未使用"
+
 #: frappe/utils/csvutils.py:103
 msgid "Not a valid Comma Separated Value (CSV File)"
 msgstr "不是一個有效的CSV檔案"
@@ -42367,6 +43033,10 @@ msgstr "由於{0}超出限額，未獲授權"
 #, python-brace-format
 msgid "Not authorized to edit frozen Account {0}"
 msgstr "無權修改凍結科目{0}"
+
+#: frappe/public/js/frappe/ui/naming_series.js:358
+msgid "Not configured"
+msgstr "尚未設定"
 
 #: frappe/public/js/frappe/request.js:145 frappe/website/js/website.js:94
 msgid "Not found"
@@ -42979,6 +43649,10 @@ msgstr "目標"
 msgid "Occurrences"
 msgstr "發生次數"
 
+#: frappe/core/doctype/error_log/error_log.js:67
+msgid "Occurrences (last 30 days)"
+msgstr "發生次數（近 30 天）"
+
 #: erpnext/setup/doctype/vehicle/vehicle.json
 msgid "Odometer Value (Last)"
 msgstr "已行駛里程"
@@ -43298,6 +43972,10 @@ msgstr "角色（允許編輯）"
 msgid "Only CSV and Excel files can be used to for importing data. Please check the file format you are trying to upload"
 msgstr "僅支援CSV和Excel檔案格式匯入資料，請檢查上傳檔案格式"
 
+#: frappe/desk/query_report.py:497
+msgid "Only CSV and Excel formats are supported for export"
+msgstr "匯出僅支援 CSV 與 Excel 格式"
+
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.py:1083
 msgid "Only CSV files are allowed"
 msgstr "僅允許 CSV 檔案"
@@ -43401,6 +44079,10 @@ msgstr "僅可設定一個{0}為主項。"
 #, python-brace-format
 msgid "Only one {0} entry can be created against the Work Order {1}"
 msgstr "每個工單{1}僅能建立一個{0}條目"
+
+#: frappe/core/api/user_invitation.py:124
+msgid "Only pending invitations can be resent"
+msgstr "僅待處理的邀請可以重新寄送"
 
 #: frappe/desk/reportview.py:371
 msgid "Only reports of type Report Builder can be deleted"
@@ -43524,6 +44206,18 @@ msgstr "未關閉事件"
 msgid "Open Form View"
 msgstr "開啟表單檢視"
 
+#: frappe/public/js/frappe/ui/sidebar/sidebar.js:112
+msgid "Open Frappe CRM"
+msgstr "開啟 Frappe CRM"
+
+#: frappe/public/js/frappe/ui/sidebar/sidebar.js:149
+msgid "Open Frappe Helpdesk"
+msgstr "開啟 Frappe Helpdesk"
+
+#: frappe/public/js/frappe/ui/keyboard.js:228
+msgid "Open Global Search"
+msgstr "開啟全域搜尋"
+
 #: erpnext/setup/doctype/email_digest/email_digest.json
 msgid "Open Issues"
 msgstr "未處理問題"
@@ -43575,6 +44269,10 @@ msgstr "開啟引用文件"
 #: erpnext/stock/report/item_variant_details/item_variant_details.py:110
 msgid "Open Sales Orders"
 msgstr "未結銷售訂單"
+
+#: frappe/public/js/frappe/ui/toolbar/about.js:15
+msgid "Open Source applications for the web."
+msgstr "開放原始碼的網頁應用程式。"
 
 #: erpnext/public/js/templates/crm_activities.html:33
 #: erpnext/public/js/templates/crm_activities.html:92
@@ -43768,6 +44466,10 @@ msgstr "發票建立工具明細"
 #: erpnext/accounts/doctype/opening_invoice_creation_tool/opening_invoice_creation_tool.py:106
 msgid "Opening Invoice Item"
 msgstr "待處理發票明細"
+
+#: erpnext/workspace_sidebar/accounts_setup.json
+msgid "Opening Invoice Tool"
+msgstr "期初發票工具"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:1722
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:2044
@@ -44153,6 +44855,10 @@ msgstr "可選：總是傳送給這些ID。每一行一個電子電子郵件地�
 msgid "Optional: The alert will be sent if this expression is true"
 msgstr "可選：在這個表示式為真時傳送通知"
 
+#: frappe/public/js/frappe/ui/naming_series.js:88
+msgid "Optionally, set the number of digits in the series using dot (.) followed by hashes (#). For example, '.####' means that the series will have four digits. Default is five digits."
+msgstr "可選擇以句點 (.) 加井字號 (#) 設定流水號位數。例如 '.####' 表示流水號為四位數。"
+
 #: frappe/core/doctype/docfield/docfield.json
 #: frappe/core/doctype/report_column/report_column.json
 #: frappe/core/doctype/report_filter/report_filter.json
@@ -44195,6 +44901,10 @@ msgstr "{1}類型欄位{0}必須設定選項"
 #, python-brace-format
 msgid "Options not set for link field {0}"
 msgstr "連結欄位未設定選項{0}"
+
+#: frappe/templates/emails/new_user.html:21
+msgid "Or copy and paste this link:"
+msgstr "或複製並貼上此連結："
 
 #: frappe/core/doctype/doctype_state/doctype_state.json
 #: frappe/desk/doctype/kanban_board_column/kanban_board_column.json
@@ -44568,6 +45278,10 @@ msgstr "未付{0}不能小於零（ {1} ）"
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.json
 msgid "Outward"
 msgstr "付款"
+
+#: erpnext/workspace_sidebar/subcontracting.json
+msgid "Outward Order"
+msgstr "發料訂單"
 
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 #: erpnext/stock/doctype/item/item.json
@@ -45131,6 +45845,10 @@ msgstr "包釋出"
 #: erpnext/stock/doctype/packing_slip/packing_slip.json
 msgid "Package Weight Details"
 msgstr "包裝重量資訊"
+
+#: frappe/core/doctype/package_import/package_import.py:65
+msgid "Package contains disallowed path entry"
+msgstr "套件包含不允許的路徑項目"
 
 #: frappe/core/workspace/build/build.json
 msgid "Packages"
@@ -47146,6 +47864,10 @@ msgstr "正式提交{0}?"
 msgid "Permanently delete {0}?"
 msgstr "永久刪除{0} ？"
 
+#: frappe/core/page/permission_manager/permission_manager_help.html:19
+msgid "Permission"
+msgstr "權限"
+
 #: erpnext/accounts/doctype/bank_statement_import_log/bank_statement_import_log.py:73
 #: erpnext/accounts/doctype/bank_statement_import_log/bank_statement_import_log.py:77
 #: erpnext/accounts/doctype/bank_statement_import_log/bank_statement_import_log.py:83
@@ -47443,6 +48165,11 @@ msgstr "提貨截止時間"
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.json
 msgid "Pie"
 msgstr "餅圖"
+
+#: frappe/public/js/frappe/ui/toolbar/search.js:700
+#: frappe/public/js/frappe/ui/toolbar/search.js:702
+msgid "Pin"
+msgstr "釘選"
 
 #: frappe/website/doctype/contact_us_settings/contact_us_settings.json
 msgid "Pincode"
@@ -47747,9 +48474,17 @@ msgstr "請新增有效評論"
 msgid "Please add an account for the Bank Entry rule."
 msgstr "請為銀行分錄規則新增科目。"
 
+#: frappe/public/js/frappe/ui/naming_series.js:180
+msgid "Please add at least one naming series."
+msgstr "請至少新增一組編號規則。"
+
 #: erpnext/public/js/utils/serial_no_batch_selector.js:662
 msgid "Please add atleast one Serial No / Batch No"
 msgstr "請至少新增一個序號/批次號"
+
+#: erpnext/crm/doctype/crm_settings/crm_settings.py:53
+msgid "Please add atleast one user on Allowed Users to allow Data Synchronization from Frappe CRM site."
+msgstr "請至少在「允許的使用者」中新增一位使用者，才能由 Frappe CRM 站台同步資料。"
 
 #: erpnext/accounts/doctype/bank_statement_import/bank_statement_import.py:85
 msgid "Please add the Bank Account column"
@@ -47872,6 +48607,10 @@ msgstr "請檢查您的電子郵件以確認預約"
 #: erpnext/crm/doctype/appointment/appointment.py:184
 msgid "Please check your email to confirm the appointment."
 msgstr "請檢查您的電子郵件以確認預約."
+
+#: frappe/www/login.html:202
+msgid "Please check your email."
+msgstr "請查看您的電子信箱。"
 
 #: frappe/twofactor.py:240
 msgid "Please check your registered email address for instructions on how to proceed. Do not close this window as you will have to return to it."
@@ -48211,6 +48950,10 @@ msgstr "請輸入有效的沖銷成本中心"
 msgid "Please enter a valid email address."
 msgstr "請輸入有效的電子電子郵件地址。"
 
+#: frappe/templates/includes/login/login.js:49
+msgid "Please enter a valid email."
+msgstr "請輸入有效的電子信箱。"
+
 #: erpnext/selling/doctype/sales_order/sales_order.js:723
 msgid "Please enter a valid number of deliveries"
 msgstr "請輸入有效的交貨次數"
@@ -48295,6 +49038,10 @@ msgstr "請輸入有效的財年開始和結束日期"
 msgid "Please enter valid mobile nos"
 msgstr "請輸入有效的手機號碼"
 
+#: frappe/www/login.html:166
+msgid "Please enter your email, we'll send you password reset link"
+msgstr "請輸入您的電子信箱，我們將寄送密碼重設連結給您"
+
 #: frappe/www/update-password.html:150
 msgid "Please enter your new password."
 msgstr "請輸入新密碼"
@@ -48320,6 +49067,10 @@ msgstr "請先點取得物料需求"
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:346
 msgid "Please fill the Sales Orders table"
 msgstr "請填寫銷售訂單表"
+
+#: frappe/public/js/frappe/form/save.js:256
+msgid "Please fill the following mandatory fields before saving:"
+msgstr "儲存前請先填寫下列必填欄位："
 
 #: erpnext/crm/doctype/appointment_booking_settings/appointment_booking_settings.py:57
 msgid "Please fill up the Availability of Slots table to enable Appointment Scheduling."
@@ -48529,6 +49280,10 @@ msgstr "請先選擇公司"
 msgid "Please select DocType first"
 msgstr "請首先選擇單據類型"
 
+#: frappe/desk/doctype/global_search_settings/global_search_settings.js:113
+msgid "Please select Document Type first."
+msgstr "請先選擇單據類型。"
+
 #: frappe/contacts/report/addresses_and_contacts/addresses_and_contacts.js:27
 msgid "Please select Entity Type first"
 msgstr "請先選擇實體類型"
@@ -48730,6 +49485,10 @@ msgstr "請選擇行以建立重新過帳分錄"
 #: erpnext/accounts/report/purchase_register/purchase_register.py:36
 msgid "Please select a supplier for fetching payments."
 msgstr "請選擇一個供應商以取得付款臺帳資訊"
+
+#: frappe/public/js/frappe/ui/naming_series.js:175
+msgid "Please select a transaction."
+msgstr "請選擇一筆交易。"
 
 #: erpnext/subcontracting/doctype/subcontracting_order/subcontracting_order.py:142
 msgid "Please select a valid Purchase Order that has Service Items."
@@ -49410,6 +50169,10 @@ msgstr "龐德"
 #: erpnext/setup/setup_wizard/data/uom_data.json
 msgid "Pood"
 msgstr "普特"
+
+#: frappe/www/update-password.html:286
+msgid "Poor!"
+msgstr "太弱！"
 
 #: frappe/desk/doctype/form_tour_step/form_tour_step.json
 msgid "Popover Element"
@@ -51329,6 +52092,10 @@ msgstr "受保護檔案"
 msgid "Provide Email Address registered in company"
 msgstr "提供公司註冊信箱地址"
 
+#: frappe/core/doctype/system_settings/system_settings.json
+msgid "Provide a list of allowed Doctypes for file uploads. Each line should contain one allowed Doctype. If unset, uploads to all doctypes are allowed. Example: <br>User<br>Item<br>Quotation"
+msgstr "列出允許上傳檔案的單據類型，每行一種。未設定則所有單據類型皆可上傳。範例："
+
 msgid "Provide a list of allowed Doctypes for file uploads. Each line should contain one allowed Doctype. If unset, uploads to all doctypes are allowed. Example: UserItemQuotation"
 msgstr "列出允許上傳檔案的單據類型，每行一種。未設定則不限制。"
 
@@ -53206,6 +53973,10 @@ msgstr "原生命令"
 msgid "Raw Email"
 msgstr "原始電子郵件"
 
+#: frappe/core/doctype/communication/email.py:101
+msgid "Raw HTML can be used only with Email Templates having 'Use HTML' checked. Proceeding with plain text email."
+msgstr "原始 HTML 僅能用於已勾選「使用 HTML」的郵件範本。將改以純文字郵件寄送。"
+
 #: frappe/email/doctype/email_queue/email_queue.json
 msgid "Raw HTML emails are rendered as complete Jinja templates. Otherwise, emails are wrapped in the standard.html email template, which inserts brand_logo, header and footer."
 msgstr "原始 HTML 郵件將作為完整的 Jinja 範本進行渲染。否則，郵件將被包裝在 standard.html 郵件範本中，該範本會插入 brand_logo、頁首和頁尾。"
@@ -53842,6 +54613,10 @@ msgstr "核銷日誌"
 #: erpnext/accounts/doctype/process_payment_reconciliation_log/process_payment_reconciliation_log.js:13
 msgid "Reconciliation Progress"
 msgstr "對帳進度"
+
+#: erpnext/workspace_sidebar/banking.json
+msgid "Reconciliation Statement"
+msgstr "調節表"
 
 #: erpnext/setup/doctype/company/company.json
 msgid "Reconciliation Takes Effect On"
@@ -54489,6 +55264,11 @@ msgstr "拒收倉"
 #: erpnext/public/js/utils/serial_no_batch_selector.js:670
 msgid "Rejected Warehouse and Accepted Warehouse cannot be same."
 msgstr "拒收倉庫與驗收倉庫不能相同"
+
+#: frappe/email/receive.py:521
+#, python-brace-format
+msgid "Rejected malformed encoded address header with synthesized '@': {0}"
+msgstr "已拒絕格式錯誤且被補上 '@' 的編碼位址標頭：{0}"
 
 #: erpnext/buying/doctype/purchase_order/purchase_order_dashboard.py:23
 #: erpnext/buying/doctype/supplier_quotation/supplier_quotation_dashboard.py:14
@@ -55503,6 +56283,10 @@ msgstr "詢價單（含物料圖片）"
 msgid "Request for Raw Materials"
 msgstr "原物料物料需求"
 
+#: frappe/integrations/frappe_providers/cloud_settings.py:69
+msgid "Request to your server failed."
+msgstr "對您伺服器的請求失敗。"
+
 #: erpnext/accounts/doctype/payment_request/payment_request.json
 #: erpnext/selling/doctype/sales_order/sales_order.json
 msgid "Requested"
@@ -55649,6 +56433,11 @@ msgstr "如所選聯絡人在儲存後被修改請重新選擇"
 #: erpnext/setup/setup_wizard/data/sales_partner_type.txt:7
 msgid "Reseller"
 msgstr "經銷商"
+
+#: frappe/core/doctype/user_invitation/user_invitation.js:17
+#: frappe/www/login.html:219
+msgid "Resend"
+msgstr "重新寄送"
 
 #: erpnext/accounts/doctype/payment_request/payment_request.js:49
 msgid "Resend Payment Email"
@@ -56107,6 +56896,10 @@ msgstr "正在恢復已刪除文件"
 #: erpnext/accounts/doctype/accounting_dimension_filter/accounting_dimension_filter.json
 msgid "Restrict"
 msgstr "限制"
+
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "Restrict Customer Over Billing"
+msgstr "限制客戶超額請款"
 
 #: frappe/core/doctype/user/user.json
 msgid "Restrict IP"
@@ -57771,6 +58564,11 @@ msgstr "第 {0} 列：{1} 科目非 {2} 類型"
 msgid "Row #{0}: {1} can not be negative for item {2}"
 msgstr "行＃{0}：{1}不能為負值對項{2}"
 
+#: erpnext/controllers/stock_controller.py:1322
+#, python-brace-format
+msgid "Row #{0}: {1} is mandatory for the Inventory Dimension {2}."
+msgstr "第 {0} 列：庫存維度 {2} 的 {1} 為必填。"
+
 #: erpnext/stock/doctype/quality_inspection/quality_inspection.py:371
 #, python-brace-format
 msgid "Row #{0}: {1} is not a valid reading field. Please refer to the field description."
@@ -58542,6 +59340,10 @@ msgstr "規則評估已完成"
 #: banking/src/components/features/Settings/Rules/RuleList.tsx:56
 msgid "Rules evaluation started"
 msgstr "規則評估已開始"
+
+#: frappe/public/js/frappe/ui/naming_series.js:57
+msgid "Rules for configuring series"
+msgstr "編號規則的設定方式"
 
 #: frappe/workflow/doctype/workflow/workflow.json
 msgid "Rules for how states are transitions, like next state and which role is allowed to change state etc."
@@ -59332,6 +60134,10 @@ msgstr "銷售稅費範本"
 msgid "Sales Tax Withholding Category"
 msgstr "銷售扣繳類別"
 
+#: erpnext/workspace_sidebar/accounts_setup.json
+msgid "Sales Taxes"
+msgstr "銷售稅"
+
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.json
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
 #: erpnext/accounts/doctype/sales_taxes_and_charges/sales_taxes_and_charges.json
@@ -59536,6 +60342,10 @@ msgstr "完成時儲存"
 #: banking/src/components/features/Settings/KeyboardShortcuts.tsx:47
 msgid "Save the currently opened form"
 msgstr "儲存目前開啟的表單"
+
+#: frappe/public/js/frappe/form/controls/attachment_gallery.js:30
+msgid "Save the document to attach files."
+msgstr "請先儲存單據才能附加檔案。"
 
 #: frappe/public/js/frappe/form/form_tour.js:295
 msgid "Save the document."
@@ -60015,6 +60825,10 @@ msgstr "搜尋欄位{0}無效"
 msgid "Search fields"
 msgstr "搜尋欄位"
 
+#: frappe/desk/doctype/global_search_settings/global_search_settings.js:45
+msgid "Search fields updated."
+msgstr "搜尋欄位已更新。"
+
 #: frappe/public/js/form_builder/components/AddFieldButton.vue:19
 msgid "Search fieldtypes..."
 msgstr "搜尋欄位類型"
@@ -60208,6 +61022,10 @@ msgstr "安全設定聯絡人"
 #: frappe/core/doctype/security_settings_language/security_settings_language.json
 msgid "Security Settings Language"
 msgstr "安全設定語言"
+
+#: frappe/core/doctype/security_settings/security_settings.json
+msgid "Security.txt"
+msgstr "Security.txt"
 
 #: frappe/core/doctype/security_settings/security_settings.js:13
 msgid "Security.txt will be served only under HTTPS."
@@ -61111,6 +61929,10 @@ msgstr "傳送電子郵件"
 msgid "Send Emails to Suppliers"
 msgstr "向供應商傳送郵件"
 
+#: frappe/templates/includes/login/login.js:151 frappe/www/login.html:184
+msgid "Send Link"
+msgstr "寄送連結"
+
 #: frappe/core/doctype/user/user.json
 msgid "Send Me A Copy of Outgoing Emails"
 msgstr "外發郵件時抄送給自己"
@@ -61759,6 +62581,10 @@ msgstr "上傳過程中發生伺服器錯誤。檔案可能已損壞。"
 #: frappe/public/js/frappe/request.js:252
 msgid "Server failed to process this request because of a concurrent conflicting request. Please try again."
 msgstr "因併發請求衝突，伺服器未能處理本請求。請稍後重試。"
+
+#: frappe/concurrency_limiter.py:103
+msgid "Server is busy. Please try again in a few seconds."
+msgstr "伺服器忙碌中，請稍候幾秒後重試。"
 
 #: frappe/public/js/frappe/request.js:244
 msgid "Server was too busy to process this request. Please try again."
@@ -62938,6 +63764,10 @@ msgstr "短期準備"
 msgid "Shortage Qty"
 msgstr "短缺數量"
 
+#: banking/src/components/features/Settings/KeyboardShortcuts.tsx:85
+msgid "Shortcut"
+msgstr "捷徑"
+
 #: frappe/desk/doctype/workspace/workspace.json
 #: frappe/public/js/frappe/form/grid_row_form.js:71
 msgid "Shortcuts"
@@ -63219,6 +64049,10 @@ msgstr "顯示節標題"
 msgid "Show Sidebar"
 msgstr "顯示左邊欄"
 
+#: frappe/core/doctype/error_log/error_log.js:9
+msgid "Show Similar Errors"
+msgstr "顯示類似錯誤"
+
 #: frappe/integrations/doctype/oauth_settings/oauth_settings.json
 msgid "Show Social Login Key as Authorization Server"
 msgstr "將社交登入金鑰顯示為授權伺服器"
@@ -63340,6 +64174,10 @@ msgstr "在過濾條件中顯示"
 msgid "Show inclusive tax in print"
 msgstr "列印時顯示內含稅"
 
+#: frappe/public/js/frappe/ui/keyboard.js:237
+msgid "Show keyboard shortcuts"
+msgstr "顯示鍵盤快速鍵"
+
 #: frappe/integrations/doctype/slack_webhook_url/slack_webhook_url.json
 msgid "Show link to document"
 msgstr "顯示文件連結"
@@ -63347,6 +64185,10 @@ msgstr "顯示文件連結"
 #: frappe/website/doctype/web_form/web_form.json
 msgid "Show list"
 msgstr "顯示列表"
+
+#: frappe/public/js/frappe/ui/toolbar/search.js:1016
+msgid "Show more"
+msgstr "顯示更多"
 
 #: frappe/public/js/frappe/form/layout.js:286
 #: frappe/public/js/frappe/form/layout.js:301
@@ -63463,9 +64305,18 @@ msgstr "側邊欄設定"
 msgid "Sidebar and Comments"
 msgstr "邊欄和評論"
 
+#: frappe/www/login.html:98 frappe/www/login.html:120 frappe/www/login.html:136
+#: frappe/www/login.html:195
+msgid "Sign In"
+msgstr "登入"
+
 #: frappe/core/doctype/user_session_display/user_session_display.json
 msgid "Sign Out"
 msgstr "退出登入"
+
+#: frappe/www/login.html:151
+msgid "Sign Up"
+msgstr "註冊"
 
 #: frappe/email/doctype/email_group/email_group.json
 msgid "Sign Up and Confirmation"
@@ -64389,6 +65240,10 @@ msgstr "標準Web表單不可修改，請複製後編輯副本"
 #, python-brace-format
 msgid "Standard rated supplies in {0}"
 msgstr "{0}中的標準稅率供應品"
+
+#: frappe/core/doctype/report/report.py:449
+msgid "Standard reports can only be created in developer mode."
+msgstr "標準報表僅能在開發者模式下建立。"
 
 #: frappe/website/doctype/web_page/web_page.js:94
 msgid "Standard rich text editor with controls"
@@ -66764,6 +67619,10 @@ msgstr "客服工單"
 msgid "Support without complexity, lock-in and per-user costs. Try it for free!"
 msgstr "支援服務無複雜性、無鎖定、無按使用者收費。免費試用！"
 
+#: frappe/public/js/frappe/ui/naming_series.js:96
+msgid "Supported Variables:"
+msgstr "支援的變數："
+
 #: erpnext/accounts/report/calculated_discount_mismatch/calculated_discount_mismatch.py:64
 msgid "Suspected Discount Amount"
 msgstr "疑似折扣金額"
@@ -66797,6 +67656,14 @@ msgstr "切換到主頁（桌面）"
 msgid "Switch between light, dark, or system theme"
 msgstr "在淺色、深色或系統主題之間切換"
 
+#: frappe/public/js/frappe/desk.js:96
+msgid "Switch theme"
+msgstr "切換佈景主題"
+
+#: frappe/public/js/frappe/ui/sidebar/sidebar.js:111
+msgid "Switch to CRM"
+msgstr "切換至 CRM"
+
 #: frappe/public/js/frappe/ui/sidebar/sidebar.js:123
 msgid "Switch to Frappe CRM"
 msgstr "切換到 Frappe CRM"
@@ -66826,6 +67693,10 @@ msgstr "同步日曆"
 #: frappe/integrations/doctype/google_contacts/google_contacts.js:28
 msgid "Sync Contacts"
 msgstr "通訊錄同步"
+
+#: frappe/core/doctype/duckdb_sync/duckdb_sync.js:23
+msgid "Sync Data"
+msgstr "同步資料"
 
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Sync In Batches"
@@ -67516,6 +68387,10 @@ msgstr "任務類型"
 #: erpnext/projects/doctype/project/project.json
 msgid "Task Weight"
 msgstr "任務權重"
+
+#: frappe/integrations/frappe_providers/cloud_settings.py:267
+msgid "Task id is required."
+msgstr "任務 ID 為必填。"
 
 #: erpnext/projects/doctype/project_template/project_template.py:41
 #, python-brace-format
@@ -68230,6 +69105,10 @@ msgstr "顯示於財務報表上的文字（例如「營業收入合計」、「
 msgid "Thank you"
 msgstr "感謝"
 
+#: frappe/www/contact.py:48
+msgid "Thank you for reaching out to us. We will get back to you at the earliest."
+msgstr "感謝您的來信，我們將盡快回覆您。"
+
 #: frappe/website/doctype/web_form/templates/web_form.html:158
 msgid "Thank you for spending your valuable time to fill this form"
 msgstr "感謝您花時間填寫此表單"
@@ -68533,6 +69412,11 @@ msgstr "交易日期"
 msgid "The default BOM for that item will be fetched by the system. You can also change the BOM."
 msgstr "系統將取得該物料的預設BOM，也可手動修改"
 
+#: frappe/core/doctype/doctype/doctype.py:1433
+#, python-brace-format
+msgid "The default value for the Check field {0} must be either '0' or '1'"
+msgstr "核取方塊欄位 {0} 的預設值必須是 '0' 或 '1'"
+
 #: banking/src/pages/BankStatementImporter.tsx:200
 msgid "The description of the transaction"
 msgstr "交易說明"
@@ -68558,6 +69442,10 @@ msgstr "檔案已建立並對帳。正在上傳附件…"
 #: frappe/desk/doctype/number_card/number_card.json
 msgid "The document type selected is a child table, so the parent document type is required."
 msgstr "所選文件類型為子表，需指定父文件類型。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:58
+msgid "The email button is enabled for the user in the document."
+msgstr "該單據上的郵件按鈕對此使用者啟用。"
 
 #: erpnext/accounts/doctype/share_transfer/share_transfer.py:177
 #: erpnext/accounts/doctype/share_transfer/share_transfer.py:185
@@ -68845,6 +69733,10 @@ msgstr "允許超訂單量出入庫百分比。如，訂單數量100個，容差
 msgid "The percentage you are allowed to transfer more against the quantity ordered. For example, if you have ordered 100 units, and your Allowance is 10%, then you are allowed transfer 110 units."
 msgstr "允許超訂單需求量發料百分比。例如需求100個，最多允許超10％，則最多可發料110個"
 
+#: frappe/core/page/permission_manager/permission_manager_help.html:53
+msgid "The print button is enabled for the user in the document."
+msgstr "該單據上的列印按鈕對此使用者啟用。"
+
 #: frappe/website/doctype/personal_data_deletion_request/personal_data_deletion_request.py:399
 #, python-brace-format
 msgid "The process for deletion of {0} data associated with {1} has been initiated."
@@ -68955,6 +69847,11 @@ msgstr "股份已經存在"
 msgid "The shares don't exist with the {0}"
 msgstr "股份不存在{0}"
 
+#: erpnext/stock/stock_ledger.py:866
+#, python-brace-format
+msgid "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate. For more details, please read the <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>documentation<a>."
+msgstr "物料 {0} 在 {1} 倉庫於 {2} 時庫存為負。您應在 {4} 日期與 {5} 時間之前建立一筆正數分錄 {3} 才能繼續。"
+
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:742
 #, python-brace-format
 msgid "The stock has been reserved for the following Items and Warehouses, un-reserve the same to {0} the Stock Reconciliation: <br /><br /> {1}"
@@ -69015,6 +69912,38 @@ msgstr "上傳的檔案似乎不是有效的MT940格式。"
 #: erpnext/edi/doctype/code_list/code_list_import.py:40
 msgid "The uploaded file does not match the selected Code List."
 msgstr "上傳檔案與所選程式碼表不匹配"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:43
+msgid "The user can create a new Item but cannot edit existing items."
+msgstr "使用者可建立新物料，但不能編輯既有物料。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:48
+msgid "The user can delete Draft / Cancelled documents."
+msgstr "使用者可刪除草稿／已取消的單據。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:68
+msgid "The user can export report data."
+msgstr "使用者可匯出報表資料。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:73
+msgid "The user can import new records or update existing data for the document."
+msgstr "使用者可為該單據匯入新紀錄或更新既有資料。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:28
+msgid "The user can select a Customer in Sales Order but cannot open the Customer master."
+msgstr "使用者可在銷售訂單中選擇客戶，但不能開啟客戶主檔。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:78
+msgid "The user can share document access with another user."
+msgstr "使用者可與其他使用者分享單據存取權。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:38
+msgid "The user can update a customer or any other fields in an existing Sales Order but cannot create a new Sales Order."
+msgstr "使用者可更新既有銷售訂單中的客戶或其他欄位，但不能建立新的銷售訂單。"
+
+#: frappe/core/page/permission_manager/permission_manager_help.html:33
+msgid "The user can view Sales Invoices but cannot modify any field values in them."
+msgstr "使用者可檢視銷售發票，但不能修改其中任何欄位值。"
 
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.js:10
 msgid "The user cannot submit the Serial and Batch Bundle manually"
@@ -69417,6 +70346,14 @@ msgstr "本季"
 msgid "This Sales Order has been fully subcontracted."
 msgstr "本銷售訂單已完全外包。"
 
+#: frappe/website/doctype/web_form_request/web_form_request.py:59
+msgid "This Web Form Request has already been used"
+msgstr "此網頁表單請求已被使用"
+
+#: frappe/website/doctype/web_form_request/web_form_request.py:62
+msgid "This Web Form Request has expired"
+msgstr "此網頁表單請求已過期"
+
 #: frappe/public/js/frappe/ui/filters/filter.js:675
 msgid "This Week"
 msgstr "本週"
@@ -69659,6 +70596,11 @@ msgstr "這是不能被編輯的樹形結構的根結點。"
 #: erpnext/setup/doctype/territory/territory.js:22
 msgid "This is a root territory and cannot be edited."
 msgstr "這是不能被編輯的樹形結構的根結點。"
+
+#: frappe/public/js/frappe/views/reports/query_report.js:802
+#, python-brace-format
+msgid "This is a snapshot report generated {0}."
+msgstr "這是於 {0} 產生的快照報表。"
 
 #: frappe/utils/password_strength.py:158
 msgid "This is a top-10 common password."
@@ -70916,6 +71858,10 @@ msgstr "太多的列。匯出報表，並使用電子表格應用程式進行列
 #, python-brace-format
 msgid "Too many queued background jobs ({0}). Please retry after some time."
 msgstr "背景作業佇列過長({0})，請稍後重試"
+
+#: frappe/templates/includes/login/login.js:330
+msgid "Too many requests. Please try again later."
+msgstr "請求次數過多，請稍後再試。"
 
 #: frappe/core/doctype/user/user.py:1111
 msgid "Too many users signed up recently, so the registration is disabled. Please try back in an hour"
@@ -72359,6 +73305,10 @@ msgstr "觸發快取"
 msgid "Trigger on valid methods like \"before_insert\", \"after_update\", etc (will depend on the DocType selected)"
 msgstr "在有效的方法如：“before_insert”，“after_update”觸發（取決於所選的單據類型）"
 
+#: frappe/public/js/frappe/ui/keyboard.js:210
+msgid "Trigger primary action"
+msgstr "觸發主要動作"
+
 #: frappe/custom/doctype/customize_form/customize_form.js:153
 msgid "Trim Table"
 msgstr "精簡表格"
@@ -72496,6 +73446,11 @@ msgstr "輸入標題"
 #: frappe/templates/discussions/discussions.js:341
 msgid "Type your reply here..."
 msgstr "在此輸入回覆..."
+
+#: frappe/public/js/frappe/ui/awesomplete.js:7
+#, python-brace-format
+msgid "Type {0} or more characters for results."
+msgstr "請輸入 {0} 個以上的字元以顯示結果。"
 
 #: frappe/core/doctype/data_export/exporter.py:144
 msgid "Type:"
@@ -72844,6 +73799,10 @@ msgstr "未來{0}天內未找到工序{1}的可用時段，請在{2}中增加'�
 msgid "Unable to find variable:"
 msgstr "無法找到變數："
 
+#: frappe/public/js/frappe/form/controls/attachment_gallery.js:43
+msgid "Unable to load attachments."
+msgstr "無法載入附件。"
+
 #: frappe/public/js/frappe/ui/capture.js:339
 msgid "Unable to load camera."
 msgstr "無法載入相機。"
@@ -73102,6 +74061,11 @@ msgstr "未付"
 msgid "Unpaid and Discounted"
 msgstr "已貼現未付"
 
+#: frappe/public/js/frappe/ui/toolbar/search.js:696
+#: frappe/public/js/frappe/ui/toolbar/search.js:698
+msgid "Unpin"
+msgstr "取消釘選"
+
 #: erpnext/manufacturing/doctype/downtime_entry/downtime_entry.json
 msgid "Unplanned machine maintenance"
 msgstr "非計畫機器保養"
@@ -73266,6 +74230,15 @@ msgstr "退訂該電子郵件"
 msgid "Unsubscribed"
 msgstr "已退訂"
 
+#: erpnext/accounts/doctype/financial_report_template/financial_report_engine.py:257
+msgid "Unsupported Feature"
+msgstr "不支援的功能"
+
+#: frappe/desk/query_report.py:496
+#, python-brace-format
+msgid "Unsupported file format: {0}"
+msgstr "不支援的檔案格式：{0}"
+
 #: frappe/database/query.py:1171
 #, python-brace-format
 msgid "Unsupported function or operator: {0}"
@@ -73356,6 +74329,10 @@ msgstr "更新修訂後單據編號方式"
 #: erpnext/selling/doctype/sales_order/sales_order.json
 msgid "Update Auto Repeat Reference"
 msgstr "更新自動重複參考"
+
+#: frappe/public/js/frappe/ui/toolbar/about.js:127
+msgid "Update Available"
+msgstr "有可用更新"
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:23
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.json
@@ -73534,6 +74511,11 @@ msgstr "新溝通時更新時間戳"
 msgid "Update {0} records"
 msgstr "更新{0}個單據"
 
+#: frappe/public/js/frappe/form/grid.js:1233
+#, python-brace-format
+msgid "Update {0} rows"
+msgstr "更新 {0} 列"
+
 #: frappe/core/doctype/comment/comment.json
 #: frappe/core/doctype/permission_log/permission_log.json
 #: frappe/public/js/frappe/web_form/web_form.js:453
@@ -73560,6 +74542,11 @@ msgstr "由生產任務單工時記錄表自動更新(分鐘)"
 #, python-brace-format
 msgid "Updated {0} Financial Report Row(s) with new category name"
 msgstr "已以新類別名稱更新 {0} 列財務報表列"
+
+#: frappe/public/js/frappe/form/grid.js:1226
+#, python-brace-format
+msgid "Updated {0} selected {1}. Save the form to keep changes."
+msgstr "已更新所選的 {0} 筆 {1}。請儲存表單以保留變更。"
 
 #: frappe/utils/response.py:365
 msgid "Updating"
@@ -73605,6 +74592,10 @@ msgstr "更新命名系列選項"
 #: frappe/public/js/frappe/form/toolbar.js:144
 msgid "Updating related fields..."
 msgstr "正在更新相關欄位..."
+
+#: frappe/desk/doctype/global_search_settings/global_search_settings.js:38
+msgid "Updating search index"
+msgstr "正在更新搜尋索引"
 
 #: frappe/desk/doctype/bulk_update/bulk_update.py:126
 #, python-brace-format
@@ -73832,6 +74823,10 @@ msgstr "用幾個字，避免常用短語。"
 msgid "Use a name that is different from previous project name"
 msgstr "使用與之前專案名稱不同的名稱"
 
+#: frappe/public/js/frappe/ui/toolbar/search.js:134
+msgid "Use ampersand to match multiple terms"
+msgstr "使用 & 符號可同時比對多個關鍵字"
+
 #: frappe/email/doctype/email_account/email_account.json
 msgid "Use different Email ID"
 msgstr "使用別的信箱帳號"
@@ -73852,6 +74847,10 @@ msgstr "使用舊版預算控管邏輯"
 msgid "Use legacy controller for Period Closing Voucher"
 msgstr "期末結轉憑單使用舊版邏輯"
 
+#: frappe/www/update-password.html:63
+msgid "Use minimum of 8 characters(case sensitive) with at least one number or special character."
+msgstr "請使用至少 8 個字元（區分大小寫），並包含至少一個數字或特殊符號。"
+
 #: frappe/model/db_query.py:517
 msgid "Use of sub-query or function is restricted"
 msgstr "子查詢或函式的使用受到限制"
@@ -73859,6 +74858,14 @@ msgstr "子查詢或函式的使用受到限制"
 #: erpnext/selling/doctype/selling_settings/selling_settings.json
 msgid "Use prices from Default Price List as fallback"
 msgstr "以預設價目表價格作為備援"
+
+#: frappe/www/update-password.html:20
+msgid "Use strong passwords."
+msgstr "請使用強度足夠的密碼。"
+
+#: frappe/templates/emails/verification_code.html:2
+msgid "Use the code below to complete your sign-in."
+msgstr "請使用下方驗證碼完成登入。"
 
 #: frappe/printing/page/print/print.js:306
 msgid "Use the new Print Format Builder"
@@ -74943,6 +75950,10 @@ msgstr "驗證連結有效期間"
 msgid "Verification Token"
 msgstr "驗證權杖"
 
+#: frappe/templates/emails/verification_code.html:1
+msgid "Verification code"
+msgstr "驗證碼"
+
 #: frappe/templates/includes/login/login.js:421
 msgid "Verification code email not sent. Please contact Administrator."
 msgstr "驗證碼郵件未傳送，請聯絡管理員"
@@ -75068,6 +76079,10 @@ msgstr "檢視單據"
 #: frappe/core/doctype/user/user.js:151
 msgid "View Doctype Permissions"
 msgstr "檢視文件類型權限"
+
+#: frappe/public/js/frappe/form/info_card.js:50
+msgid "View Documentation"
+msgstr "檢視說明文件"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.js:248
 msgid "View Exchange Gain/Loss Journals"
@@ -75295,6 +76310,10 @@ msgstr "拜訪"
 #: frappe/desk/doctype/desktop_settings/desktop_settings.js:6
 msgid "Visit Desktop"
 msgstr "訪問桌面"
+
+#: frappe/public/js/frappe/ui/toolbar/about.js:50
+msgid "Visit Frappe Support Portal"
+msgstr "前往 Frappe 支援入口網站"
 
 #: frappe/website/doctype/website_route_meta/website_route_meta.js:7
 msgid "Visit Web Page"
@@ -75880,6 +76899,10 @@ msgstr "我們已收到您的請求，要求您下載與{1}相關聯的{0}資料
 msgid "We look forward to meeting you"
 msgstr "我們期待與您見面"
 
+#: frappe/templates/emails/password_reset.html:3
+msgid "We received a request to reset the password for your account. Click the button below to set a new password."
+msgstr "我們收到重設您帳號密碼的請求。請點擊下方按鈕設定新密碼。"
+
 #: banking/src/pages/BankStatementImporter.tsx:169
 msgid "We support uploading CSV, XLSX, XLS and PDF files. Please make sure the file contains the correct columns."
 msgstr "我們支援上傳 CSV、XLSX、XLS 與 PDF 檔案。請確保檔案包含正確的欄位。"
@@ -75940,6 +76963,14 @@ msgstr "網頁表單列表欄位"
 #: frappe/website/doctype/web_form_request/web_form_request.json
 msgid "Web Form Request"
 msgstr "網頁表單請求"
+
+#: frappe/website/doctype/web_form_request/web_form_request.py:129
+msgid "Web Form Request key is required"
+msgstr "網頁表單請求金鑰為必填"
+
+#: frappe/website/doctype/web_form_request/web_form_request.js:15
+msgid "Web Form Request link copied"
+msgstr "網頁表單請求連結已複製"
 
 #: frappe/website/doctype/web_form_request/web_form_request.json
 #: frappe/website/doctype/web_form_request/web_form_request.py:98
@@ -76193,6 +77224,10 @@ msgstr "星期三"
 msgid "Week"
 msgstr "周"
 
+#: frappe/public/js/frappe/ui/naming_series.js:102
+msgid "Week of the year"
+msgstr "週次"
+
 #: erpnext/selling/report/sales_analytics/sales_analytics.py:457
 #: erpnext/stock/report/stock_analytics/stock_analytics.py:121
 #, python-brace-format
@@ -76312,6 +77347,11 @@ msgstr "歡迎來到 {0} 工作區"
 #, python-brace-format
 msgid "Welcome to {0}"
 msgstr "歡迎{0}"
+
+#: frappe/www/login.html:120 frappe/www/login.html:136
+#: frappe/www/login.html:195
+msgid "Welcome! Please sign in to continue."
+msgstr "歡迎！請登入以繼續。"
 
 #: erpnext/templates/pages/help.html:12
 msgid "What do you need help with?"
@@ -77164,6 +78204,14 @@ msgstr "年度名稱"
 msgid "Year Start Date"
 msgstr "年度開始日期"
 
+#: frappe/public/js/frappe/ui/naming_series.js:99
+msgid "Year in 2 digits"
+msgstr "西元年（2 位數）"
+
+#: frappe/public/js/frappe/ui/naming_series.js:98
+msgid "Year in 4 digits"
+msgstr "西元年（4 位數）"
+
 #: erpnext/setup/doctype/employee_education/employee_education.json
 msgid "Year of Passing"
 msgstr "畢業年份"
@@ -77308,6 +78356,10 @@ msgstr "你不允許傳送與此單據相關的電子郵件"
 msgid "You are not allowed to update as per the conditions set in {} Workflow."
 msgstr "根據{}工作流程設定的條件，您無權更新"
 
+#: frappe/desk/doctype/event/event.py:249
+msgid "You are not allowed to update attendance for another user."
+msgstr "您不得更新其他使用者的出勤紀錄。"
+
 #: frappe/website/doctype/web_form/web_form.py:767
 msgid "You are not allowed to update this Web Form Document"
 msgstr "你不允許更新此Web表單"
@@ -77409,6 +78461,10 @@ msgstr "也可將{0}貼上到瀏覽器"
 msgid "You can also set default CWIP account in Company {}"
 msgstr "您還可以在公司{}主資料中設定預設在建工程科目"
 
+#: frappe/public/js/frappe/ui/naming_series.js:92
+msgid "You can also use variables in the series name by putting them between (.) dots"
+msgstr "也可以在編號名稱中使用變數，將變數置於兩個句點 (.) 之間"
+
 #: frappe/templates/emails/user_invitation_expired.html:4
 msgid "You can ask your team to resend the invitation if you'd still like to join."
 msgstr "若您仍希望加入，可請團隊重新傳送邀請。"
@@ -77443,6 +78499,10 @@ msgstr "若確認安全可手動移除鎖：{}"
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:718
 msgid "You can not enter current voucher in 'Against Journal Entry' column"
 msgstr "您不能在“對日記帳憑證”列中選擇此憑證。"
+
+#: frappe/website/doctype/discussion_topic/discussion_topic.py:37
+msgid "You can only edit your own replies."
+msgstr "您只能編輯自己的回覆。"
 
 #: erpnext/accounts/doctype/subscription/subscription.py:207
 msgid "You can only have Plans with the same billing cycle in a Subscription"
@@ -77663,11 +78723,19 @@ msgstr "您已將{0}改為{1}"
 msgid "You created this"
 msgstr "你建立了本單據"
 
+#: frappe/desk/form/activity.py:98
+msgid "You created this document"
+msgstr "您建立了此單據"
+
 #: frappe/public/js/frappe/form/footer/version_timeline_content_builder.js:345
 #, python-brace-format
 msgctxt "Form timeline"
 msgid "You created this document {0}"
 msgstr "您於{0}建立本文件"
+
+#: frappe/integrations/frappe_providers/cloud_settings.py:125
+msgid "You do not have access to Cloud Settings for this site."
+msgstr "您沒有此站台雲端設定的存取權。"
 
 #: erpnext/accounts/doctype/payment_reconciliation/payment_reconciliation.py:168
 #, python-brace-format
@@ -77697,10 +78765,19 @@ msgstr "您沒有權限存取子表欄位：{0}"
 msgid "You do not have permission to access field: {0}"
 msgstr "您無權存取欄位：{0}"
 
+#: frappe/core/doctype/file/file.py:234
+msgid "You do not have permission to access this file"
+msgstr "您沒有存取此檔案的權限"
+
 #: frappe/desk/query_report.py:1157
 #, python-brace-format
 msgid "You do not have permission to access {0}: {1}."
 msgstr "您無權存取{0}：{1}。"
+
+#: frappe/core/doctype/deleted_document/deleted_document.py:52
+#, python-brace-format
+msgid "You do not have permission to create or restore documents of type {0}."
+msgstr "您沒有建立或還原 {0} 類型單據的權限。"
 
 #: erpnext/accounts/doctype/bank_statement_import_log/bank_statement_import_log.py:82
 msgid "You do not have permission to import and submit bank transactions"
@@ -77710,6 +78787,10 @@ msgstr "您沒有匯入並提交銀行交易的權限"
 #: erpnext/accounts/doctype/bank_statement_import_log/bank_statement_import_log.py:77
 msgid "You do not have permission to import bank transactions"
 msgstr "您沒有匯入銀行交易的權限"
+
+#: frappe/core/doctype/deleted_document/deleted_document.py:57
+msgid "You do not have permission to restore this document."
+msgstr "您沒有還原此單據的權限。"
 
 #: frappe/public/js/frappe/form/form.js:1001
 msgid "You do not have permissions to cancel all linked documents."
@@ -77743,14 +78824,28 @@ msgstr "您無權存取{0}文件類型"
 msgid "You don't have permission to access this file"
 msgstr "您沒有權限存取該檔案"
 
+#: frappe/desk/reportview.py:341
+msgid "You don't have permission to create Report records."
+msgstr "您沒有建立報表紀錄的權限。"
+
 #: erpnext/controllers/accounts_controller.py:4505
 msgid "You don't have permission to create a Company Address. Please contact your System Manager."
 msgstr "您沒有建立公司地址的權限。請聯絡您的系統管理員。"
+
+#: frappe/desk/reportview.py:344
+#, python-brace-format
+msgid "You don't have permission to create report for {0}"
+msgstr "您沒有為 {0} 建立報表的權限"
 
 #: frappe/desk/query_report.py:51
 #, python-brace-format
 msgid "You don't have permission to get a report on: {0}"
 msgstr "你沒有權限獲得{0}的報表"
+
+#: frappe/utils/file_manager.py:411
+#, python-brace-format
+msgid "You don't have permission to read/attach the file {0}."
+msgstr "您沒有讀取／附加檔案 {0} 的權限。"
 
 #: erpnext/controllers/accounts_controller.py:4485
 msgid "You don't have permission to update Company details. Please contact your System Manager."
@@ -77862,6 +78957,10 @@ msgstr "請求過多觸發速率限制，請稍後重試"
 msgid "You last edited this"
 msgstr "你最新修訂了本單據"
 
+#: frappe/desk/form/activity.py:126
+msgid "You last edited this document"
+msgstr "您最後編輯了此單據"
+
 #: frappe/public/js/frappe/widgets/widget_dialog.js:352
 msgid "You must add atleast one link."
 msgstr "必須至少新增一個連結"
@@ -77869,6 +78968,11 @@ msgstr "必須至少新增一個連結"
 #: frappe/website/doctype/web_form/web_form.py:1153
 msgid "You must be logged in to use this form."
 msgstr "必須登入才能使用此表單"
+
+#: frappe/website/doctype/web_form/web_form.py:761
+#: frappe/website/doctype/web_form/web_form.py:978
+msgid "You must login to use this form"
+msgstr "您必須登入才能使用此表單"
 
 #: erpnext/selling/page/point_of_sale/pos_controller.js:734
 msgid "You must select a customer before adding an item."
@@ -77878,6 +78982,10 @@ msgstr "新增物料前需先選擇客戶"
 #, python-brace-format
 msgid "You need the '{0}' permission on {1} {2} to perform this action."
 msgstr "執行此操作需要{1} {2}的'{0}'權限"
+
+#: frappe/desk/doctype/workspace/workspace.py:347
+msgid "You need the Workspace Manager role to edit this workspace."
+msgstr "您需要工作區管理員角色才能編輯此工作區。"
 
 #: frappe/desk/doctype/workspace/workspace.py:141
 #: frappe/desk/doctype/workspace_sidebar/workspace_sidebar.py:70
@@ -77954,6 +79062,10 @@ msgstr "您需要{0} {1}的寫入權限才能合併"
 msgid "You need write permission on {0} {1} to rename"
 msgstr "您需要{0} {1}的寫入權限才能重新命名"
 
+#: frappe/utils/file_manager.py:402
+msgid "You need write permissions to add attachments to this record."
+msgstr "您需要寫入權限才能為此紀錄新增附件。"
+
 #: frappe/client.py:518
 #, python-brace-format
 msgid "You need {0} permission to fetch values from {1} {2}"
@@ -78014,6 +79126,10 @@ msgstr "您檢視了此內容"
 #: frappe/public/js/frappe/router.js:647
 msgid "You will be redirected to:"
 msgstr "您將被重定向至："
+
+#: frappe/templates/emails/user_invitation.html:1
+msgid "You've been invited"
+msgstr "您收到了邀請"
 
 #: frappe/core/doctype/user_invitation/user_invitation.py:112
 #, python-brace-format
@@ -78080,6 +79196,10 @@ msgstr "您的帳戶已被鎖定，並將在{0}秒後恢復"
 msgid "Your assignment on {0} {1} has been removed by {2}"
 msgstr "{2}移除了您在{0} {1}上的分配"
 
+#: frappe/integrations/google_oauth.py:204
+msgid "Your authorization attempt is invalid or has expired. Please try again."
+msgstr "您的授權嘗試無效或已過期，請重試。"
+
 #: frappe/core/doctype/file/file.js:94
 msgid "Your browser does not support the audio element."
 msgstr "您的瀏覽器不支援音訊元素"
@@ -78124,6 +79244,14 @@ msgstr "您加入{0}的邀請已被站點管理員取消。"
 msgid "Your invitation to join {0} has expired."
 msgstr "您加入{0}的邀請已過期。"
 
+#: frappe/templates/emails/new_user.html:8
+msgid "Your login ID is:"
+msgstr "您的登入帳號是："
+
+#: frappe/utils/oauth.py:232
+msgid "Your login attempt is invalid or has expired. Please try again."
+msgstr "您的登入嘗試無效或已過期，請重試。"
+
 #: frappe/www/update-password.html:196
 msgid "Your new password has been set successfully."
 msgstr "您的新密碼已設定成功"
@@ -78144,6 +79272,10 @@ msgstr "電子郵件頁尾上您的組織名稱和地址。"
 #: frappe/core/doctype/user/user.py:394
 msgid "Your password has been changed and you might have been logged out of all systems.<br>Please contact the Administrator for further assistance."
 msgstr "您的密碼已更改，您可能已從所有系統中登出。<br>請聯絡管理員以取得進一步說明。"
+
+#: frappe/www/update-password.html:122
+msgid "Your password has expired. Please set a new password."
+msgstr "您的密碼已過期，請設定新密碼。"
 
 #: frappe/templates/emails/auto_reply.html:2
 msgid "Your query has been received. We will reply back shortly. If you have any additional information, please reply to this mail."
@@ -78203,6 +79335,11 @@ msgstr "數量為零的明細列"
 msgid "Zip File"
 msgstr "壓縮檔案"
 
+#: frappe/core/doctype/file/file.py:648 frappe/core/doctype/file/file.py:666
+#, python-brace-format
+msgid "Zip file extracts to more than the maximum allowed size of {0} MB"
+msgstr "Zip 檔解壓縮後超過允許的上限 {0} MB"
+
 #: frappe/public/js/frappe/form/footer/version_timeline_content_builder.js:363
 #, python-brace-format
 msgid "[Action taken by {0}]"
@@ -78220,9 +79357,18 @@ msgstr "`允許物料負單價`"
 msgid "`as_iterator` only works with `as_list=True` or `as_dict=True`"
 msgstr "`as_iterator`僅在使用`as_list=True`或`as_dict=True`時有效"
 
+#: frappe/custom/doctype/property_setter/property_setter.py:154
+msgid "`doctype` and `fieldname` are required for deleting property setters."
+msgstr "刪除屬性設定需要提供 `doctype` 與 `fieldname`。"
+
 #: frappe/utils/background_jobs.py:121
 msgid "`job_id` paramater is required for deduplication."
 msgstr "去重需要`job_id`引數"
+
+#: frappe/desk/form/activity.py:472
+#, python-brace-format
+msgid "added {0} row(s) to {1}"
+msgstr "已在 {1} 新增 {0} 列"
 
 #: erpnext/stock/stock_ledger.py:2091
 msgid "after"
@@ -78239,6 +79385,11 @@ msgstr "修訂"
 #: frappe/public/js/frappe/utils/utils.js:402 frappe/utils/data.py:1574
 msgid "and"
 msgstr "和"
+
+#: frappe/public/js/frappe/ui/toolbar/search.js:897
+#, python-brace-format
+msgid "and {0} more"
+msgstr "另有 {0} 筆"
 
 #: erpnext/edi/doctype/code_list/code_list_import.js:58
 msgid "as Code"
@@ -78312,6 +79463,11 @@ msgstr "取消了本單據"
 msgid "cannot be greater than 100"
 msgstr "不能大於100"
 
+#: frappe/desk/form/activity.py:553
+#, python-brace-format
+msgid "changed {0}"
+msgstr "已變更 {0}"
+
 #: frappe/printing/doctype/print_format/print_format.json
 #: frappe/printing/doctype/print_settings/print_settings.json
 msgid "chrome"
@@ -78320,6 +79476,11 @@ msgstr "Chrome瀏覽器"
 #: frappe/templates/includes/list/filters.html:19
 msgid "clear"
 msgstr "清除"
+
+#: frappe/desk/form/activity.py:546
+#, python-brace-format
+msgid "cleared {0}"
+msgstr "已清除 {0}"
 
 #: frappe/public/js/frappe/form/templates/timeline_message_box.html:35
 msgid "commented"
@@ -78409,6 +79570,10 @@ msgstr "已應用折扣"
 msgid "doc_type"
 msgstr "文件類型"
 
+#: frappe/public/js/frappe/ui/toolbar/search.js:134
+msgid "e.g."
+msgstr "例如"
+
 #: erpnext/accounts/doctype/coupon_code/coupon_code.json
 msgid "e.g. \"Summer Holiday 2019 Offer 20\""
 msgstr "如，2020中秋促銷"
@@ -78491,9 +79656,17 @@ msgstr "fairlogin"
 msgid "fieldname"
 msgstr "欄位名稱"
 
+#: frappe/public/js/frappe/ui/naming_series.js:104
+msgid "fieldname on the document e.g."
+msgstr "單據上的欄位名稱，例如"
+
 #: frappe/core/doctype/rq_job/rq_job.json
 msgid "finished"
 msgstr "已完成"
+
+#: frappe/public/js/frappe/ui/toolbar/search.js:1157
+msgid "found"
+msgstr "找到"
 
 #: erpnext/accounts/doctype/currency_exchange_settings/currency_exchange_settings.json
 msgid "frankfurter.dev"
@@ -78792,6 +79965,11 @@ msgstr "已核銷"
 msgid "red"
 msgstr "紅色"
 
+#: frappe/desk/form/activity.py:473
+#, python-brace-format
+msgid "removed {0} row(s) from {1}"
+msgstr "已自 {1} 移除 {0} 列"
+
 #: frappe/model/rename_doc.py:206
 #, python-brace-format
 msgid "renamed from {0} to {1}"
@@ -78871,6 +80049,16 @@ msgstr "已排程"
 #: frappe/core/doctype/permission_inspector/permission_inspector.json
 msgid "select"
 msgstr "選擇"
+
+#: frappe/desk/form/activity.py:560
+#, python-brace-format
+msgid "set {0} to"
+msgstr "已將 {0} 設為"
+
+#: frappe/desk/form/activity.py:512
+#, python-brace-format
+msgid "set {0} to {1} in row #{2}"
+msgstr "已將第 {2} 列的 {0} 設為 {1}"
 
 #: frappe/core/doctype/permission_inspector/permission_inspector.json
 msgid "share"
@@ -78971,6 +80159,14 @@ msgstr "關閉"
 msgid "to navigate"
 msgstr "導航"
 
+#: frappe/public/js/frappe/ui/toolbar/search.js:138
+msgid "to open Awesome Bar"
+msgstr "開啟快捷搜尋列"
+
+#: frappe/public/js/frappe/ui/toolbar/awesome_bar.js:61
+msgid "to open Global Search"
+msgstr "開啟全域搜尋"
+
 #: frappe/public/js/frappe/ui/toolbar/awesome_bar.js:53
 msgid "to select"
 msgstr "選擇"
@@ -79018,6 +80214,11 @@ msgstr "已將專案 {0} 的已出貨數量更新為 {1}"
 #, python-brace-format
 msgid "updated to {0}"
 msgstr "更新{0}"
+
+#: frappe/desk/form/activity.py:544
+#, python-brace-format
+msgid "updated {0}"
+msgstr "已更新 {0}"
 
 #: frappe/public/js/frappe/ui/filters/filter.js:363
 msgid "use % as wildcard"
@@ -79271,6 +80472,12 @@ msgstr "{0}地圖"
 #, python-brace-format
 msgid "{0} Name"
 msgstr "{0}單據編號(名稱)"
+
+#: frappe/public/js/frappe/ui/naming_series.js:291
+#: frappe/public/js/frappe/ui/naming_series.js:435
+#, python-brace-format
+msgid "{0} Naming Series"
+msgstr "{0} 編號規則"
 
 #: frappe/model/base_document.py:1297
 #, python-brace-format
@@ -79533,6 +80740,11 @@ msgstr "{0}將{1}更改為{2}"
 msgid "{0} contains an invalid Fetch From expression, Fetch From can't be self-referential."
 msgstr "{0}包含無效的Fetch From表示式，不能自我引用"
 
+#: frappe/website/doctype/web_form_request/web_form_request.py:110
+#, python-brace-format
+msgid "{0} contains invalid field(s): {1}"
+msgstr "{0} 含有無效欄位：{1}"
+
 #: frappe/public/js/frappe/form/controls/link.js:700
 #, python-brace-format
 msgid "{0} contains {1}"
@@ -79556,6 +80768,11 @@ msgstr "{0}已成功建立"
 #, python-brace-format
 msgid "{0} created this"
 msgstr "{0} 建立了本單據"
+
+#: frappe/desk/form/activity.py:99
+#, python-brace-format
+msgid "{0} created this document"
+msgstr "{0} 建立了此單據"
 
 #: frappe/public/js/frappe/form/footer/version_timeline_content_builder.js:348
 #, python-brace-format
@@ -79607,6 +80824,11 @@ msgstr "{0} 不屬於公司 {1}。"
 #, python-brace-format
 msgid "{0} does not contain {1}"
 msgstr "{0} 不包含 {1}"
+
+#: frappe/desk/doctype/notification_type/notification_type.py:89
+#, python-brace-format
+msgid "{0} does not exist"
+msgstr "{0} 不存在"
 
 #: frappe/website/doctype/website_settings/website_settings.py:96
 #: frappe/website/doctype/website_settings/website_settings.py:116
@@ -79726,6 +80948,11 @@ msgstr "{1}行中的{0}"
 #, python-brace-format
 msgid "{0} in row {1} cannot have both URL and child items"
 msgstr "行{1}中的{0}不能同時有URL和子項"
+
+#: frappe/desk/doctype/notification_type/notification_type.py:42
+#, python-brace-format
+msgid "{0} is a built-in Notification Type and cannot be deleted. Disable it instead."
+msgstr "{0} 是內建的通知類型，無法刪除。請改為停用。"
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.py:463
 #, python-brace-format
@@ -79994,6 +81221,11 @@ msgstr "{0}不是物料{2}的屬性{1}的有效值"
 msgid "{0} is not a valid Workflow State. Please update your Workflow and try again."
 msgstr "{0}不是有效的工作流程狀態。請更新您的工作流程，然後重試。"
 
+#: frappe/desk/calendar.py:62
+#, python-brace-format
+msgid "{0} is not a valid field of {1}"
+msgstr "{0} 不是 {1} 的有效欄位"
+
 #: frappe/permissions.py:845
 #, python-brace-format
 msgid "{0} is not a valid parent DocType for {1}"
@@ -80189,6 +81421,11 @@ msgstr "{0} 種語言被標示為預設語言。請只選擇其中一種。"
 msgid "{0} last edited this"
 msgstr "{0} 最新修訂了本單據"
 
+#: frappe/desk/form/activity.py:127
+#, python-brace-format
+msgid "{0} last edited this document"
+msgstr "{0} 最後編輯了此單據"
+
 #: frappe/desk/form/activity.py:224
 #, python-brace-format
 msgid "{0} liked"
@@ -80273,6 +81510,11 @@ msgstr "{0}必須是{1}{2}"
 #, python-brace-format
 msgid "{0} must begin and end with a letter and can only contain letters, hyphen or underscore."
 msgstr "{0}必須以字母開頭和結尾，僅可包含字母、連字元或下劃線"
+
+#: frappe/desk/doctype/notification_type/notification_type.py:95
+#, python-brace-format
+msgid "{0} never sends email, so it cannot be enabled for users."
+msgstr "{0} 不會寄送郵件，因此無法為使用者啟用。"
 
 #: frappe/workflow/doctype/workflow/workflow.py:92
 #, python-brace-format
@@ -80392,6 +81634,11 @@ msgstr "{0} 個受限單據"
 msgid "{0} restricted documents"
 msgstr "{0} 個受限單據"
 
+#: frappe/public/js/frappe/ui/awesomplete.js:14
+#, python-brace-format
+msgid "{0} results found"
+msgstr "找到 {0} 筆結果"
+
 #: frappe/public/js/frappe/roles_editor.js:90
 #, python-brace-format
 msgid "{0} role does not have permission on any doctype"
@@ -80504,6 +81751,11 @@ msgstr "倉庫 {2} 中物料 {1} 已被預留了{0} ，請取消預留後再 {3}
 msgid "{0} units of Item {1} is not available in any of the warehouses."
 msgstr "物料 {1} 缺貨數量 {0}"
 
+#: erpnext/stock/doctype/pick_list/pick_list.py:1113
+#, python-brace-format
+msgid "{0} units of Item {1} is not available in any of the warehouses. Other Pick Lists exist for this item."
+msgstr "所有倉庫皆無足夠的物料 {1}（需 {0} 單位）。此物料尚有其他揀貨單存在。"
+
 #: erpnext/stock/doctype/stock_ledger_entry/stock_ledger_entry.py:145
 #, python-brace-format
 msgid "{0} units of {1} are required in {2} with the inventory dimension: {3} on {4} {5} for {6} to complete the transaction."
@@ -80554,6 +81806,11 @@ msgstr "已選擇{0}個值"
 #, python-brace-format
 msgid "{0} variants created."
 msgstr "新建了{0}個多規格物料。"
+
+#: erpnext/accounts/doctype/financial_report_template/financial_report_engine.py:266
+#, python-brace-format
+msgid "{0} view is currently unsupported in Custom Financial Report."
+msgstr "自訂財務報表目前不支援 {0} 檢視。"
 
 #: frappe/desk/form/activity.py:372
 #: frappe/public/js/frappe/form/footer/form_timeline.js:184
@@ -80709,6 +81966,11 @@ msgstr "待付款源單據 {0} {1} 科目 {2} 與當前收付款憑證科目 {3}
 #, python-brace-format
 msgid "{0} {1} is blocked and on hold until {2}."
 msgstr "{0} {1} 該專案已被暫停並擱置，直至 {2}。"
+
+#: erpnext/accounts/doctype/journal_entry/journal_entry.py:915
+#, python-brace-format
+msgid "{0} {1} is blocked."
+msgstr "{0} {1} 已封鎖。"
 
 #: erpnext/controllers/selling_controller.py:494
 #: erpnext/controllers/subcontracting_controller.py:1174
@@ -80906,6 +82168,11 @@ msgstr "{0}，第{1}行"
 msgid "{0}, complete the operation {1} before the operation {2}."
 msgstr "{0}，在工序 {2} 前請先完成工序 {1}"
 
+#: frappe/public/js/frappe/ui/awesomplete.js:22
+#, python-brace-format
+msgid "{0}, list item {1} of {2}"
+msgstr "{0}，第 {1} 項，共 {2} 項"
+
 #: erpnext/selling/report/sales_person_wise_transaction_summary/sales_person_wise_transaction_summary.py:61
 #, python-brace-format
 msgid "{0}, {1} or {2} are the only allowed options."
@@ -80997,6 +82264,11 @@ msgstr "{0}：欄位名{1}在行{2}中多次出現"
 #, python-brace-format
 msgid "{0}: Fieldtype {1} for {2} cannot be unique"
 msgstr "{0}：{2}的欄位類型{1}不能是唯一的"
+
+#: frappe/website/doctype/web_form/web_form.py:121
+#, python-brace-format
+msgid "{0}: Link field cannot reference DocType {1} without Guest read permission"
+msgstr "{0}：連結欄位無法參照未開放訪客讀取權限的單據類型 {1}"
 
 #: frappe/core/doctype/doctype/doctype.py:1861
 #, python-brace-format

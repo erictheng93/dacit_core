@@ -2923,3 +2923,906 @@ msgstr "在此設定篩選條件。範例：\n\n[{\n\tfieldname: \"company\",\n\
 msgid "Set the path to a whitelisted function that will return the data for the number card in the format:\n\n\n{\n\t\"value\": value,\n\t\"fieldtype\": \"Currency\",\n\t\"route_options\": {\"from_date\": \"2023-05-23\"},\n\t\"route\": [\"query-report\", \"Permitted Documents For User\"]\n}"
 msgstr "設定一個 whitelisted 函式的路徑，該函式須以下列格式回傳數字卡的資料：\n\n\n{\n\t\"value\": value,\n\t\"fieldtype\": \"Currency\",\n\t\"route_options\": {\"from_date\": \"2023-05-23\"},\n\t\"route\": [\"query-report\", \"Permitted Documents For User\"]\n}"
 
+
+# ==========================================================
+# 剩餘缺口人工翻譯（第 1 批）
+# 來源：zh.po 與上游 develop zh_TW 皆無翻譯者，僅能人工補上
+# ==========================================================
+
+msgid "\n\t\t\tThe Batch {0} of an item {1} has negative stock in the warehouse {2}{3}.\n\t\t\tPlease add a stock quantity of {4} to proceed with this entry.\n\t\t\tIf it is not possible to make an adjustment entry, please enable 'Allow Negative Stock for Batch' in the batch {0} or in the Stock Settings to proceed.\n\t\t\tHowever, enabling this setting may lead to negative stock in the system.\n\t\t\tSo please ensure the stock levels are adjusted as soon as possible to maintain the correct valuation rate."
+msgstr "\n\t\t\t物料 {1} 的批號 {0} 在倉庫 {2}{3} 中庫存為負。\n\t\t\t請先增加 {4} 的庫存數量才能繼續此筆分錄。\n\t\t\t若仍要繼續，請取消勾選「{5}」。\n\t\t"
+
+msgid "+ Add Price"
+msgstr "＋ 新增價格"
+
+msgid "Bank Reconciliation"
+msgstr "銀行調節"
+
+msgid "Block a new Sales Invoice when the customer's overdue amount exceeds the Overdue Limit set on the customer."
+msgstr "當客戶逾期金額超過其設定的逾期上限時，禁止開立新的銷售發票。"
+
+msgid "Blocks all further accounting entries on this customer's account. Only users with the frozen-entries role can override.\n"
+msgstr "凍結此客戶科目的所有後續會計分錄。僅具備凍結分錄權限的使用者可覆寫。\n"
+
+msgid "COA Importer"
+msgstr "會計科目表匯入工具"
+
+msgid "Cannot find a default warehouse for item {0}. Please select one in the Update Items dialog, or set a default in the Item Master or in Stock Settings."
+msgstr "找不到物料 {0} 的預設倉庫。請於「更新物料」對話框中選擇，或在物料主檔或庫存設定中設定預設值。"
+
+msgid "Currency filters are currently unsupported in Custom Financial Report."
+msgstr "自訂財務報表目前不支援幣別篩選。"
+
+msgid "Deduction Certificate"
+msgstr "扣繳憑單"
+
+msgid "FX Revaluation"
+msgstr "外幣重評價"
+
+msgid "If you still want to proceed, please disable '{0}' checkbox."
+msgstr "若仍要繼續，請取消勾選「{0}」。"
+
+msgid "Inward Order"
+msgstr "進料訂單"
+
+msgid "Outward Order"
+msgstr "發料訂單"
+
+msgid "Items To Be Received"
+msgstr "待收貨物料"
+
+msgid "Materials To Be Transferred"
+msgstr "待調撥物料"
+
+msgid "Opening Invoice Tool"
+msgstr "期初發票工具"
+
+msgid "Please add atleast one user on Allowed Users to allow Data Synchronization from Frappe CRM site."
+msgstr "請至少在「允許的使用者」中新增一位使用者，才能由 Frappe CRM 站台同步資料。"
+
+msgid "Reconciliation Statement"
+msgstr "調節表"
+
+msgid "Restrict Customer Over Billing"
+msgstr "限制客戶超額請款"
+
+msgid "Row #{0}: {1} is mandatory for the Inventory Dimension {2}."
+msgstr "第 {0} 列：庫存維度 {2} 的 {1} 為必填。"
+
+msgid "Sales Taxes"
+msgstr "銷售稅"
+
+msgid "Shortcut"
+msgstr "捷徑"
+
+msgid "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate. For more details, please read the <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>documentation<a>."
+msgstr "物料 {0} 在 {1} 倉庫於 {2} 時庫存為負。您應在 {4} 日期與 {5} 時間之前建立一筆正數分錄 {3} 才能繼續。"
+
+msgid "Unsupported Feature"
+msgstr "不支援的功能"
+
+msgid "{0} units of Item {1} is not available in any of the warehouses. Other Pick Lists exist for this item."
+msgstr "所有倉庫皆無足夠的物料 {1}（需 {0} 單位）。此物料尚有其他揀貨單存在。"
+
+msgid "{0} view is currently unsupported in Custom Financial Report."
+msgstr "自訂財務報表目前不支援 {0} 檢視。"
+
+msgid "{0} {1} is blocked."
+msgstr "{0} {1} 已封鎖。"
+
+msgid "Allows printing or PDF download of documents."
+msgstr "允許列印單據或下載 PDF。"
+
+msgid "Allows sharing document access with other users."
+msgstr "允許與其他使用者分享單據存取權。"
+
+msgid "Allows the user to access reports related to the document."
+msgstr "允許使用者存取與該單據相關的報表。"
+
+msgid "Allows the user to create new documents."
+msgstr "允許使用者建立新單據。"
+
+msgid "Allows the user to delete documents."
+msgstr "允許使用者刪除單據。"
+
+msgid "Allows the user to edit existing records they have access to."
+msgstr "允許使用者編輯其有權存取的既有紀錄。"
+
+msgid "Allows the user to email from the document."
+msgstr "允許使用者由該單據寄送郵件。"
+
+msgid "Allows the user to export data from the Report view."
+msgstr "允許使用者由報表檢視匯出資料。"
+
+msgid "Allows the user to search and see records."
+msgstr "允許使用者搜尋並檢視紀錄。"
+
+msgid "Allows the user to use Data Import tool to create / update records."
+msgstr "允許使用者以資料匯入工具建立／更新紀錄。"
+
+msgid "Allows the user to view the document."
+msgstr "允許使用者檢視該單據。"
+
+msgid "Allows users to enable the mask property for any field of the respective doctype."
+msgstr "允許使用者為該單據類型的任一欄位啟用遮蔽屬性。"
+
+msgid "Meaning of Different Permission Types"
+msgstr "各種權限類型的意義"
+
+msgid "Error validating \"Ignore User Permissions\""
+msgstr "權限"
+
+msgid "The email button is enabled for the user in the document."
+msgstr "該單據上的郵件按鈕對此使用者啟用。"
+
+msgid "The print button is enabled for the user in the document."
+msgstr "該單據上的列印按鈕對此使用者啟用。"
+
+msgid "The user can create a new Item but cannot edit existing items."
+msgstr "使用者可建立新物料，但不能編輯既有物料。"
+
+msgid "The user can delete Draft / Cancelled documents."
+msgstr "使用者可刪除草稿／已取消的單據。"
+
+msgid "The user can export report data."
+msgstr "使用者可匯出報表資料。"
+
+msgid "The user can import new records or update existing data for the document."
+msgstr "使用者可為該單據匯入新紀錄或更新既有資料。"
+
+msgid "The user can select a Customer in Sales Order but cannot open the Customer master."
+msgstr "使用者可在銷售訂單中選擇客戶，但不能開啟客戶主檔。"
+
+msgid "The user can share document access with another user."
+msgstr "使用者可與其他使用者分享單據存取權。"
+
+msgid "The user can update a customer or any other fields in an existing Sales Order but cannot create a new Sales Order."
+msgstr "使用者可更新既有銷售訂單中的客戶或其他欄位，但不能建立新的銷售訂單。"
+
+msgid "The user can view Sales Invoices but cannot modify any field values in them."
+msgstr "使用者可檢視銷售發票，但不能修改其中任何欄位值。"
+
+msgid "If the user has access to Employee and Report is enabled, they can view Employee-based reports."
+msgstr "若使用者有員工資料的存取權且已啟用報表權限，即可檢視以員工為基礎的報表。"
+
+msgid "If the user enables the mask property for the phone number field, the value will be displayed in a masked format (e.g., 811XXXXXXX)."
+msgstr "若使用者為電話號碼欄位啟用遮蔽屬性，該值將以遮蔽格式顯示（例如 811XXXXXXX）。"
+
+msgid "Error validating \"Ignore User Permissions\""
+msgstr "驗證「忽略使用者權限」時發生錯誤"
+
+msgid "Go to Access Control section"
+msgstr "前往存取控制區段"
+
+msgid "Add Series Prefix"
+msgstr "新增編號前綴"
+
+msgid "Current Series"
+msgstr "目前編號"
+
+msgid "No naming series defined"
+msgstr "尚未定義編號規則"
+
+msgid "Naming Series updated"
+msgstr "編號規則已更新"
+
+msgid "Please add at least one naming series."
+msgstr "請至少新增一組編號規則。"
+
+msgid "Rules for configuring series"
+msgstr "編號規則的設定方式"
+
+msgid "{0} Naming Series"
+msgstr "{0} 編號規則"
+
+msgid "Allowed special characters are '/' and '-'"
+msgstr "允許的特殊字元為 '/' 與 '-'"
+
+msgid "Optionally, set the number of digits in the series using dot (.) followed by hashes (#). For example, '.####' means that the series will have four digits. Default is five digits."
+msgstr "可選擇以句點 (.) 加井字號 (#) 設定流水號位數。例如 '.####' 表示流水號為四位數。"
+
+msgid "You can also use variables in the series name by putting them between (.) dots"
+msgstr "也可以在編號名稱中使用變數，將變數置於兩個句點 (.) 之間"
+
+msgid "Supported Variables:"
+msgstr "支援的變數："
+
+msgid "Day of month"
+msgstr "日"
+
+msgid "Week of the year"
+msgstr "週次"
+
+msgid "Year in 2 digits"
+msgstr "西元年（2 位數）"
+
+msgid "Year in 4 digits"
+msgstr "西元年（4 位數）"
+
+msgid "fieldname on the document e.g."
+msgstr "單據上的欄位名稱，例如"
+
+msgid "Examples:"
+msgstr "範例："
+
+msgid "If the user enables the mask property for the phone number field, the value will be displayed in a masked format (e.g., 811XXXXXXX)."
+msgstr "例如"
+
+
+# --- 剩餘缺口人工翻譯（第 2 批：登入／通知／編輯器）---
+
+msgid "Back to sign in"
+msgstr "返回登入"
+
+msgid "Sign In"
+msgstr "登入"
+
+msgid "Sign Up"
+msgstr "註冊"
+
+msgid "Create Account"
+msgstr "建立帳號"
+
+msgid "Log In to {0}"
+msgstr "登入 {0}"
+
+msgid "Log in to {0}"
+msgstr "登入 {0}"
+
+msgid "Login with password"
+msgstr "以密碼登入"
+
+msgid "Forgot password?"
+msgstr "忘記密碼？"
+
+msgid "Welcome! Please sign in to continue."
+msgstr "歡迎！請登入以繼續。"
+
+msgid "Let's setup your account."
+msgstr "來設定您的帳號。"
+
+msgid "Complete your registration"
+msgstr "完成註冊"
+
+msgid "Click the button below to complete your registration and set a new password."
+msgstr "請點擊下方按鈕完成註冊並設定新密碼。"
+
+msgid "Click the button below to sign in to your account. This link will expire in {0} minutes."
+msgstr "請點擊下方按鈕登入您的帳號。此連結將於 {0} 分鐘後失效。"
+
+msgid "Click below to accept your invitation and get started."
+msgstr "請點擊下方接受邀請並開始使用。"
+
+msgid "You've been invited"
+msgstr "您收到了邀請"
+
+msgid "Invitation cancelled"
+msgstr "邀請已取消"
+
+msgid "Invitation expired"
+msgstr "邀請已過期"
+
+msgid "Invitation resent"
+msgstr "邀請已重新寄送"
+
+msgid "Only pending invitations can be resent"
+msgstr "僅待處理的邀請可以重新寄送"
+
+msgid "Are you sure you want to resend the invitation?"
+msgstr "確定要重新寄送這封邀請嗎？"
+
+msgid "Resend"
+msgstr "重新寄送"
+
+msgid "Send Link"
+msgstr "寄送連結"
+
+msgid "Didn't receive the link?"
+msgstr "沒有收到連結？"
+
+msgid "Or copy and paste this link:"
+msgstr "或複製並貼上此連結："
+
+msgid "Please check your email."
+msgstr "請查看您的電子信箱。"
+
+msgid "Please enter a valid email."
+msgstr "請輸入有效的電子信箱。"
+
+msgid "Please enter your email, we'll send you password reset link"
+msgstr "請輸入您的電子信箱，我們將寄送密碼重設連結給您"
+
+msgid "Email is required."
+msgstr "電子信箱為必填。"
+
+msgid "Full name is required."
+msgstr "姓名為必填。"
+
+msgid "Domain is required."
+msgstr "網域為必填。"
+
+msgid "We received a request to reset the password for your account. Click the button below to set a new password."
+msgstr "我們收到重設您帳號密碼的請求。請點擊下方按鈕設定新密碼。"
+
+msgid "If you did not request a password reset, please ignore this email. Your password will remain unchanged."
+msgstr "若您並未要求重設密碼，請忽略此郵件，您的密碼將維持不變。"
+
+msgid "If you did not request this code, you can safely ignore this email."
+msgstr "若您並未要求此驗證碼，可以安心忽略此郵件。"
+
+msgid "If you didn't request this link, you can ignore this email. Someone may have entered your email address by mistake."
+msgstr "若您並未要求此連結，可以忽略此郵件。可能是有人誤填了您的電子信箱。"
+
+msgid "If this email is registered with us, a download link will be sent to it."
+msgstr "若此電子信箱已在我們這裡註冊，下載連結將寄送至該信箱。"
+
+msgid "Verification code"
+msgstr "驗證碼"
+
+msgid "Use the code below to complete your sign-in."
+msgstr "請使用下方驗證碼完成登入。"
+
+msgid "Your login ID is:"
+msgstr "您的登入帳號是："
+
+msgid "Invalid credentials, try again."
+msgstr "帳號或密碼錯誤，請重試。"
+
+msgid "Your login attempt is invalid or has expired. Please try again."
+msgstr "您的登入嘗試無效或已過期，請重試。"
+
+msgid "Your authorization attempt is invalid or has expired. Please try again."
+msgstr "您的授權嘗試無效或已過期，請重試。"
+
+msgid "Your password has expired. Please set a new password."
+msgstr "您的密碼已過期，請設定新密碼。"
+
+msgid "Use minimum of 8 characters(case sensitive) with at least one number or special character."
+msgstr "請使用至少 8 個字元（區分大小寫），並包含至少一個數字或特殊符號。"
+
+msgid "Use strong passwords."
+msgstr "請使用強度足夠的密碼。"
+
+msgid "You must login to use this form"
+msgstr "您必須登入才能使用此表單"
+
+msgid "Poor!"
+msgstr "太弱！"
+
+msgid "Good"
+msgstr "良好"
+
+msgid "Great!"
+msgstr "很好！"
+
+msgid "Choose which notification types are emailed to you. Unchecked types still show as in-app notifications."
+msgstr "選擇哪些通知類型要以郵件寄送給您。未勾選的類型仍會以應用程式內通知顯示。"
+
+msgid "Enable Email Notifications for All Users"
+msgstr "為所有使用者啟用郵件通知"
+
+msgid "Enable the notification type before emailing it to users."
+msgstr "請先啟用該通知類型，才能以郵件寄送給使用者。"
+
+msgid "Email everyone for <b>{0}</b> notifications? This adds it to every user's email preferences. Users can still opt out individually afterwards."
+msgstr "要為所有人啟用 <b>{0}</b> 通知的郵件嗎？此操作會將其加入每位使用者的郵件偏好設定，使用者之後仍可個別取消。"
+
+msgid "Enabling email for {0} across all users in the background."
+msgstr "正在背景為所有使用者啟用 {0} 的郵件通知。"
+
+msgid "{0} is a built-in Notification Type and cannot be deleted. Disable it instead."
+msgstr "{0} 是內建的通知類型，無法刪除。請改為停用。"
+
+msgid "{0} never sends email, so it cannot be enabled for users."
+msgstr "{0} 不會寄送郵件，因此無法為使用者啟用。"
+
+msgid "Heading 1"
+msgstr "標題 1"
+
+msgid "Heading 2"
+msgstr "標題 2"
+
+msgid "Heading 3"
+msgstr "標題 3"
+
+msgid "Heading 4"
+msgstr "標題 4"
+
+msgid "Heading 5"
+msgstr "標題 5"
+
+msgid "Heading 6"
+msgstr "標題 6"
+
+msgid "Insert Table"
+msgstr "插入表格"
+
+msgid "Delete Table"
+msgstr "刪除表格"
+
+msgid "Insert Row Above"
+msgstr "在上方插入列"
+
+msgid "Insert Row Below"
+msgstr "在下方插入列"
+
+msgid "Delete Row"
+msgstr "刪除列"
+
+msgid "Insert Column Left"
+msgstr "在左側插入欄"
+
+msgid "Insert Column Right"
+msgstr "在右側插入欄"
+
+msgid "Edit Section"
+msgstr "編輯區段"
+
+msgid "Clear Link"
+msgstr "清除連結"
+
+msgid "Switch theme"
+msgstr "切換佈景主題"
+
+msgid "Show keyboard shortcuts"
+msgstr "顯示鍵盤快速鍵"
+
+msgid "Trigger primary action"
+msgstr "觸發主要動作"
+
+msgid "to open Awesome Bar"
+msgstr "開啟快捷搜尋列"
+
+msgid "to open Global Search"
+msgstr "開啟全域搜尋"
+
+msgid "Open Global Search"
+msgstr "開啟全域搜尋"
+
+msgid "Clear all filters"
+msgstr "清除所有篩選"
+
+msgid "Clear cache and reload"
+msgstr "清除快取並重新載入"
+
+msgid "Show more"
+msgstr "顯示更多"
+
+msgid "Pin"
+msgstr "釘選"
+
+msgid "Unpin"
+msgstr "取消釘選"
+
+msgid "No pinned document types."
+msgstr "沒有已釘選的單據類型。"
+
+msgid "No other document types."
+msgstr "沒有其他單據類型。"
+
+msgid "Create a new document"
+msgstr "建立新單據"
+
+msgid "Begin typing for results."
+msgstr "開始輸入以顯示結果。"
+
+msgid "Type {0} or more characters for results."
+msgstr "請輸入 {0} 個以上的字元以顯示結果。"
+
+msgid "{0} results found"
+msgstr "找到 {0} 筆結果"
+
+msgid "Attendee not found in this event."
+msgstr "找到"
+
+msgid "and {0} more"
+msgstr "另有 {0} 筆"
+
+msgid "{0}, list item {1} of {2}"
+msgstr "{0}，第 {1} 項，共 {2} 項"
+
+msgid "Use ampersand to match multiple terms"
+msgstr "使用 & 符號可同時比對多個關鍵字"
+
+
+# --- 剩餘缺口人工翻譯（第 3 批：附件／篩選／錯誤訊息）---
+
+msgid "<p><strong>{{ __(\"Condition Examples\") }}:</strong></p>\n<pre><code class=\"language-python\">doc.status==\"Open\"<br>doc.due_date==nowdate()<br>doc.total &gt; 40000\n</code></pre>\n"
+msgstr "<p><strong>{{ __(\"Condition Examples\") }}:</strong></p>\n<pre><code class=\"language-python\">doc.status==\"Open\"<br>doc.due_date==nowdate()<br>doc.total &gt; 40000\n</code></pre>"
+
+msgid "<p><strong>{{ __(\"Condition Examples\") }}:</strong></p>\n<pre>doc.status==\"Open\"<br>doc.due_date==nowdate()<br>doc.total &gt; 40000\n</pre>"
+msgstr "<p><strong>{{ __(\"Condition Examples\") }}:</strong></p>\n<pre>doc.status==\"Open\"<br>doc.due_date==nowdate()<br>doc.total &gt; 40000\n</pre>"
+
+msgid "Add attachment"
+msgstr "新增附件"
+
+msgid "No attachments"
+msgstr "沒有附件"
+
+msgid "Unable to load attachments."
+msgstr "無法載入附件。"
+
+msgid "Save the document to attach files."
+msgstr "請先儲存單據才能附加檔案。"
+
+msgid "You need write permissions to add attachments to this record."
+msgstr "您需要寫入權限才能為此紀錄新增附件。"
+
+msgid "You don't have permission to read/attach the file {0}."
+msgstr "您沒有讀取／附加檔案 {0} 的權限。"
+
+msgid "You do not have permission to access this file"
+msgstr "您沒有存取此檔案的權限"
+
+msgid "Guests are not allowed to upload files for {0} Doctype"
+msgstr "訪客不得為 {0} 單據類型上傳檔案"
+
+msgid "Provide a list of allowed Doctypes for file uploads. Each line should contain one allowed Doctype. If unset, uploads to all doctypes are allowed. Example: <br>User<br>Item<br>Quotation"
+msgstr "列出允許上傳檔案的單據類型，每行一種。未設定則所有單據類型皆可上傳。範例："
+
+msgid "Unsupported file format: {0}"
+msgstr "不支援的檔案格式：{0}"
+
+msgid "Zip file extracts to more than the maximum allowed size of {0} MB"
+msgstr "Zip 檔解壓縮後超過允許的上限 {0} MB"
+
+msgid "Package contains disallowed path entry"
+msgstr "套件包含不允許的路徑項目"
+
+msgid "Invalid Package Name"
+msgstr "套件名稱無效"
+
+msgid "App name is required."
+msgstr "App 名稱為必填。"
+
+msgid "App {} is not installed"
+msgstr "App {} 尚未安裝"
+
+msgid "Are you sure you want to relink this communication?"
+msgstr "確定要重新連結這則通訊紀錄嗎？"
+
+msgid "Attachment Gallery filters must target File."
+msgstr "附件圖庫的篩選條件必須指向 File 單據類型。"
+
+msgid "Cannot change field type in {0}: some existing values cannot be converted to the new type"
+msgstr "無法變更 {0} 的欄位型態：部分既有值無法轉換為新型態"
+
+msgid "Cannot configure Core DocTypes for Global Search."
+msgstr "核心單據類型無法設定全域搜尋。"
+
+msgid "Cannot register an empty XLSX style"
+msgstr "無法註冊空白的 XLSX 樣式"
+
+msgid "Cloud settings"
+msgstr "雲端設定"
+
+msgid "Couldn't open Cloud settings. Please try again."
+msgstr "無法開啟雲端設定，請重試。"
+
+msgid "You do not have access to Cloud Settings for this site."
+msgstr "您沒有此站台雲端設定的存取權。"
+
+msgid "Could not reach your server: {0}"
+msgstr "無法連線至您的伺服器：{0}"
+
+msgid "Request to your server failed."
+msgstr "對您伺服器的請求失敗。"
+
+msgid "Server is busy. Please try again in a few seconds."
+msgstr "伺服器忙碌中，請稍候幾秒後重試。"
+
+msgid "Too many requests. Please try again later."
+msgstr "請求次數過多，請稍後再試。"
+
+msgid "Company Abbreviation (requires ERPNext to be installed)"
+msgstr "公司簡稱（需安裝 ERPNext）"
+
+msgid "Fiscal Year (requires ERPNext to be installed)"
+msgstr "會計年度（需安裝 ERPNext）"
+
+msgid "Configure search fields"
+msgstr "設定搜尋欄位"
+
+msgid "Configure search settings"
+msgstr "設定搜尋選項"
+
+msgid "Search fields updated."
+msgstr "搜尋欄位已更新。"
+
+msgid "Updating search index"
+msgstr "正在更新搜尋索引"
+
+msgid "Delete Gravatar URLs"
+msgstr "刪除 Gravatar 網址"
+
+msgid "Keep Gravatar URLs"
+msgstr "保留 Gravatar 網址"
+
+msgid "Gravatar URL deletion has been queued."
+msgstr "Gravatar 網址刪除作業已排入佇列。"
+
+msgid "Gravatar URLs will not be deleted."
+msgstr "不會刪除 Gravatar 網址。"
+
+msgid "Existing Gravatar URLs may still be stored on User and Contact records. Do you want to delete these URLs now?"
+msgstr "使用者與聯絡人紀錄中可能仍存有既有的 Gravatar 網址。要現在刪除這些網址嗎？"
+
+msgid "Existing Gravatar URLs may still be stored on User, Contact, and Lead records. Do you want to delete these URLs now?"
+msgstr "使用者、聯絡人與潛在客戶紀錄中可能仍存有既有的 Gravatar 網址。要現在刪除這些網址嗎？"
+
+msgid "Frappe no longer uses Gravatar because it can disclose hashed email addresses to a third-party service. To fully stop this behavior, existing Gravatar image URLs must be deleted."
+msgstr "Frappe 已不再使用 Gravatar，因為它可能將雜湊後的電子信箱洩漏給第三方服務。若要完全停止此行為，既有的 Gravatar 網址必須一併刪除。"
+
+msgid "Document Name (ID)"
+msgstr "單據名稱（ID）"
+
+msgid "Document Type is required"
+msgstr "單據類型為必填"
+
+msgid "Please select Document Type first."
+msgstr "請先選擇單據類型。"
+
+msgid "Please select a transaction."
+msgstr "請選擇一筆交易。"
+
+msgid "Edit {0} rows"
+msgstr "編輯 {0} 列"
+
+msgid "Update {0} rows"
+msgstr "更新 {0} 列"
+
+msgid "Updated {0} selected {1}. Save the form to keep changes."
+msgstr "已更新所選的 {0} 筆 {1}。請儲存表單以保留變更。"
+
+msgid "No editable fields available for bulk edit."
+msgstr "沒有可供批次編輯的欄位。"
+
+msgid "Please fill the following mandatory fields before saving:"
+msgstr "儲存前請先填寫下列必填欄位："
+
+msgid "In {0}, {1} is required in every row."
+msgstr "在 {0} 中，每一列的 {1} 皆為必填。"
+
+msgid "In {0}, {1} is required in row {2}."
+msgstr "在 {0} 中，第 {2} 列的 {1} 為必填。"
+
+msgid "In {0}, {1} is required in rows {2}."
+msgstr "在 {0} 中，第 {2} 列的 {1} 為必填。"
+
+msgid "In {0}, {1} is required in {2} rows."
+msgstr "在 {0} 中，有 {2} 列的 {1} 為必填。"
+
+msgid "Incompatible Values"
+msgstr "值不相容"
+
+msgid "Invalid Filters for field {0}. Filters must be a list of filters, where each filter is a list with four values: doctype, fieldname, operator, and value."
+msgstr "欄位 {0} 的篩選條件無效。篩選條件必須是一個清單，其中每筆為包含四個值的清單：單據類型、欄位名稱、運算子與值。"
+
+msgid "Invalid Filters for field {0}. Filters must be valid JSON."
+msgstr "欄位 {0} 的篩選條件無效。篩選條件必須是有效的 JSON。"
+
+msgid "Filters must be four-value rows with string doctypes, fields, and operators."
+msgstr "篩選條件必須是四個值一組，且單據類型、欄位與運算子皆須為字串。"
+
+msgid "Invalid JSON"
+msgstr "JSON 格式無效"
+
+msgid "JSON value must be an object"
+msgstr "JSON 值必須是物件"
+
+msgid "Invalid action"
+msgstr "動作無效"
+
+msgid "Invalid backup path"
+msgstr "備份路徑無效"
+
+msgid "Invalid format. Supported formats are {0}"
+msgstr "格式無效。支援的格式為 {0}"
+
+msgid "Only CSV and Excel formats are supported for export"
+msgstr "匯出僅支援 CSV 與 Excel 格式"
+
+msgid "Invalid Web Form Request"
+msgstr "網頁表單請求無效"
+
+msgid "This Web Form Request has already been used"
+msgstr "此網頁表單請求已被使用"
+
+msgid "This Web Form Request has expired"
+msgstr "此網頁表單請求已過期"
+
+msgid "Web Form Request key is required"
+msgstr "網頁表單請求金鑰為必填"
+
+msgid "Web Form Request link copied"
+msgstr "網頁表單請求連結已複製"
+
+msgid "Key Required"
+msgstr "需要金鑰"
+
+msgid "If enabled, the web form can only be used with a <i>Key</i> from a corresponding <b>Web Form Request</b>."
+msgstr "啟用後，此網頁表單僅能搭配對應<b>網頁表單請求</b>所產生的<i>金鑰</i>使用。"
+
+msgid "Login or a request key is required to see web form list view. Enable {0} to see list settings"
+msgstr "需登入或提供請求金鑰才能檢視網頁表單的清單檢視。請啟用 {0} 以查看清單設定"
+
+msgid "If checked, <i>Prepared Report</i> will not be enabled automatically on slow runs."
+msgstr "勾選後，執行緩慢時不會自動啟用<i>預先產生報表</i>。"
+
+msgid "This is a snapshot report generated {0}."
+msgstr "這是於 {0} 產生的快照報表。"
+
+msgid "Standard reports can only be created in developer mode."
+msgstr "標準報表僅能在開發者模式下建立。"
+
+msgid "You don't have permission to create Report records."
+msgstr "您沒有建立報表紀錄的權限。"
+
+msgid "You don't have permission to create report for {0}"
+msgstr "您沒有為 {0} 建立報表的權限"
+
+msgid "First Seen"
+msgstr "首次出現"
+
+msgid "Last Seen"
+msgstr "最後出現"
+
+msgid "Last Edited By You"
+msgstr "最後由您編輯"
+
+msgid "Last Edited By {0}"
+msgstr "最後由 {0} 編輯"
+
+msgid "You created this document"
+msgstr "您建立了此單據"
+
+msgid "You last edited this document"
+msgstr "您最後編輯了此單據"
+
+msgid "{0} created this document"
+msgstr "{0} 建立了此單據"
+
+msgid "{0} last edited this document"
+msgstr "{0} 最後編輯了此單據"
+
+msgid "Occurrences (last 30 days)"
+msgstr "發生次數（近 30 天）"
+
+msgid "Loading error stats..."
+msgstr "正在載入錯誤統計…"
+
+msgid "Show Similar Errors"
+msgstr "顯示類似錯誤"
+
+msgid "Forum"
+msgstr "論壇"
+
+msgid "Frappe Framework Version"
+msgstr "Frappe Framework 版本"
+
+msgid "Google Calender"
+msgstr "Google 日曆"
+
+msgid "Open Frappe CRM"
+msgstr "開啟 Frappe CRM"
+
+msgid "Open Frappe Helpdesk"
+msgstr "開啟 Frappe Helpdesk"
+
+msgid "Switch to CRM"
+msgstr "切換至 CRM"
+
+msgid "Open Source applications for the web."
+msgstr "開放原始碼的網頁應用程式。"
+
+msgid "View Documentation"
+msgstr "檢視說明文件"
+
+msgid "Visit Frappe Support Portal"
+msgstr "前往 Frappe 支援入口網站"
+
+msgid "Update Available"
+msgstr "有可用更新"
+
+msgid "Sync Data"
+msgstr "同步資料"
+
+msgid "Not Used"
+msgstr "未使用"
+
+msgid "Not configured"
+msgstr "尚未設定"
+
+msgid "Noop Source"
+msgstr "無作用來源"
+
+msgid "Security.txt"
+msgstr "Security.txt"
+
+msgid "Task id is required."
+msgstr "任務 ID 為必填。"
+
+msgid "Malformed Address Header"
+msgstr "位址標頭格式錯誤"
+
+msgid "Rejected malformed encoded address header with synthesized '@': {0}"
+msgstr "已拒絕格式錯誤且被補上 '@' 的編碼位址標頭：{0}"
+
+msgid "Raw HTML can be used only with Email Templates having 'Use HTML' checked. Proceeding with plain text email."
+msgstr "原始 HTML 僅能用於已勾選「使用 HTML」的郵件範本。將改以純文字郵件寄送。"
+
+msgid "Thank you for reaching out to us. We will get back to you at the earliest."
+msgstr "感謝您的來信，我們將盡快回覆您。"
+
+msgid "The default value for the Check field {0} must be either '0' or '1'"
+msgstr "核取方塊欄位 {0} 的預設值必須是 '0' 或 '1'"
+
+msgid "Module changed to {0}. Files in the previous module were not moved and remain at {1}, remove or relocate them manually."
+msgstr "模組已變更為 {0}。原模組中的檔案並未移動，仍位於 {1}，請自行移除或搬移。"
+
+msgid "Need Workspace Manager role to edit public workspaces."
+msgstr "需具備工作區管理員角色才能編輯公開工作區。"
+
+msgid "You need the Workspace Manager role to edit this workspace."
+msgstr "您需要工作區管理員角色才能編輯此工作區。"
+
+msgid "You are not allowed to update attendance for another user."
+msgstr "您不得更新其他使用者的出勤紀錄。"
+
+msgid "You can only edit your own replies."
+msgstr "您只能編輯自己的回覆。"
+
+msgid "You do not have permission to create or restore documents of type {0}."
+msgstr "您沒有建立或還原 {0} 類型單據的權限。"
+
+msgid "You do not have permission to restore this document."
+msgstr "您沒有還原此單據的權限。"
+
+msgid "`doctype` and `fieldname` are required for deleting property setters."
+msgstr "刪除屬性設定需要提供 `doctype` 與 `fieldname`。"
+
+msgid "{0} contains invalid field(s): {1}"
+msgstr "{0} 含有無效欄位：{1}"
+
+msgid "{0} does not exist"
+msgstr "{0} 不存在"
+
+msgid "{0} is not a valid field of {1}"
+msgstr "{0} 不是 {1} 的有效欄位"
+
+msgid "{0}: Link field cannot reference DocType {1} without Guest read permission"
+msgstr "{0}：連結欄位無法參照未開放訪客讀取權限的單據類型 {1}"
+
+msgid "added {0} row(s) to {1}"
+msgstr "已在 {1} 新增 {0} 列"
+
+msgid "removed {0} row(s) from {1}"
+msgstr "已自 {1} 移除 {0} 列"
+
+msgid "changed {0}"
+msgstr "已變更 {0}"
+
+msgid "cleared {0}"
+msgstr "已清除 {0}"
+
+msgid "updated {0}"
+msgstr "已更新 {0}"
+
+msgid "set {0} to {1} in row #{2}"
+msgstr "已將第 {2} 列的 {0} 設為 {1}"
+
+msgid "set {0} to"
+msgstr "已將 {0} 設為"
+
+
+# --- 剩餘缺口（第 4 批：精確比對，避免被長字串吃掉）---
+
+msgid "Permission"
+msgstr "權限"
+
+msgid "e.g."
+msgstr "例如"
+
+msgid "found"
+msgstr "找到"
+

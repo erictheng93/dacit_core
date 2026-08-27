@@ -113,4 +113,10 @@ pre-commit install
 
 ## 授權
 
-MIT
+**GPLv3**（見 [`license.txt`](license.txt)）。
+
+本 app 的翻譯檔 `dacit_core/locale/zh_TW.po` 衍生自 ERPNext 與 Frappe
+的 `zh.po` 與 `zh_TW.po`。ERPNext 採 **GPLv3**、Frappe Framework 採
+**MIT**，衍生作品中受 GPLv3 約束的部分使整體採用 GPLv3。
+
+`scripts/` 下的工具程式為原創，惟為簡化授權一併適用 GPLv3。
