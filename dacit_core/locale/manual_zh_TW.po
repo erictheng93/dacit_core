@@ -1,0 +1,258 @@
+# 人工翻譯層 — 優先級高於 OpenCC 自動轉換
+#
+# 用途：上游 zh(簡體) 也沒有翻譯的字串，OpenCC 無從轉換，需人工補上。
+# 本檔由人維護，gen_zh_tw.py 會以最高優先級合併，重新產生時不會被覆蓋。
+#
+# 術語依循既有譯法：物料/原物料/成品/物料清單/生產工單/委外/送貨單/採購入庫/科目表
+#
+msgid ""
+msgstr ""
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# --- 設定精靈：問題與流程 ---
+msgid "A few quick questions so we can set things up the way you work."
+msgstr "幾個簡單問題，讓我們依照您的作業方式完成設定。"
+
+msgid "A little about you"
+msgstr "關於您"
+
+msgid "Who are you setting this up for?"
+msgstr "您要為誰建置這套系統？"
+
+msgid "What kind of work do you do?"
+msgstr "您從事哪一類業務？"
+
+msgid "What do you use today?"
+msgstr "您目前使用什麼系統？"
+
+msgid "How big is the team?"
+msgstr "團隊規模有多大？"
+
+msgid "Select the modules that you plan to implement"
+msgstr "請選擇您打算導入的模組"
+
+msgid "Personalizing your setup"
+msgstr "正在依您的需求進行設定"
+
+msgid "Failed to personalize your setup"
+msgstr "個人化設定失敗"
+
+msgid "Failed to set defaults"
+msgstr "設定預設值失敗"
+
+msgid "Creating demo data"
+msgstr "正在建立範例資料"
+
+msgid "Failed to create demo data"
+msgstr "建立範例資料失敗"
+
+msgid "Invite Users"
+msgstr "邀請使用者"
+
+msgid "Frappe School"
+msgstr "Frappe School"
+
+# --- 各模組上手導引 ---
+msgid "Accounting Onboarding"
+msgstr "會計模組上手導引"
+
+msgid "Onboarding for Stock!"
+msgstr "庫存模組上手導引"
+
+msgid "Learn Asset"
+msgstr "認識資產模組"
+
+msgid "Learn Subcontracting"
+msgstr "認識委外作業"
+
+msgid "Project Management"
+msgstr "專案管理"
+
+msgid "Messaging CRM Campaign"
+msgstr "CRM 行銷活動訊息"
+
+# --- 模組設定 ---
+msgid "Setup Organization"
+msgstr "設定組織"
+
+msgid "Setup Company"
+msgstr "設定公司"
+
+msgid "Setup Warehouse"
+msgstr "設定倉庫"
+
+msgid "Setup Email Account"
+msgstr "設定電子信箱帳號"
+
+msgid "Setup Role Permissions"
+msgstr "設定角色權限"
+
+msgid "Setup Sales Taxes"
+msgstr "設定銷售稅"
+
+msgid "Setup Sales taxes"
+msgstr "設定銷售稅"
+
+msgid "Assets Setup"
+msgstr "資產模組設定"
+
+msgid "Buying Setup"
+msgstr "採購模組設定"
+
+msgid "Selling Setup"
+msgstr "銷售模組設定"
+
+msgid "Stock Setup"
+msgstr "庫存模組設定"
+
+msgid "Manufacturing Setup"
+msgstr "生產模組設定"
+
+msgid "Projects Setup"
+msgstr "專案模組設定"
+
+msgid "Subcontracting Setup"
+msgstr "委外模組設定"
+
+msgid "Configure Chart of Accounts"
+msgstr "設定會計科目表"
+
+# --- 建立各類單據與主檔 ---
+msgid "Create Item"
+msgstr "建立物料"
+
+msgid "Create Service Item"
+msgstr "建立服務類物料"
+
+msgid "Create Customer"
+msgstr "建立客戶"
+
+msgid "Create Supplier"
+msgstr "建立供應商"
+
+msgid "Create supplier"
+msgstr "建立供應商"
+
+msgid "Create Warehouses"
+msgstr "建立倉庫"
+
+msgid "Create Project"
+msgstr "建立專案"
+
+msgid "Create Tasks"
+msgstr "建立任務"
+
+msgid "Create delivery note"
+msgstr "建立送貨單"
+
+msgid "Create Purchase Invoice"
+msgstr "建立採購發票"
+
+msgid "Create Purchase Receipt"
+msgstr "建立採購入庫單"
+
+msgid "Create Transfer Entry"
+msgstr "建立調撥單"
+
+# --- 生產 ---
+msgid "Create Bill of Materials"
+msgstr "建立物料清單"
+
+msgid "Create Work Order"
+msgstr "建立生產工單"
+
+msgid "Create Operation"
+msgstr "建立工序"
+
+msgid "Create Operations"
+msgstr "建立工序"
+
+msgid "Create Raw Material"
+msgstr "建立原物料"
+
+msgid "Create Raw Materials"
+msgstr "建立原物料"
+
+msgid "Create Finished Good"
+msgstr "建立成品"
+
+msgid "Create Finished Goods"
+msgstr "建立成品"
+
+# --- 委外 ---
+msgid "Create Subcontracted Item"
+msgstr "建立委外物料"
+
+msgid "Create Subcontracting Order"
+msgstr "建立委外訂單"
+
+msgid "Create Subcontracting PO"
+msgstr "建立委外採購訂單"
+
+msgid "Create Subcontracting Purchase Order"
+msgstr "建立委外採購訂單"
+
+# --- 資產 ---
+msgid "Create Asset Category"
+msgstr "建立資產類別"
+
+msgid "Create Asset Item"
+msgstr "建立資產物料"
+
+msgid "Create Asset Location"
+msgstr "建立資產存放地點"
+
+msgid "Create Existing Asset"
+msgstr "建立既有資產"
+
+# --- 檢視設定與報表 ---
+msgid "Review System Settings"
+msgstr "檢視系統設定"
+
+msgid "Review Accounts Settings"
+msgstr "檢視會計設定"
+
+msgid "Review Buying Settings"
+msgstr "檢視採購設定"
+
+msgid "Review Selling Settings"
+msgstr "檢視銷售設定"
+
+msgid "Review Stock Settings"
+msgstr "檢視庫存設定"
+
+msgid "Review Manufacturing Settings"
+msgstr "檢視生產設定"
+
+msgid "Review Chart of Accounts"
+msgstr "檢視會計科目表"
+
+msgid "View Balance Sheet"
+msgstr "檢視資產負債表"
+
+msgid "View Stock Balance"
+msgstr "檢視庫存餘額"
+
+msgid "View Stock Balance Report"
+msgstr "檢視庫存餘額報表"
+
+msgid "View Project Summary"
+msgstr "檢視專案彙總"
+
+msgid "View Purchase Order Analysis"
+msgstr "檢視採購訂單分析"
+
+msgid "View Sales Order Analysis"
+msgstr "檢視銷售訂單分析"
+
+msgid "View Work Order Summary"
+msgstr "檢視生產工單彙總"
+
+msgid "View Work Order Summary Report"
+msgstr "檢視生產工單彙總報表"
+
+msgid "Work Order Summary Report"
+msgstr "生產工單彙總報表"

@@ -15,6 +15,7 @@ from babel.messages.pofile import read_po, write_po
 BENCH = Path("/home/tesla/frappe-bench")
 SRC_APPS = ["frappe", "erpnext"]
 OUT = BENCH / "apps/dacit_core/dacit_core/locale/zh_TW.po"
+MANUAL = BENCH / "apps/dacit_core/dacit_core/locale/manual_zh_TW.po"
 
 cc = opencc.OpenCC("s2twp")
 
@@ -53,6 +54,7 @@ TW_RULES = [
     (r"登入名", "登入帳號", None),
     (r"傢俱", "家具", None),
     (r"型別", "類型", None),                # 「型別」多指程式語言的 type
+    (r"許可權", "權限", None),               # s2twp 誤用微軟術語，台灣 ERP 用「權限」
 
     # --- ERPNext 單據名稱（較長者優先）---
     (r"移動型別", "庫存異動類型", None),      # Stock Entry Type，不含「物料移動」
@@ -132,7 +134,15 @@ def main():
         charset="utf-8",
     )
 
-    stats = {"kept": 0, "converted": 0, "identical": 0, "skipped": 0}
+    # 人工翻譯層：上游 zh 也沒翻的字串，OpenCC 無從轉換，由人工補上。
+    manual = {}
+    if MANUAL.exists():
+        with open(MANUAL, "rb") as f:
+            for m in read_po(f):
+                if m.id and m.string:
+                    manual[(m.id, m.context)] = m.string
+
+    stats = {"manual": 0, "kept": 0, "converted": 0, "identical": 0, "skipped": 0}
     polished = 0
     seen = set()
 
@@ -155,6 +165,14 @@ def main():
             key = (msg.id, msg.context)
             if key in seen:
                 continue
+            # 人工層優先：即使 zh 未翻譯也要納入
+            if key in manual:
+                seen.add(key)
+                stats["manual"] += 1
+                out.add(msg.id, manual[key], context=msg.context,
+                        locations=msg.locations, flags=msg.flags)
+                continue
+
             src = msg.string
             if not src:
                 stats["skipped"] += 1
@@ -179,6 +197,7 @@ def main():
     with open(OUT, "wb") as f:
         write_po(f, out, width=None, sort_output=True)
 
+    print(f"  人工翻譯層採用      : {stats['manual']}")
     print(f"  官方真人 zh_TW 保留 : {stats['kept']}")
     print(f"  OpenCC 已轉換       : {stats['converted']}")
     print(f"  轉換後無差異        : {stats['identical']}")

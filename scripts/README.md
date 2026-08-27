@@ -23,6 +23,25 @@ Frappe/ERPNext 官方的 `zh_TW.po` 幾乎是空的（frappe 0.7%、erpnext 0.0%
     bench --site <site> compile-po-to-mo --app dacit_core --force
     bench --site <site> clear-cache
 
+## 翻譯優先順序
+
+由高至低，`gen_zh_tw.py` 依序套用：
+
+1. `dacit_core/locale/manual_zh_TW.po` — **人工翻譯層**
+2. `frappe|erpnext/locale/zh_TW.po` — 上游官方真人翻譯（40 條）
+3. `frappe|erpnext/locale/zh.po` 經 OpenCC s2twp + TW_RULES 轉換
+
+### 人工翻譯層 manual_zh_TW.po
+
+上游連 `zh`（簡體）都沒翻的字串，OpenCC 無從轉換，須人工補上。
+本檔由人維護，重新產生時**不會被覆蓋**，請放心編輯。
+
+新增翻譯後同樣要重新產生並編譯：
+
+    /tmp/opencc-venv/bin/python scripts/gen_zh_tw.py
+    bench --site <site> compile-po-to-mo --app dacit_core --force
+    bench --site <site> clear-cache
+
 ## 已知限制
 
 機器轉換，會計與製造業術語仍需人工校對。
