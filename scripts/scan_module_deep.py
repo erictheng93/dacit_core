@@ -1,0 +1,63 @@
+import frappe, re, json, collections
+from frappe.translate import get_all_translations
+import sys
+SITE = sys.argv[1] if len(sys.argv) > 1 else "dev.localhost"
+MODULE = sys.argv[2] if len(sys.argv) > 2 else "Stock"
+frappe.init(site=SITE); frappe.connect()
+T=get_all_translations("zh-TW")
+def un(s):
+    s=(s or "").strip()
+    if not s: return False
+    if re.fullmatch(r'[\W\d_]+', s): return False
+    v=T.get(s); return v is None or v==s
+
+# 目標 DocType 集合：Stock 模組 + Stock Workspace 連結到的
+targets=set(d.name for d in frappe.get_all("DocType", filters={"module":MODULE}, limit_page_length=0))
+w=frappe.get_doc("Workspace", MODULE)
+reports=set()
+for l in w.links:
+    if l.link_type=="DocType" and l.link_to: targets.add(l.link_to)
+    elif l.link_type=="Report" and l.link_to: reports.add(l.link_to)
+# 含子表
+for dt in list(targets):
+    for f in frappe.get_all("DocField", filters={"parent":dt,"fieldtype":["in",["Table","Table MultiSelect"]]},
+                            fields=["options"], limit_page_length=0):
+        if f.options: targets.add(f.options)
+
+out=collections.defaultdict(list)
+
+# 1. DocType 名稱
+for dt in sorted(targets):
+    if un(dt): out["DocType 名稱"].append(dt)
+# 2. Report 名稱
+for r in sorted(reports):
+    if un(r): out["Report 名稱"].append(r)
+
+rows=frappe.db.sql("""
+  SELECT parent, fieldname, label, description, fieldtype, options
+  FROM tabDocField WHERE parent IN %(t)s
+""", {"t": tuple(targets)}, as_dict=True)
+rows += frappe.db.sql("""
+  SELECT dt AS parent, fieldname, label, description, fieldtype, options
+  FROM `tabCustom Field` WHERE dt IN %(t)s
+""", {"t": tuple(targets)}, as_dict=True)
+
+seen=set()
+for r in rows:
+    if un(r.label) and r.label not in seen:
+        seen.add(r.label); out["欄位標籤"].append(f"{r.parent} :: {r.label}")
+    if r.description:
+        d=re.sub(r'<[^>]+>','',r.description).strip()
+        if un(d) and d not in seen:
+            seen.add(d); out["欄位說明"].append(d)
+    if r.fieldtype=="Select" and r.options:
+        for opt in r.options.split("\n"):
+            opt=opt.strip()
+            if un(opt) and opt not in seen:
+                seen.add(opt); out["下拉選項"].append(f"{r.parent}.{r.fieldname} :: {opt}")
+
+print(f"  目標 DocType {len(targets)} 個、Report {len(reports)} 個\n")
+for k in ("DocType 名稱","Report 名稱","欄位標籤","下拉選項","欄位說明"):
+    print(f"  {k:<12}{len(out[k]):>5} 條")
+json.dump(out, open(f"/tmp/{MODULE.lower().replace(chr(32),chr(95))}_untranslated.json","w"),
+          ensure_ascii=False, indent=1)

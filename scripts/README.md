@@ -54,6 +54,16 @@ Frappe/ERPNext 官方的 `zh_TW.po` 幾乎是空的（frappe 0.7%、erpnext 0.0%
 前者掃 Workspace 的 Number Card / Chart / Shortcut / Link / 區塊標題；
 第二支掃 DocType / Report / Module Def / Role / Print Format，
 第三支掃 DocField 與 Custom Field 的欄位標籤（使用者填表時看到的文字）。
+
+單一模組的深度掃描（含下拉選項與欄位說明）：
+
+    ../env/bin/python ../apps/dacit_core/scripts/scan_module_deep.py dev.localhost Stock
+
+會涵蓋該模組所有 DocType（含子表）、Workspace 連結到的 DocType 與 Report、
+欄位標籤、Select 下拉選項、欄位說明文字。
+
+**下拉選項不可全部翻譯**：單據編號格式（`MAT-STE-.YYYY.-`）是編號規則不是顯示
+文字，翻譯會破壞單據編號；國際條碼標準（`EAN-13`、`GTIN-14`）亦須保持原樣。
 輸出依模組分組，把結果貼進 `manual_zh_TW.po` 翻譯後重新產生即可。
 
 注意：Workspace 區塊標題的 msgid 是**含 HTML 的完整字串**

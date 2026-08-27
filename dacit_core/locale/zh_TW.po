@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dacit_core VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-08-27 01:09+0000\n"
+"POT-Creation-Date: 2026-08-27 01:17+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: zh_TW\n"
@@ -1841,6 +1841,10 @@ msgstr "發貨規則的一個條件"
 msgid "A customer must have primary contact email."
 msgstr "客戶須有主聯絡信箱"
 
+#: erpnext/selling/doctype/product_bundle/product_bundle.json
+msgid "A disabled Product Bundle cannot be selected in transactions."
+msgstr "已停用的組合商品無法在交易中選用。"
+
 #: erpnext/stock/doctype/delivery_trip/delivery_trip.py:59
 msgid "A driver must be set to submit."
 msgstr "必須設定駕駛員才能提交"
@@ -1880,6 +1884,14 @@ msgstr "已在 {0} 為您建立新帳號."
 #, python-brace-format
 msgid "A new appointment has been created for you with {0}"
 msgstr "已為您建立與{0}的新預約"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "A quality inspection must be completed before generating a Delivery Note for this item."
+msgstr "本物料必須先完成品質檢驗，才能產生送貨單。"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "A quality inspection must be completed before generating a Purchase Receipt for this item."
+msgstr "本物料必須先完成品質檢驗，才能產生採購入庫單。"
 
 #: frappe/automation/doctype/auto_repeat/auto_repeat.py:431
 #, python-brace-format
@@ -2384,6 +2396,22 @@ msgstr "未找到科目"
 #: erpnext/stock/doctype/item_default/item_default.json
 msgid "Account to record additional purchase expenses like freight or customs for this item"
 msgstr "用於記錄此商品額外採購費用（例如運費或關稅）的帳戶"
+
+#: erpnext/stock/doctype/item_default/item_default.json
+msgid "Account to track value added to stock via Stock Entry, Stock Reconciliation or Landed Cost Voucher"
+msgstr "透過庫存異動、庫存調整或到岸成本憑單增加庫存價值時所使用的追蹤科目"
+
+#: erpnext/stock/doctype/item_default/item_default.json
+msgid "Account where cost of goods sold will be posted when this item is sold"
+msgstr "本物料售出時銷貨成本的過帳科目"
+
+#: erpnext/stock/doctype/item_default/item_default.json
+msgid "Account where revenue from selling this item will be credited"
+msgstr "本物料銷售收入貸記的科目"
+
+#: erpnext/stock/doctype/item_default/item_default.json
+msgid "Account where the cost of this item will be debited on purchase"
+msgstr "本物料採購時成本借記的科目"
 
 #: erpnext/accounts/doctype/account/account.py:458
 msgid "Account with child nodes cannot be converted to ledger"
@@ -3936,6 +3964,14 @@ msgstr "額外折扣金額（本幣）"
 msgid "Additional Discount Percentage"
 msgstr "額外折扣百分比"
 
+#: erpnext/manufacturing/doctype/bom_secondary_item/bom_secondary_item.json
+#: erpnext/manufacturing/doctype/job_card_secondary_item/job_card_secondary_item.json
+#: erpnext/stock/doctype/stock_entry_detail/stock_entry_detail.json
+#: erpnext/subcontracting/doctype/subcontracting_inward_order_secondary_item/subcontracting_inward_order_secondary_item.json
+#: erpnext/subcontracting/doctype/subcontracting_receipt_item/subcontracting_receipt_item.json
+msgid "Additional Finished Good"
+msgstr "額外成品"
+
 #: erpnext/accounts/doctype/journal_entry/journal_entry.json
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
@@ -5346,6 +5382,22 @@ msgstr "必填欄位未填完整允許儲存"
 msgid "Allow sending usage data for improving applications"
 msgstr "允許傳送使用資料以改進應用程式"
 
+#: erpnext/stock/doctype/item/item.json
+msgid "Allow stock to go below zero for this item, even if negative stock is disabled in Stock Settings."
+msgstr "即使庫存設定已停用負庫存，仍允許本物料庫存低於零。"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Allow substituting this item with an alternative from the Item Alternative list when stock is unavailable."
+msgstr "缺貨時允許以「替代物料」清單中的品項替代本物料。"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Allow this item to be used in purchase transactions."
+msgstr "允許本物料用於採購交易。"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Allow this item to be used in sales transactions."
+msgstr "允許本物料用於銷售交易。"
+
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "Allow to edit stock UOM qty for Purchase documents"
 msgstr "允許編輯採購單據的庫存單位數量"
@@ -5844,6 +5896,10 @@ msgstr "物料組用於對物料進行分類"
 #: frappe/website/web_form/request_to_delete_data/request_to_delete_data.json
 msgid "An email to verify your request has been sent to your email address. Please verify your request to complete the process."
 msgstr "驗證請求的郵件已傳送至您的電子郵件地址。請驗證您的請求以完成流程。"
+
+#: erpnext/stock/doctype/stock_settings/stock_settings.json
+msgid "An email will be sent to notify the User with the role 'Purchase Manager' when an automatic Material Request is created."
+msgstr "自動建立請購單時，將寄送郵件通知具有「採購經理」角色的使用者。"
 
 #: erpnext/stock/doctype/repost_item_valuation/repost_item_valuation.py:581
 #, python-brace-format
@@ -9392,6 +9448,14 @@ msgstr "批次和序號"
 msgid "Batch not created for item {} since it does not have a batch series."
 msgstr "未為物料{}建立批次，因其無批次編號規則"
 
+#: erpnext/stock/doctype/item/item.json
+msgid "Batch number will be auto-created in format AAAA.00001 if not specified in transactions. Leave blank to always enter batch numbers manually."
+msgstr "交易中若未指定，批號將以 AAAA.00001 格式自動建立。留空則一律手動輸入批號。"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Batch number will be created based on expiry date. Expiry dates can be set in the Batch master."
+msgstr "批號將依有效期限建立。有效期限可於批號主檔設定。"
+
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:384
 #, python-brace-format
 msgid "Batch {0} and Warehouse"
@@ -10405,6 +10469,14 @@ msgstr "欄位"
 #: frappe/custom/doctype/customize_form/customize_form.json
 msgid "By script"
 msgstr "指令碼程式碼"
+
+#: erpnext/manufacturing/doctype/bom_secondary_item/bom_secondary_item.json
+#: erpnext/manufacturing/doctype/job_card_secondary_item/job_card_secondary_item.json
+#: erpnext/stock/doctype/stock_entry_detail/stock_entry_detail.json
+#: erpnext/subcontracting/doctype/subcontracting_inward_order_secondary_item/subcontracting_inward_order_secondary_item.json
+#: erpnext/subcontracting/doctype/subcontracting_receipt_item/subcontracting_receipt_item.json
+msgid "By-Product"
+msgstr "副產品"
 
 #: frappe/core/doctype/user/user.json
 msgid "Bypass Restricted IP Address Check If Two Factor Auth Enabled"
@@ -12614,6 +12686,14 @@ msgstr "期末 [期初 + 總計］ "
 msgid "Cmd+Enter to add comment"
 msgstr "Cmd+Enter新增評論"
 
+#: erpnext/manufacturing/doctype/bom_secondary_item/bom_secondary_item.json
+#: erpnext/manufacturing/doctype/job_card_secondary_item/job_card_secondary_item.json
+#: erpnext/stock/doctype/stock_entry_detail/stock_entry_detail.json
+#: erpnext/subcontracting/doctype/subcontracting_inward_order_secondary_item/subcontracting_inward_order_secondary_item.json
+#: erpnext/subcontracting/doctype/subcontracting_receipt_item/subcontracting_receipt_item.json
+msgid "Co-Product"
+msgstr "聯產品"
+
 #: frappe/core/doctype/docfield/docfield.json
 #: frappe/custom/doctype/custom_field/custom_field.json
 #: frappe/custom/doctype/customize_form_field/customize_form_field.json
@@ -13696,6 +13776,9 @@ msgstr "條件規則示例"
 msgid "Conditions"
 msgstr "條件"
 
+msgid "Conditions will be applied on all the selected items combined."
+msgstr "條件將套用於所選物料的合計值。"
+
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.json
 msgid "Conditions will be applied on all the selected items combined. "
 msgstr "條件將應用於所有選定物料的組合"
@@ -14731,6 +14814,14 @@ msgstr "單位成本"
 msgid "Cost and Freight"
 msgstr "成本加運費"
 
+#: erpnext/stock/doctype/item_default/item_default.json
+msgid "Cost center used for tracking purchase expenses for this item"
+msgstr "追蹤本物料採購費用所使用的成本中心"
+
+#: erpnext/stock/doctype/item_default/item_default.json
+msgid "Cost center used for tracking sales revenue for this item"
+msgstr "追蹤本物料銷售收入所使用的成本中心"
+
 #: erpnext/projects/report/project_wise_stock_tracking/project_wise_stock_tracking.py:41
 msgid "Cost of Delivered Items"
 msgstr "出貨物料成本"
@@ -15497,6 +15588,14 @@ msgstr "透過入口網站建立"
 #, python-brace-format
 msgid "Created {0} scorecards for {1} between:"
 msgstr "已為{1}建立{0}張計分卡，時間範圍："
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Creates a single grouped asset instead of individual assets when purchased in bulk."
+msgstr "大量採購時建立單一群組資產，而非個別資產。"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Creates an Item Price automatically when the item is saved"
+msgstr "儲存物料時自動建立物料價格"
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.js:140
 msgid "Creating Accounts..."
@@ -18030,6 +18129,10 @@ msgstr "選擇此模式後，預設科目將在POS發票中自動更新。"
 msgid "Default display currency"
 msgstr "預設顯示貨幣"
 
+#: erpnext/stock/doctype/item_default/item_default.json
+msgid "Default price list for buying or selling this item"
+msgstr "本物料採購或銷售的預設價目表"
+
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "Default settings for your stock-related transactions"
 msgstr "庫存相關業務預設設定"
@@ -18131,6 +18234,10 @@ msgstr "定義切換到工作流程狀態的操作，下一個狀態和被允許
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Defines how long exported reports sent via email are kept in the system. Older files will be automatically deleted."
 msgstr "定義透過郵件傳送的匯出報告在系統中保留的時長。較早的檔案將被自動刪除。"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Defines the date after which the item can no longer be used in transactions or manufacturing"
+msgstr "定義本物料在此日期之後不可再用於交易或生產"
 
 #: frappe/workflow/doctype/workflow/workflow.json
 msgid "Defines workflow states and rules for a document."
@@ -18432,6 +18539,9 @@ msgstr "分隔符"
 #: erpnext/selling/doctype/selling_settings/selling_settings.json
 msgid "Deliver secondary Items"
 msgstr "出貨次要物料"
+
+msgid "Delivered"
+msgstr "已出貨"
 
 #: erpnext/stock/report/item_wise_consumption/item_wise_consumption.py:64
 msgid "Delivered Amount"
@@ -19371,6 +19481,10 @@ msgstr "停用自動回覆"
 #, python-brace-format
 msgid "Disabled Warehouse {0} cannot be used for this transaction."
 msgstr "已停用倉庫{0}不可用於此交易"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Disabled items cannot be selected in any transaction."
+msgstr "已停用的物料無法在任何交易中選用。"
 
 #: erpnext/controllers/accounts_controller.py:936
 #, python-brace-format
@@ -20947,6 +21061,10 @@ msgstr "ERPNext設定"
 msgid "ERPNext User ID"
 msgstr "ERPNext使用者ID"
 
+#: erpnext/stock/doctype/item/item.json
+msgid "ERPNext will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
+msgstr "ERPNext 會為本物料的每筆交易建立庫存分類帳分錄。非庫存或服務類物料請勿勾選。"
+
 #: frappe/public/js/frappe/form/grid_row_form.js:72
 msgid "ESC"
 msgstr "退出"
@@ -22047,6 +22165,18 @@ msgstr "啟用開發者模式以建立標準網頁範本"
 msgid "Enable discount accounting for selling"
 msgstr "啟用銷售折扣會計處理"
 
+#: erpnext/stock/doctype/item/item.json
+msgid "Enable for drop shipping - supplier delivers directly to the customer without passing through your warehouse."
+msgstr "直運出貨請啟用 —— 由供應商直接送達客戶，不經過您的倉庫。"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Enable for raw material items used in BOM. Uncheck for additional services like 'washing' used in manufacturing."
+msgstr "物料清單中的原物料請啟用。生產過程中的附加服務（如「清洗」）請取消勾選。"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Enable if a vendor manufactures this item for you. You can choose to provide them raw materials using the default BOM."
+msgstr "若由外部廠商為您生產本物料，請啟用。您可選擇以預設物料清單提供原物料給對方。"
+
 #: frappe/desk/doctype/form_tour_step/form_tour_step.json
 msgid ""
 "Enable if on click\n"
@@ -22054,6 +22184,14 @@ msgid ""
 msgstr ""
 "如果點選\n"
 "則啟用開啟模式。"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Enable if this item is a company asset like machinery or furniture."
+msgstr "若本物料為公司資產（如機器設備或家具），請啟用。"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Enable if this item is provided by a customer and received via Stock Entry."
+msgstr "若本物料由客戶提供並透過庫存異動收料，請啟用。"
 
 #: frappe/website/doctype/website_settings/website_settings.json
 msgid "Enable in-app website tracking"
@@ -22079,6 +22217,10 @@ msgstr "勾選此選項按天折舊將基於折舊期間總天數"
 #, python-brace-format
 msgid "Enable to apply SLA on every {0}"
 msgstr "啟用後將在每個{0}應用SLA"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Enable to reserve a small sample from each batch for any analysis arising ahead"
+msgstr "啟用後，將自每一批號保留少量樣品，供後續分析之用"
 
 #: erpnext/selling/doctype/selling_settings/selling_settings.json
 msgid "Enable tracking sales commissions"
@@ -22397,6 +22539,10 @@ msgstr "請輸入靜態的URL引數(例如 sender=ERPNext, username=ERPNext, pas
 #: erpnext/accounts/doctype/bank_guarantee/bank_guarantee.py:51
 msgid "Enter the Bank Guarantee Number before submitting."
 msgstr "提交前輸入銀行保函編號"
+
+#: erpnext/stock/doctype/item_customer_detail/item_customer_detail.json
+msgid "Enter the Item Code that this customer uses at their end. This will be shown in Sales Orders for the customer's reference."
+msgstr "輸入本客戶端所使用的物料編號。此編號將顯示在銷售訂單上供客戶對照。"
 
 #: erpnext/manufacturing/doctype/routing/routing.js:98
 msgid ""
@@ -23180,6 +23326,10 @@ msgstr "費用科目已被修改"
 #, python-brace-format
 msgid "Expense account is mandatory for item {0}"
 msgstr "必須為物料{0}指定費用科目"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Expense for this item will be recognized over a period of months. Eg: prepaid insurance or annual software license"
+msgstr "本物料的費用將分月認列。例如：預付保險費或年度軟體授權。"
 
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:81
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:140
@@ -25245,6 +25395,10 @@ msgstr "物料<b>{0}</b>僅建立/關聯了<b>{1}</b>項資產至<b>{2}</b>，�
 #, python-brace-format
 msgid "For item {0}, rate must be a positive number. To Allow negative rates, enable {1} in {2}"
 msgstr "物料{0}的稅率必須為正數。允許負數需在{2}啟用{1}"
+
+#: erpnext/stock/doctype/stock_reposting_settings/stock_reposting_settings.json
+msgid "For legacy serial nos, do not fetch incoming rate from serial no and calculate it based on the inward transaction"
+msgstr "對於舊版序號，不由序號帶入進貨單價，改依進料交易計算"
 
 #: frappe/integrations/doctype/google_settings/google_settings.js:7
 #, python-brace-format
@@ -28223,6 +28377,10 @@ msgid "If checked, picked qty won't automatically be fulfilled on submit of pick
 msgstr "如勾選，揀貨單提交時不自動更新揀貨數量"
 
 #: erpnext/accounts/doctype/purchase_taxes_and_charges/purchase_taxes_and_charges.json
+msgid "If checked, the entire amount (e.g. Freight) is allocated to the valuation of stock & asset items only. If unchecked, the amount is distributed across all items and the portion belonging to non-stock items is not added to valuation."
+msgstr "勾選後，全部金額（例如運費）僅分攤至庫存與資產類物料的計價。未勾選則分攤至所有物料，其中屬於非庫存物料的部分不計入計價。"
+
+#: erpnext/accounts/doctype/purchase_taxes_and_charges/purchase_taxes_and_charges.json
 #: erpnext/accounts/doctype/sales_taxes_and_charges/sales_taxes_and_charges.json
 msgid "If checked, the tax amount will be considered as already included in the Paid Amount in Payment Entry"
 msgstr "如勾選，收付款憑證中付款金額就含稅"
@@ -28272,6 +28430,10 @@ msgstr "如果啟用，使用者從任何IP地址登入都需要雙重驗證，�
 msgid "If enabled, a print of this document will be attached to each email"
 msgstr "啟用後，每封郵件將附帶此單據的列印件"
 
+#: erpnext/stock/doctype/stock_reposting_settings/stock_reposting_settings.json
+msgid "If enabled, a weekly scheduler scans the Stock Ledger Variance for item-warehouses with incorrect valuation in the current financial year and auto-creates Item & Warehouse based reposts to fix them."
+msgstr "啟用後，每週排程會掃描本會計年度中計價錯誤的物料與倉庫組合，並自動建立以物料與倉庫為基礎的重新過帳作業來修正。"
+
 #: erpnext/selling/doctype/selling_settings/selling_settings.json
 msgid "If enabled, additional ledger entries will be made for discounts in a separate Discount Account"
 msgstr "如果勾選，生成的會計憑證中包含折扣科目"
@@ -28291,6 +28453,11 @@ msgstr "如果啟用，所有使用者都可以使用雙因素身份驗證從任
 #: frappe/core/doctype/doctype/doctype.json
 msgid "If enabled, changes to the document are tracked and shown in timeline"
 msgstr "如果啟用，對單據的變更會被追蹤記錄，顯示在表單下方的日誌記錄裡"
+
+msgid ""
+"If enabled, do not update serial / batch values in the stock transactions on creation of auto Serial \n"
+" / Batch Bundle."
+msgstr "啟用後，自動建立序號／批號組合時，不更新庫存交易中的序號／批號值。"
 
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid ""
@@ -28328,6 +28495,10 @@ msgstr "如勾選，則為POS交易中的找零自動生成日記帳憑證"
 msgid "If enabled, only System Managers can upload public files. Other users can't see the checkbox <i>Is Private</i> in the upload dialog."
 msgstr "如果啟用，只有系統管理員可以上傳公共檔案。其他使用者在上傳對話方塊中看不到 <i>私有？</i> 核取方塊。"
 
+#: erpnext/stock/doctype/item/item.json
+msgid "If enabled, sales from this item will be included in Sales Person and Sales Partner commission calculations"
+msgstr "啟用後，本物料的銷售將計入業務人員與銷售夥伴的佣金計算"
+
 #: erpnext/selling/doctype/selling_settings/selling_settings.json
 msgid "If enabled, system will allow user to deliver the entire quantity of the finished goods produced against the Subcontracting Inward Order. If disabled, system will allow delivery of only the ordered quantity."
 msgstr "若啟用，系統將允許使用者交付針對外包收貨訂單生產的全部產成品數量。若停用，系統僅允許交付訂購數量。"
@@ -28340,6 +28511,10 @@ msgstr "如勾選合併後的發票停用小數精度尾差"
 msgid "If enabled, the document is marked as seen, the first time a user opens it"
 msgstr "如果啟用，使用者第一次開啟單據，系統就會記錄單據被檢視過"
 
+#: erpnext/stock/doctype/stock_settings/stock_settings.json
+msgid "If enabled, the item rate won't adjust to the valuation rate during internal transfers, but accounting will still use the valuation rate. This will allow the user to specify a different rate for printing or taxation purposes."
+msgstr "啟用後，內部調撥時物料單價不會調整為計價單價，但會計仍使用計價單價。這讓使用者可為列印或稅務目的指定不同單價。"
+
 #: frappe/email/doctype/notification/notification.json
 msgid "If enabled, the notification will show up in the notifications dropdown on the top right corner of the navigation bar."
 msgstr "如勾選，通知將出現在導航區右上角的通知清單裡"
@@ -28347,6 +28522,18 @@ msgstr "如勾選，通知將出現在導航區右上角的通知清單裡"
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "If enabled, the password strength will be enforced based on the Minimum Password Score value. A value of 1 being very weak and 4 being very strong."
 msgstr "若啟用，系統將根據最小密碼評分值強制執行密碼強度（注：1分表示極弱，4分表示極強）。"
+
+#: erpnext/stock/doctype/stock_settings/stock_settings.json
+msgid "If enabled, the source and target warehouse in the Material Transfer Stock Entry must be different else an error will be thrown. If inventory dimensions are present, same source and target warehouse can be allowed but atleast any one of the inventory dimension fields must be different."
+msgstr "啟用後，物料調撥類庫存異動的來源倉庫與目標倉庫必須不同，否則會拋出錯誤。若存在庫存維度，可允許來源與目標倉庫相同，但至少須有一個庫存維度欄位不同。"
+
+#: erpnext/stock/doctype/stock_settings/stock_settings.json
+msgid "If enabled, the system will allow negative stock entries for the batch. But, this may lead to incorrect valuation rates, so it is recommended to avoid using this option. The system will permit negative stock only when it is caused by backdated entries and will validate and block negative stock in all other cases."
+msgstr "啟用後，批號可產生負庫存分錄。但這可能導致計價單價錯誤，建議避免使用。系統僅在補登日期分錄造成負庫存時允許，其餘情況一律驗證並阻擋。"
+
+#: erpnext/stock/doctype/batch/batch.json
+msgid "If enabled, the system will allow negative stock entries for this batch, overriding the 'Allow negative stock for Batch' setting in Stock Settings. This may lead to incorrect valuation rates, so it is recommended to avoid using this option."
+msgstr "啟用後，本批號可產生負庫存分錄，並覆寫庫存設定中的「允許批號負庫存」。這可能導致計價單價錯誤，建議避免使用。"
 
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "If enabled, the system will allow selecting UOMs in sales and purchase transactions only if the conversion rate is set in the item master."
@@ -28371,6 +28558,10 @@ msgstr "如果勾選，僅用於驗證使用者手動設定的折扣、上浮、
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "If enabled, user will be alerted before resetting posting date to current date in relevant transactions"
 msgstr "若啟用，在相關交易中將過帳日期重置為當前日期前，系統將向使用者發出提醒。"
+
+#: erpnext/stock/doctype/stock_settings/stock_settings.json
+msgid "If enabled, users must enter Serial No. / Batch data manually instead of using the selector dialog."
+msgstr "啟用後，使用者必須手動輸入序號／批號資料，而非使用選擇器對話框。"
 
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "If enabled, users who login from Restricted IP Address, won't be prompted for Two Factor Auth"
@@ -28457,6 +28648,10 @@ msgstr "如果科目被凍結，只允許有編輯凍結憑證角色的使用者
 #, python-brace-format
 msgid "If the item is transacting as a Zero Valuation Rate item in this entry, please enable 'Allow Zero Valuation Rate' in the {0} Item table."
 msgstr "如在交易中允許物料成本價為0，請在明細行中勾選允許成本價為0"
+
+#: erpnext/stock/doctype/material_request_item/material_request_item.json
+msgid "If the reorder check is set at the Group warehouse level, the available quantity becomes the sum of the projected quantities of all its child warehouses."
+msgstr "若再訂購檢查設定在群組倉庫層級，可用數量將是其所有子倉庫預計數量的總和。"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.js:1300
 msgid "If the selected BOM has Operations mentioned in it, the system will fetch all Operations from BOM, these values can be changed."
@@ -29409,6 +29604,10 @@ msgstr "收入科目"
 #: erpnext/accounts/doctype/pos_profile/pos_profile.json
 msgid "Income and Expense"
 msgstr "收入與費用"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Income from this item will be recognized over a period of months instead of all at once. Eg: annual subscription paid upfront."
+msgstr "本物料的收入將分月認列，而非一次認列。例如：預收的年度訂閱費。"
 
 #: frappe/email/doctype/email_account/email_account.json
 msgid "Incoming"
@@ -36363,6 +36562,11 @@ msgstr "最大值"
 msgid "Maximum attachment limit of {0} has been reached."
 msgstr "已達到{0}的最大附件限制"
 
+#: erpnext/stock/doctype/item/item.json
+#, python-format
+msgid "Maximum discount % allowed when selling this item. Eg: if set to 20%, a discount greater than 20% cannot be applied in sales transactions."
+msgstr "銷售本物料時允許的最高折扣百分比。例如設為 20%，則銷售交易中不得套用超過 20% 的折扣。"
+
 #: erpnext/controllers/selling_controller.py:279
 #, python-brace-format
 msgid "Maximum discount for Item {0} is {1}%"
@@ -36877,6 +37081,13 @@ msgstr "最低消費金額"
 #: erpnext/stock/doctype/quality_inspection_reading/quality_inspection_reading.json
 msgid "Minimum Value"
 msgstr "最小值"
+
+msgid "Minimum quantity should be as per Stock UOM"
+msgstr "最小數量應以庫存計量單位為準"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Minimum stock level to maintain as a buffer. Used to calculate recommended reorder level: Reorder Level = Safety Stock + (Average Daily Consumption × Lead Time)."
+msgstr "作為緩衝而需維持的最低庫存水位。用於計算建議再訂購點：再訂購點 ＝ 安全庫存 ＋（平均日耗用量 × 前置時間）。"
 
 #: frappe/core/doctype/package_release/package_release.json
 msgid "Minor"
@@ -40590,6 +40801,10 @@ msgstr ""
 "限0到1之間，如0.04，0.09\n"
 "舉例 尾差限額0.07，本幣或外幣餘額小於0.07時被視為餘額為0"
 
+#: erpnext/stock/doctype/repost_item_valuation/repost_item_valuation.json
+msgid "Only works for Purchase Receipt, Purchase Invoice and Stock Entry"
+msgstr "僅適用於採購入庫單、採購發票與庫存異動"
+
 #: erpnext/accounts/doctype/unreconcile_payment/unreconcile_payment.py:43
 #, python-brace-format
 msgid "Only {0} are supported"
@@ -42673,9 +42888,19 @@ msgstr "部分庫存預留"
 msgid "Partial Success"
 msgstr "部分成功"
 
+msgid "Partial stock can be reserved. For example, If you have a Sales Order of 100 units and the Available Stock is 90 units then a Stock Reservation Entry will be created for 90 units."
+msgstr "可預留部分庫存。例如：銷售訂單為 100 單位而可用庫存為 90 單位時，將建立 90 單位的庫存預留分錄。"
+
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "Partial stock can be reserved. For example, If you have a Sales Order of 100 units and the Available Stock is 90 units then a Stock Reservation Entry will be created for 90 units. "
 msgstr "可保留部分庫存。例如：若銷售訂單為100單位，可用庫存90單位，則將建立90單位的庫存保留記錄"
+
+#: erpnext/projects/doctype/timesheet/timesheet.json
+#: erpnext/projects/doctype/timesheet/timesheet_list.js:5
+#: erpnext/stock/doctype/delivery_note/delivery_note.json
+#: erpnext/stock/doctype/delivery_note/delivery_note_list.js:24
+msgid "Partially Billed"
+msgstr "部分已請款"
 
 #: erpnext/maintenance/doctype/maintenance_schedule_detail/maintenance_schedule_detail.json
 #: erpnext/maintenance/doctype/maintenance_visit/maintenance_visit.json
@@ -42730,6 +42955,11 @@ msgstr "部分已預留"
 #: frappe/email/doctype/email_queue/email_queue.json
 msgid "Partially Sent"
 msgstr "部分傳送"
+
+#: erpnext/manufacturing/doctype/job_card/job_card.json
+#: erpnext/stock/doctype/pick_list/pick_list.json
+msgid "Partially Transferred"
+msgstr "部分已轉移"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.json
 msgid "Partially Used"
@@ -43890,6 +44120,14 @@ msgstr "分攤百分比"
 #: erpnext/accounts/doctype/monthly_distribution/monthly_distribution.py:57
 msgid "Percentage Allocation should be equal to 100%"
 msgstr "百分比分配應該等於100 ％"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Percentage by which over-billing is allowed against a Sales/Purchase Order for this item. If not set, value from Accounts Settings will be used."
+msgstr "本物料在銷售／採購訂單上允許超額請款的百分比。未設定時採用會計設定的值。"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Percentage by which over-delivery or over-receipt is allowed against a Sales/Purchase Order for this item. If not set, value from Stock Settings will be used."
+msgstr "本物料在銷售／採購訂單上允許超交或超收的百分比。未設定時採用庫存設定的值。"
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
 msgid "Percentage you are allowed to order beyond the Blanket Order quantity."
@@ -48024,6 +48262,10 @@ msgstr "暫估費用科目"
 msgid "Provisional Profit / Loss (Credit)"
 msgstr "利潤/(虧損）（貸方）"
 
+#: erpnext/stock/doctype/item_default/item_default.json
+msgid "Provisional liability account used for service items before invoice is received"
+msgstr "服務類物料在發票尚未收到前使用的暫估負債科目"
+
 #: erpnext/setup/setup_wizard/data/uom_data.json
 msgid "Psi/1000 Feet"
 msgstr "磅力/平方英寸每千英尺"
@@ -48663,6 +48905,10 @@ msgstr "倉庫{1}中物料{0}的上架規則已存在"
 #: frappe/email/doctype/notification/notification.json
 msgid "Python"
 msgstr "Python"
+
+#: erpnext/stock/doctype/inventory_dimension/inventory_dimension.json
+msgid "Python expression evaluated on the server. Use doc.fieldname for the row and parent.fieldname for the parent document. When it evaluates to true the dimension becomes mandatory. Example: doc.t_warehouse and doc.qty > 0"
+msgstr "在伺服器端運算的 Python 運算式。以 doc.欄位名 取得本列、parent.欄位名 取得母單據。運算結果為 true 時該維度成為必填。範例：doc.t_warehouse and doc.qty > 0"
 
 #: frappe/www/qrcode.html:3
 msgid "QR Code"
@@ -55853,6 +56099,14 @@ msgstr "得分設定"
 msgid "Scoring Standings"
 msgstr "得分排名"
 
+#: erpnext/manufacturing/doctype/bom_secondary_item/bom_secondary_item.json
+#: erpnext/manufacturing/doctype/job_card_secondary_item/job_card_secondary_item.json
+#: erpnext/stock/doctype/stock_entry_detail/stock_entry_detail.json
+#: erpnext/subcontracting/doctype/subcontracting_inward_order_secondary_item/subcontracting_inward_order_secondary_item.json
+#: erpnext/subcontracting/doctype/subcontracting_receipt_item/subcontracting_receipt_item.json
+msgid "Scrap"
+msgstr "廢料"
+
 #: erpnext/assets/doctype/asset/asset.js:176
 msgid "Scrap Asset"
 msgstr "報廢資產"
@@ -57493,6 +57747,9 @@ msgstr "序號批次號"
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "Serial and Batch Nos will be auto-reserved based on <b>Pick Serial / Batch Based On</b>"
 msgstr "如勾選，會自動將已選擇的<b>序號/批號</b>設定為已預留庫存"
+
+msgid "Serial and Batch Nos will be auto-reserved based on Pick Serial / Batch Based On"
+msgstr "序號與批號將依「揀貨序號／批號依據」自動預留"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.json
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
@@ -59248,6 +59505,15 @@ msgstr "簡單Python表示式，示例：doc.status == 'Open' and doc.issue_type
 msgid "Simple Python Expression, Example: territory != 'All Territories'"
 msgstr "簡單Python表示式，示例：territory != 'All Territories'"
 
+msgid ""
+"Simple Python formula applied on Reading fields. Numeric eg. 1: reading_1 &gt; 0.2 and reading_1 &lt; 0.5\n"
+"Numeric eg. 2: mean &gt; 3.5 (mean of populated fields)\n"
+"Value based eg.:  reading_value in (\"A\", \"B\", \"C\")"
+msgstr ""
+"套用於檢測值欄位的簡易 Python 公式。數值範例 1：reading_1 &gt; 0.2 and reading_1 &lt; 0.5\n"
+"數值範例 2：mean &gt; 3.5（已填欄位的平均值）\n"
+"依值判斷範例：reading_value in (\"A\", \"B\", \"C\")"
+
 #: erpnext/stock/doctype/item_quality_inspection_parameter/item_quality_inspection_parameter.json
 #: erpnext/stock/doctype/quality_inspection_reading/quality_inspection_reading.json
 msgid ""
@@ -60530,6 +60796,10 @@ msgstr "物料憑證與會計憑證差異表"
 msgid "Stock Ledger Variance"
 msgstr "物料憑證差異報表"
 
+#: erpnext/stock/doctype/repost_item_valuation/repost_item_valuation.json
+msgid "Stock Ledgers won’t be reposted."
+msgstr "庫存分類帳不會重新過帳。"
+
 #: erpnext/stock/doctype/batch/batch.js:81 erpnext/stock/doctype/item/item.json
 msgid "Stock Levels"
 msgstr "庫存水平"
@@ -60909,6 +61179,10 @@ msgstr "庫存金額"
 msgid "Stock Value by Item Group"
 msgstr "各物料群組庫存金額"
 
+#: erpnext/stock/doctype/item_default/item_default.json
+msgid "Stock account where inventory value for this item will be tracked"
+msgstr "追蹤本物料庫存價值的庫存科目"
+
 #: erpnext/stock/report/stock_and_account_value_comparison/stock_and_account_value_comparison.json
 msgid "Stock and Account Value Comparison"
 msgstr "庫存與會計帳金額對帳"
@@ -60967,6 +61241,9 @@ msgstr "補錄單據過帳日期不得早於今天-鎖帳天數，如今天9月2
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "Stock will be reserved on submission of <b>Purchase Receipt</b> created against Material Request for Sales Order."
 msgstr "關聯銷售訂單的<b>採購入庫</b>提交時自動建立銷售訂單庫存預留單"
+
+msgid "Stock will be reserved on submission of Purchase Receipt created against Material Request for Sales Order."
+msgstr "針對銷售訂單之請購單所建立的採購入庫單，於提交時預留庫存。"
 
 #: erpnext/stock/utils.py:558
 msgid "Stock/Accounts can not be frozen as processing of backdated entries is going on. Please try again later."
@@ -62602,6 +62879,9 @@ msgstr "如果限額為0，系統會抓取所有記錄"
 msgid "System will not check over billing since amount for Item {0} in {1} is zero"
 msgstr "因為 {1} 中的物料 {0}  金額為0系統無法進行超額開票防錯檢查"
 
+msgid "System will notify to increase or decrease quantity or amount"
+msgstr "系統會通知增加或減少數量或金額"
+
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.json
 msgid "System will notify to increase or decrease quantity or amount "
 msgstr "系統將通知增減數量或金額"
@@ -64101,6 +64381,10 @@ msgstr ""
 "\"IAM &amp; Admin\" &gt; \"Settings\"\n"
 "</a>下的 Google Cloud Console 取得的專案編號"
 
+#: erpnext/stock/doctype/item/item.json
+msgid "The rate at which this item was last purchased via a Purchase Invoice. Auto-updated by the system."
+msgstr "本物料最近一次經由採購發票採購的單價，由系統自動更新。"
+
 #: frappe/desk/utils.py:110
 #, python-brace-format
 msgid "The report you requested has been generated.<br><br>Click here to download:<br><a href='{0}'>{0}</a><br><br>This link will expire in {1} hours."
@@ -64593,6 +64877,10 @@ msgstr "此操作將取消此帳戶與將ERPNext與您的銀行帳戶整合的�
 msgid "This asset category is marked as non-depreciable. Please disable depreciation calculation or choose a different category."
 msgstr "本資產類別標記為不可折舊。請停用折舊計算或選擇其他類別。"
 
+#: erpnext/stock/doctype/stock_settings/stock_settings.json
+msgid "This can be enabled at specific Item level as well"
+msgstr "亦可於個別物料層級啟用"
+
 #: frappe/public/js/frappe/form/toolbar.js:125
 #: frappe/public/js/frappe/model/model.js:726
 msgid "This cannot be undone"
@@ -64876,6 +65164,10 @@ msgstr "這個月"
 msgid "This option can be checked to edit the 'Posting Date' and 'Posting Time' fields."
 msgstr "勾選此選項可編輯'過帳日期'和'過帳時間'欄位"
 
+#: erpnext/stock/doctype/stock_settings/stock_settings.json
+msgid "This option is useful if you want to ensure a constant supply of raw materials/products and avoid shortage. A Material Request will be raised automatically when stock reached the re-order level defined in the Item form."
+msgstr "若要確保原物料／產品持續供應並避免短缺，可使用本選項。當庫存達到物料表單所定義的再訂購點時，將自動開立請購單。"
+
 #: frappe/public/js/frappe/views/reports/query_report.js:1094
 #, python-brace-format
 msgid "This report contains {0} rows and is too big to display in browser, you can {1} this report instead."
@@ -64971,6 +65263,10 @@ msgstr "本站點已設定開發者模式引數，單據修改會同步到程式
 msgid "This software is built on top of many open source packages."
 msgstr "本軟體基於眾多開源軟體包構建。"
 
+#: erpnext/stock/doctype/item_default/item_default.json
+msgid "This supplier will be auto-selected in new purchase transactions"
+msgstr "新增採購交易時將自動選用此供應商"
+
 #: erpnext/stock/doctype/delivery_note/delivery_note.js:502
 msgid "This table is used to set details about the 'Item', 'Qty', 'Basic Rate', etc."
 msgstr "用於設定'物料'、'數量'、'基本匯率'等詳細資訊"
@@ -64999,6 +65295,10 @@ msgstr "此值指定報告檢視中可渲染的最大行數。"
 #: erpnext/stock/doctype/item_attribute_value/item_attribute_value.json
 msgid "This will be appended to the Item Code of the variant. For example, if your abbreviation is \"SM\", and the item code is \"T-SHIRT\", the item code of the variant will be \"T-SHIRT-SM\""
 msgstr "將追加到多規格物料。例如，如果你的英文簡稱為“SM”，而該物料號是“T-SHIRT”，該多規格物料將是“T-SHIRT-SM”"
+
+#: erpnext/stock/doctype/stock_settings/stock_settings.json
+msgid "This will be applied if no naming series is configured in Item master"
+msgstr "當物料主檔未設定編號規則時套用"
 
 #: frappe/website/doctype/web_page/web_page.js:85
 msgid "This will be automatically generated when you publish the page, you can also enter a route yourself if you wish"
@@ -66730,6 +67030,10 @@ msgstr "跟蹤步驟"
 msgid "Track Views"
 msgstr "追蹤誰檢視過"
 
+#: erpnext/stock/doctype/item/item.json
+msgid "Track each unit with a unique serial number for warranty and return tracking. Cannot be changed after a stock transaction exists."
+msgstr "以唯一序號追蹤每一單位，供保固與退貨追蹤使用。已存在庫存交易後不可變更。"
+
 #: frappe/email/doctype/email_account/email_account.json
 msgid ""
 "Track if your email has been opened by the recipient.\n"
@@ -66747,6 +67051,10 @@ msgstr "跟蹤任何單據的里程碑"
 #: erpnext/accounts/doctype/cost_center/cost_center.json
 msgid "Track separate Income and Expense for product verticals or divisions."
 msgstr "為產品線或事業部單獨跟蹤收入和費用。"
+
+#: erpnext/stock/doctype/item/item.json
+msgid "Track this item in batches. Cannot be changed after a stock transaction exists."
+msgstr "以批號管理本物料。已存在庫存交易後不可變更。"
 
 #: erpnext/stock/doctype/shipment/shipment.json
 msgid "Tracking Status"
@@ -68586,6 +68894,10 @@ msgstr "啟用OAuth"
 #: erpnext/selling/doctype/sales_order_item/sales_order_item.json
 msgid "Used for Production Plan"
 msgstr "用於生產計畫"
+
+#: erpnext/stock/doctype/item_default/item_default.json
+msgid "Used to balance the books when recording expenses added to stock"
+msgstr "記錄計入庫存的費用時，用以平衡帳務"
 
 #: erpnext/stock/doctype/item_default/item_default.json
 msgid "Used to balance the books when recording extra purchase costs like freight or customs"

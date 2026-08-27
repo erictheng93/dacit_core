@@ -1932,3 +1932,234 @@ msgstr "任務名稱"
 
 msgid "Total Number of Booked Depreciations"
 msgstr "已入帳折舊期數"
+
+# ==========================================================
+# Stock 庫存模組深度掃描 — 下拉選項與欄位說明
+#
+# 刻意未翻譯：
+#   單據編號格式 (MAT-STE-.YYYY.- / SABB-.######## 等 16 條)
+#     —— 這是編號規則不是顯示文字，翻譯會破壞單據編號
+#   國際條碼標準 (EAN / EAN-13 / EAN-8 / UPC-A / GTIN-14 / ISBN-10 / ISBN-13)
+# ==========================================================
+
+# --- 下拉選項 ---
+msgid "Co-Product"
+msgstr "聯產品"
+
+msgid "By-Product"
+msgstr "副產品"
+
+msgid "Scrap"
+msgstr "廢料"
+
+msgid "Additional Finished Good"
+msgstr "額外成品"
+
+msgid "Partially Billed"
+msgstr "部分已請款"
+
+msgid "Partially Transferred"
+msgstr "部分已轉移"
+
+msgid "Delivered"
+msgstr "已出貨"
+
+# --- 欄位說明 ---
+msgid "If checked, the entire amount (e.g. Freight) is allocated to the valuation of stock & asset items only. If unchecked, the amount is distributed across all items and the portion belonging to non-stock items is not added to valuation."
+msgstr "勾選後，全部金額（例如運費）僅分攤至庫存與資產類物料的計價。未勾選則分攤至所有物料，其中屬於非庫存物料的部分不計入計價。"
+
+msgid "System will notify to increase or decrease quantity or amount"
+msgstr "系統會通知增加或減少數量或金額"
+
+msgid "Conditions will be applied on all the selected items combined."
+msgstr "條件將套用於所選物料的合計值。"
+
+msgid "A disabled Product Bundle cannot be selected in transactions."
+msgstr "已停用的組合商品無法在交易中選用。"
+
+msgid "If enabled, the system will allow negative stock entries for this batch, overriding the 'Allow negative stock for Batch' setting in Stock Settings. This may lead to incorrect valuation rates, so it is recommended to avoid using this option."
+msgstr "啟用後，本批號可產生負庫存分錄，並覆寫庫存設定中的「允許批號負庫存」。這可能導致計價單價錯誤，建議避免使用。"
+
+msgid "Serial and Batch Nos will be auto-reserved based on Pick Serial / Batch Based On"
+msgstr "序號與批號將依「揀貨序號／批號依據」自動預留"
+
+msgid "An email will be sent to notify the User with the role 'Purchase Manager' when an automatic Material Request is created."
+msgstr "自動建立請購單時，將寄送郵件通知具有「採購經理」角色的使用者。"
+
+msgid "Stock Ledgers won’t be reposted."
+msgstr "庫存分類帳不會重新過帳。"
+
+msgid "This can be enabled at specific Item level as well"
+msgstr "亦可於個別物料層級啟用"
+
+msgid "Stock will be reserved on submission of Purchase Receipt created against Material Request for Sales Order."
+msgstr "針對銷售訂單之請購單所建立的採購入庫單，於提交時預留庫存。"
+
+msgid "If enabled, the item rate won't adjust to the valuation rate during internal transfers, but accounting will still use the valuation rate. This will allow the user to specify a different rate for printing or taxation purposes."
+msgstr "啟用後，內部調撥時物料單價不會調整為計價單價，但會計仍使用計價單價。這讓使用者可為列印或稅務目的指定不同單價。"
+
+msgid "If enabled, the system will allow negative stock entries for the batch. But, this may lead to incorrect valuation rates, so it is recommended to avoid using this option. The system will permit negative stock only when it is caused by backdated entries and will validate and block negative stock in all other cases."
+msgstr "啟用後，批號可產生負庫存分錄。但這可能導致計價單價錯誤，建議避免使用。系統僅在補登日期分錄造成負庫存時允許，其餘情況一律驗證並阻擋。"
+
+msgid "Partial stock can be reserved. For example, If you have a Sales Order of 100 units and the Available Stock is 90 units then a Stock Reservation Entry will be created for 90 units."
+msgstr "可預留部分庫存。例如：銷售訂單為 100 單位而可用庫存為 90 單位時，將建立 90 單位的庫存預留分錄。"
+
+msgid "This will be applied if no naming series is configured in Item master"
+msgstr "當物料主檔未設定編號規則時套用"
+
+msgid "This option is useful if you want to ensure a constant supply of raw materials/products and avoid shortage. A Material Request will be raised automatically when stock reached the re-order level defined in the Item form."
+msgstr "若要確保原物料／產品持續供應並避免短缺，可使用本選項。當庫存達到物料表單所定義的再訂購點時，將自動開立請購單。"
+
+msgid "If enabled, users must enter Serial No. / Batch data manually instead of using the selector dialog."
+msgstr "啟用後，使用者必須手動輸入序號／批號資料，而非使用選擇器對話框。"
+
+msgid "If enabled, the source and target warehouse in the Material Transfer Stock Entry must be different else an error will be thrown. If inventory dimensions are present, same source and target warehouse can be allowed but atleast any one of the inventory dimension fields must be different."
+msgstr "啟用後，物料調撥類庫存異動的來源倉庫與目標倉庫必須不同，否則會拋出錯誤。若存在庫存維度，可允許來源與目標倉庫相同，但至少須有一個庫存維度欄位不同。"
+
+msgid "If enabled, do not update serial / batch values in the stock transactions on creation of auto Serial \n / Batch Bundle."
+msgstr "啟用後，自動建立序號／批號組合時，不更新庫存交易中的序號／批號值。"
+
+msgid "Only works for Purchase Receipt, Purchase Invoice and Stock Entry"
+msgstr "僅適用於採購入庫單、採購發票與庫存異動"
+
+msgid "Account where cost of goods sold will be posted when this item is sold"
+msgstr "本物料售出時銷貨成本的過帳科目"
+
+msgid "Cost center used for tracking purchase expenses for this item"
+msgstr "追蹤本物料採購費用所使用的成本中心"
+
+msgid "Account where the cost of this item will be debited on purchase"
+msgstr "本物料採購時成本借記的科目"
+
+msgid "This supplier will be auto-selected in new purchase transactions"
+msgstr "新增採購交易時將自動選用此供應商"
+
+msgid "Provisional liability account used for service items before invoice is received"
+msgstr "服務類物料在發票尚未收到前使用的暫估負債科目"
+
+msgid "Account where revenue from selling this item will be credited"
+msgstr "本物料銷售收入貸記的科目"
+
+msgid "Account to track value added to stock via Stock Entry, Stock Reconciliation or Landed Cost Voucher"
+msgstr "透過庫存異動、庫存調整或到岸成本憑單增加庫存價值時所使用的追蹤科目"
+
+msgid "Used to balance the books when recording expenses added to stock"
+msgstr "記錄計入庫存的費用時，用以平衡帳務"
+
+msgid "Default price list for buying or selling this item"
+msgstr "本物料採購或銷售的預設價目表"
+
+msgid "Cost center used for tracking sales revenue for this item"
+msgstr "追蹤本物料銷售收入所使用的成本中心"
+
+msgid "Stock account where inventory value for this item will be tracked"
+msgstr "追蹤本物料庫存價值的庫存科目"
+
+msgid "Simple Python formula applied on Reading fields. Numeric eg. 1: reading_1 &gt; 0.2 and reading_1 &lt; 0.5\nNumeric eg. 2: mean &gt; 3.5 (mean of populated fields)\nValue based eg.:  reading_value in (\"A\", \"B\", \"C\")"
+msgstr "套用於檢測值欄位的簡易 Python 公式。數值範例 1：reading_1 &gt; 0.2 and reading_1 &lt; 0.5\n數值範例 2：mean &gt; 3.5（已填欄位的平均值）\n依值判斷範例：reading_value in (\"A\", \"B\", \"C\")"
+
+msgid "If enabled, a weekly scheduler scans the Stock Ledger Variance for item-warehouses with incorrect valuation in the current financial year and auto-creates Item & Warehouse based reposts to fix them."
+msgstr "啟用後，每週排程會掃描本會計年度中計價錯誤的物料與倉庫組合，並自動建立以物料與倉庫為基礎的重新過帳作業來修正。"
+
+msgid "For legacy serial nos, do not fetch incoming rate from serial no and calculate it based on the inward transaction"
+msgstr "對於舊版序號，不由序號帶入進貨單價，改依進料交易計算"
+
+msgid "If the reorder check is set at the Group warehouse level, the available quantity becomes the sum of the projected quantities of all its child warehouses."
+msgstr "若再訂購檢查設定在群組倉庫層級，可用數量將是其所有子倉庫預計數量的總和。"
+
+msgid "Minimum quantity should be as per Stock UOM"
+msgstr "最小數量應以庫存計量單位為準"
+
+msgid "A quality inspection must be completed before generating a Delivery Note for this item."
+msgstr "本物料必須先完成品質檢驗，才能產生送貨單。"
+
+msgid "ERPNext will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items."
+msgstr "ERPNext 會為本物料的每筆交易建立庫存分類帳分錄。非庫存或服務類物料請勿勾選。"
+
+msgid "Allow substituting this item with an alternative from the Item Alternative list when stock is unavailable."
+msgstr "缺貨時允許以「替代物料」清單中的品項替代本物料。"
+
+msgid "Allow this item to be used in purchase transactions."
+msgstr "允許本物料用於採購交易。"
+
+msgid "Creates an Item Price automatically when the item is saved"
+msgstr "儲存物料時自動建立物料價格"
+
+msgid "Track this item in batches. Cannot be changed after a stock transaction exists."
+msgstr "以批號管理本物料。已存在庫存交易後不可變更。"
+
+msgid "Allow this item to be used in sales transactions."
+msgstr "允許本物料用於銷售交易。"
+
+msgid "Expense for this item will be recognized over a period of months. Eg: prepaid insurance or annual software license"
+msgstr "本物料的費用將分月認列。例如：預付保險費或年度軟體授權。"
+
+msgid "The rate at which this item was last purchased via a Purchase Invoice. Auto-updated by the system."
+msgstr "本物料最近一次經由採購發票採購的單價，由系統自動更新。"
+
+msgid "Percentage by which over-delivery or over-receipt is allowed against a Sales/Purchase Order for this item. If not set, value from Stock Settings will be used."
+msgstr "本物料在銷售／採購訂單上允許超交或超收的百分比。未設定時採用庫存設定的值。"
+
+msgid "Enable if this item is provided by a customer and received via Stock Entry."
+msgstr "若本物料由客戶提供並透過庫存異動收料，請啟用。"
+
+msgid "Creates a single grouped asset instead of individual assets when purchased in bulk."
+msgstr "大量採購時建立單一群組資產，而非個別資產。"
+
+msgid "Enable for raw material items used in BOM. Uncheck for additional services like 'washing' used in manufacturing."
+msgstr "物料清單中的原物料請啟用。生產過程中的附加服務（如「清洗」）請取消勾選。"
+
+msgid "Track each unit with a unique serial number for warranty and return tracking. Cannot be changed after a stock transaction exists."
+msgstr "以唯一序號追蹤每一單位，供保固與退貨追蹤使用。已存在庫存交易後不可變更。"
+
+msgid "Batch number will be auto-created in format AAAA.00001 if not specified in transactions. Leave blank to always enter batch numbers manually."
+msgstr "交易中若未指定，批號將以 AAAA.00001 格式自動建立。留空則一律手動輸入批號。"
+
+msgid "Minimum stock level to maintain as a buffer. Used to calculate recommended reorder level: Reorder Level = Safety Stock + (Average Daily Consumption × Lead Time)."
+msgstr "作為緩衝而需維持的最低庫存水位。用於計算建議再訂購點：再訂購點 ＝ 安全庫存 ＋（平均日耗用量 × 前置時間）。"
+
+msgid "If enabled, sales from this item will be included in Sales Person and Sales Partner commission calculations"
+msgstr "啟用後，本物料的銷售將計入業務人員與銷售夥伴的佣金計算"
+
+msgid "Income from this item will be recognized over a period of months instead of all at once. Eg: annual subscription paid upfront."
+msgstr "本物料的收入將分月認列，而非一次認列。例如：預收的年度訂閱費。"
+
+msgid "Percentage by which over-billing is allowed against a Sales/Purchase Order for this item. If not set, value from Accounts Settings will be used."
+msgstr "本物料在銷售／採購訂單上允許超額請款的百分比。未設定時採用會計設定的值。"
+
+msgid "Batch number will be created based on expiry date. Expiry dates can be set in the Batch master."
+msgstr "批號將依有效期限建立。有效期限可於批號主檔設定。"
+
+msgid "Allow stock to go below zero for this item, even if negative stock is disabled in Stock Settings."
+msgstr "即使庫存設定已停用負庫存，仍允許本物料庫存低於零。"
+
+msgid "Enable to reserve a small sample from each batch for any analysis arising ahead"
+msgstr "啟用後，將自每一批號保留少量樣品，供後續分析之用"
+
+msgid "Disabled items cannot be selected in any transaction."
+msgstr "已停用的物料無法在任何交易中選用。"
+
+msgid "Defines the date after which the item can no longer be used in transactions or manufacturing"
+msgstr "定義本物料在此日期之後不可再用於交易或生產"
+
+msgid "Enable if this item is a company asset like machinery or furniture."
+msgstr "若本物料為公司資產（如機器設備或家具），請啟用。"
+
+msgid "Maximum discount % allowed when selling this item. Eg: if set to 20%, a discount greater than 20% cannot be applied in sales transactions."
+msgstr "銷售本物料時允許的最高折扣百分比。例如設為 20%，則銷售交易中不得套用超過 20% 的折扣。"
+
+msgid "A quality inspection must be completed before generating a Purchase Receipt for this item."
+msgstr "本物料必須先完成品質檢驗，才能產生採購入庫單。"
+
+msgid "Enable for drop shipping - supplier delivers directly to the customer without passing through your warehouse."
+msgstr "直運出貨請啟用 —— 由供應商直接送達客戶，不經過您的倉庫。"
+
+msgid "Enable if a vendor manufactures this item for you. You can choose to provide them raw materials using the default BOM."
+msgstr "若由外部廠商為您生產本物料，請啟用。您可選擇以預設物料清單提供原物料給對方。"
+
+msgid "Python expression evaluated on the server. Use doc.fieldname for the row and parent.fieldname for the parent document. When it evaluates to true the dimension becomes mandatory. Example: doc.t_warehouse and doc.qty > 0"
+msgstr "在伺服器端運算的 Python 運算式。以 doc.欄位名 取得本列、parent.欄位名 取得母單據。運算結果為 true 時該維度成為必填。範例：doc.t_warehouse and doc.qty > 0"
+
+msgid "Enter the Item Code that this customer uses at their end. This will be shown in Sales Orders for the customer's reference."
+msgstr "輸入本客戶端所使用的物料編號。此編號將顯示在銷售訂單上供客戶對照。"
+
