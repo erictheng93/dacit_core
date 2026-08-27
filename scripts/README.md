@@ -62,6 +62,10 @@ Frappe/ERPNext 官方的 `zh_TW.po` 幾乎是空的（frappe 0.7%、erpnext 0.0%
 會涵蓋該模組所有 DocType（含子表）、Workspace 連結到的 DocType 與 Report、
 欄位標籤、Select 下拉選項、欄位說明文字。
 
+模組名稱與 Workspace 名稱不一定相同，且一個模組可能有多個 Workspace
+（例如 `Accounts` 模組對應 `Financial Reports` 與 `Invoicing` 兩個工作區，
+沒有名為 `Accounts` 的工作區）。腳本以 `module` 欄位查詢，不必自行對照。
+
 **下拉選項不可全部翻譯**：單據編號格式（`MAT-STE-.YYYY.-`）是編號規則不是顯示
 文字，翻譯會破壞單據編號；國際條碼標準（`EAN-13`、`GTIN-14`）亦須保持原樣。
 輸出依模組分組，把結果貼進 `manual_zh_TW.po` 翻譯後重新產生即可。

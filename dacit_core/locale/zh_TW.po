@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dacit_core VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-08-27 01:43+0000\n"
+"POT-Creation-Date: 2026-08-27 01:59+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: zh_TW\n"
@@ -2279,6 +2279,10 @@ msgstr "源科目貨幣"
 msgid "Account Currency (To)"
 msgstr "目標科目貨幣"
 
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Account Data"
+msgstr "科目資料"
+
 #: frappe/website/doctype/website_settings/website_settings.json
 msgid "Account Deletion Settings"
 msgstr "帳號刪除設定"
@@ -2760,6 +2764,10 @@ msgstr "會計期間"
 #, python-brace-format
 msgid "Accounting Period overlaps with {0}"
 msgstr "會計期間與{0}重疊"
+
+#: erpnext/setup/doctype/company/company.json
+msgid "Accounting entries are frozen up to this date. Only users with the specified role can create or modify entries before this date."
+msgstr "會計分錄凍結至此日期為止。僅指定角色的使用者可建立或修改此日期之前的分錄。"
 
 #: erpnext/accounts/doctype/applicable_on_account/applicable_on_account.json
 #: erpnext/accounts/doctype/bank_transaction_rule/bank_transaction_rule.json
@@ -5843,6 +5851,14 @@ msgstr "佣金基數"
 msgid "Amount In Figure"
 msgstr "量圖"
 
+#: erpnext/accounts/doctype/bank_statement_import_log/bank_statement_import_log.json
+msgid "Amount column has \"CR\"/\"DR\" values"
+msgstr "金額欄含 \"CR\"／\"DR\" 值"
+
+#: erpnext/accounts/doctype/bank_statement_import_log/bank_statement_import_log.json
+msgid "Amount column has positive/negative values"
+msgstr "金額欄以正負值表示"
+
 #: erpnext/accounts/doctype/payment_ledger_entry/payment_ledger_entry.json
 #: erpnext/accounts/report/payment_ledger/payment_ledger.py:212
 msgid "Amount in Account Currency"
@@ -6037,6 +6053,10 @@ msgstr "另一個交易正在進行中。請稍後再試。"
 #, python-brace-format
 msgid "Another {0} with name {1} exists, select another name"
 msgstr "具有相同名稱{1}的{0}已存在，請更名。"
+
+#: erpnext/accounts/doctype/bank_transaction_rule/bank_transaction_rule.json
+msgid "Any"
+msgstr "不限"
 
 #: erpnext/stock/report/fifo_queue_vs_qty_after_transaction_comparison/fifo_queue_vs_qty_after_transaction_comparison.py:37
 msgid "Any one of following filters required: warehouse, Item Code, Item Group"
@@ -6354,6 +6374,10 @@ msgstr "適用所有單據類型"
 #: frappe/core/doctype/user_type/user_type.json
 msgid "Apply User Permission On"
 msgstr "使用者權限限制欄位（連結單據類型）"
+
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "Apply discounts and margins on products"
+msgstr "對產品套用折扣與加成"
 
 #: frappe/website/doctype/web_form/web_form.json
 msgid "Apply document permissions"
@@ -9029,6 +9053,10 @@ msgstr "銀行對帳單匯入"
 msgid "Bank Statement Import Log"
 msgstr "銀行對帳單匯入紀錄"
 
+#: erpnext/accounts/doctype/bank_statement_import_log_column_map/bank_statement_import_log_column_map.json
+msgid "Bank Statement Import Log Column Map"
+msgstr "銀行對帳單匯入紀錄欄位對應"
+
 #: erpnext/accounts/report/bank_reconciliation_statement/bank_reconciliation_statement.py:44
 msgid "Bank Statement balance as per General Ledger"
 msgstr "總帳銀行餘額"
@@ -9052,6 +9080,14 @@ msgstr "銀行交易流水付款"
 #: erpnext/accounts/doctype/bank_transaction_rule/bank_transaction_rule.json
 msgid "Bank Transaction Rule"
 msgstr "銀行交易規則"
+
+#: erpnext/accounts/doctype/bank_transaction_rule_accounts/bank_transaction_rule_accounts.json
+msgid "Bank Transaction Rule Accounts"
+msgstr "銀行交易規則科目"
+
+#: erpnext/accounts/doctype/bank_transaction_rule_description_conditions/bank_transaction_rule_description_conditions.json
+msgid "Bank Transaction Rule Description Conditions"
+msgstr "銀行交易規則摘要條件"
 
 #: erpnext/public/js/bank_reconciliation_tool/dialog_manager.js:508
 #, python-brace-format
@@ -9840,6 +9876,10 @@ msgstr "雙週"
 msgid "Black"
 msgstr "黑"
 
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Blank Line"
+msgstr "空白列"
+
 #: frappe/public/js/frappe/data_import/data_exporter.js:41
 msgid "Blank Template"
 msgstr "空白範本"
@@ -9933,6 +9973,10 @@ msgstr "粗體字顯示"
 msgid "Bold Text"
 msgstr "粗體文字"
 
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Bold text for emphasis (totals, major headings)"
+msgstr "強調用粗體文字（合計、主要標題）"
+
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:287
 #, python-brace-format
 msgid "Book Advance Payments as Liability option is chosen. Paid From account changed from {0} to {1}."
@@ -9979,6 +10023,10 @@ msgstr "已預訂"
 #: erpnext/assets/doctype/asset/asset.json
 msgid "Booked Fixed Asset"
 msgstr "已入帳固定資產"
+
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "Books Purchase Expense and Expenses Added To Stock account pairs against stock value. On enabling this, the accounts become mandatory in Company or Item Defaults for Purchase Receipt, Purchase Invoice, Stock Entry, Stock Reconciliation and Landed Cost Voucher"
+msgstr "以庫存價值對應入帳「採購費用」與「計入庫存的費用」兩個科目。啟用後這些科目將成為必填。"
 
 #: erpnext/accounts/general_ledger.py:849
 #, python-brace-format
@@ -10646,9 +10694,17 @@ msgstr "計算預計到達時間"
 msgid "Calculate Product Bundle price based on child Item's rates"
 msgstr "依子項物料單價計算組合商品價格"
 
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Calculate but don't show on final report"
+msgstr "計算但不顯示於最終報表"
+
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "Calculate daily depreciation using total days in depreciation period"
 msgstr "按折舊期間總天數計算日折舊額"
+
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Calculated Amount"
+msgstr "計算金額"
 
 #: erpnext/accounts/report/bank_reconciliation_statement/bank_reconciliation_statement.py:57
 msgid "Calculated Bank Statement balance"
@@ -11942,6 +11998,10 @@ msgstr "任何設定更改將影響與此域關聯的所有電子郵件帳戶。
 msgid "Changing rounding method on site with data can result in unexpected behaviour."
 msgstr "站點已有業務資料的情況下變更圓整方式可能會產生非預期結果"
 
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "Changing the account in any transaction of the DocTypes listed below will trigger a repost. To prevent reposting, remove the relevant DocType from the list."
+msgstr "變更下列單據類型中任一交易的科目時，將觸發重新過帳。若不希望重新過帳，請移除對應的單據類型。"
+
 #: erpnext/stock/doctype/item/item.js:16
 msgid "Changing the valuation method to Moving Average will affect new transactions. If backdated entries are added, earlier FIFO-based entries will be reposted, which may change closing balances."
 msgstr "切換至移動平均計價法將影響新交易。若新增回溯憑證，系統將重新計算基於先進先出法的歷史記錄，可能導致期末餘額變更。"
@@ -12096,6 +12156,11 @@ msgstr "檢查它是否是水培單位"
 #: erpnext/manufacturing/doctype/work_order/work_order.json
 msgid "Check if material transfer entry is not required"
 msgstr "如不需從工單觸發工單發料，請勾選"
+
+#: erpnext/accounts/doctype/item_tax_template_detail/item_tax_template_detail.json
+#, python-format
+msgid "Check if this tax is not applicable to items (distinct from 0% rate)"
+msgstr "若此稅別不適用於物料請勾選（與稅率 0% 不同）"
 
 #: frappe/automation/doctype/auto_repeat/auto_repeat.py:485
 #, python-brace-format
@@ -12750,6 +12815,10 @@ msgstr "編碼列表"
 msgid "Code challenge method"
 msgstr "程式碼挑戰方法"
 
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Code to reference this line in formulas (e.g., REV100, EXP200, ASSET100)"
+msgstr "在公式中參照此列所用的代碼（例如 REV100、EXP200、ASSET100）"
+
 #: erpnext/setup/setup_wizard/data/marketing_source.txt:4
 msgid "Cold Calling"
 msgstr "陌生電話"
@@ -12824,6 +12893,10 @@ msgstr "積分規則等級"
 #: frappe/website/doctype/web_form_field/web_form_field.json
 msgid "Color"
 msgstr "顏色"
+
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Color to highlight values (e.g., red for exceptions)"
+msgstr "用於標示數值的顏色（例如以紅色標示異常）"
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:283
 msgid "Colour"
@@ -14298,6 +14371,11 @@ msgstr "聯絡人:"
 #: frappe/integrations/doctype/oauth_client/oauth_client.json
 msgid "Contacts"
 msgstr "聯絡人"
+
+#: banking/src/components/features/BankReconciliation/Rules/RuleForm.tsx:201
+#: erpnext/accounts/doctype/bank_transaction_rule_description_conditions/bank_transaction_rule_description_conditions.json
+msgid "Contains"
+msgstr "包含"
 
 #: frappe/utils/change_log.py:378
 #, python-brace-format
@@ -16272,6 +16350,10 @@ msgstr "保管"
 msgid "Custom"
 msgstr "自定義"
 
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Custom API"
+msgstr "自訂 API"
+
 #: frappe/integrations/doctype/social_login_key/social_login_key.json
 msgid "Custom Base URL"
 msgstr "自定義基準網址"
@@ -17635,6 +17717,10 @@ msgstr "借貸不平"
 #: erpnext/accounts/doctype/ledger_health/ledger_health.json
 msgid "Debit-Credit mismatch"
 msgstr "借貸不平"
+
+#: erpnext/accounts/doctype/bank_statement_import_log_column_map/bank_statement_import_log_column_map.json
+msgid "Debit/Credit"
+msgstr "借方／貸方"
 
 #: erpnext/accounts/report/financial_ratios/financial_ratios.py:172
 msgid "Debt Equity Ratio"
@@ -19097,6 +19183,10 @@ msgstr "內容說明"
 msgid "Description to inform the user about any action that is going to be performed"
 msgstr "用於向使用者說明即將執行的操作的描述"
 
+#: erpnext/accounts/doctype/financial_report_template/financial_report_template.json
+msgid "Descriptive name for your template (e.g., 'Standard P&L', 'Detailed Balance Sheet')"
+msgstr "範本的描述性名稱（例如「標準損益表」、「詳細資產負債表」）"
+
 #: frappe/contacts/doctype/contact/contact.json
 msgid "Designation"
 msgstr "職位"
@@ -19504,6 +19594,10 @@ msgstr "停用最近採購單價"
 #: frappe/website/doctype/website_settings/website_settings.json
 msgid "Disable signups"
 msgstr "停用自助註冊"
+
+#: erpnext/accounts/doctype/financial_report_template/financial_report_template.json
+msgid "Disable template to prevent use in reports"
+msgstr "停用範本以避免在報表中被使用"
 
 #: frappe/automation/doctype/assignment_rule/assignment_rule.json
 #: frappe/automation/doctype/auto_repeat/auto_repeat.json
@@ -19993,6 +20087,10 @@ msgstr "不要編輯範本中預設的標題"
 #: erpnext/stock/doctype/stock_reposting_settings/stock_reposting_settings.json
 msgid "Do not fetch incoming rate from Serial No"
 msgstr "不由序號帶入進貨單價"
+
+#: erpnext/accounts/doctype/bank_statement_import_log_column_map/bank_statement_import_log_column_map.json
+msgid "Do not import"
+msgstr "不匯入"
 
 #: erpnext/setup/doctype/global_defaults/global_defaults.json
 msgid "Do not show any symbol like $ etc next to currencies."
@@ -22187,6 +22285,10 @@ msgstr "啟用社交登入"
 msgid "Enable Subscription"
 msgstr "啟用訂閱"
 
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "Enable Subscription tracking in invoice"
+msgstr "在發票中啟用訂閱追蹤"
+
 #: frappe/desk/doctype/notification_settings/notification_settings.json
 msgid "Enable System Notification"
 msgstr "啟用系統通知"
@@ -22211,6 +22313,10 @@ msgstr "在報價單、銷售訂單、銷售發票、POS 發票、潛在客戶�
 #: erpnext/utilities/doctype/video_settings/video_settings.json
 msgid "Enable YouTube Tracking"
 msgstr "啟用YouTube追蹤"
+
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "Enable cost center, projects and other custom accounting dimensions"
+msgstr "啟用成本中心、專案及其他自訂會計維度"
 
 #: erpnext/selling/doctype/selling_settings/selling_settings.json
 msgid "Enable cut-off date on creating bulk Delivery Notes"
@@ -22271,6 +22377,10 @@ msgstr "啟用庫存預留"
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.json
 msgid "Enable this checkbox even if you want to set the zero priority"
 msgstr "勾選表示即使優先順序為0也啟用優先順序規則"
+
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "Enable this if you are experiencing issues with the new budget controller. Uses the older budget validation logic"
+msgstr "若新版預算控管邏輯發生問題請啟用此項，改用舊版預算驗證邏輯"
 
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "Enable this option to calculate daily depreciation by considering the total number of days in the entire depreciation period, (including leap years) while using daily pro-rata based depreciation"
@@ -22346,6 +22456,12 @@ msgstr "勾選後，生產任務單實際工時強制填寫開始與結束時間
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "Enabling this ensures each Purchase Invoice has a unique value in Supplier Invoice No. field within a particular fiscal year"
 msgstr "勾選後系統會針對同一財年採購發票供應商發票號進行唯一性檢查"
+
+msgid "Enabling this option prevents the creation of a new Sales Invoice when the customer has an overdue limit set and their outstanding overdue amount exceeds that limit."
+msgstr "啟用後，當客戶已設定逾期上限且其未結逾期金額超過該上限時，將禁止建立新的銷售發票。"
+
+msgid "Enabling this option will allow you to record -  1. Advances Received in a Liability Account instead of the Asset Account2. Advances Paid in an Asset Account instead of the  Liability Account"
+msgstr "啟用後可記錄 — 1. 收到的預收款計入負債科目而非資產科目；2. 支付的預付款計入資產科目而非負債科目"
 
 #: erpnext/setup/doctype/company/company.json
 msgid "Enabling this option will allow you to record - <br><br> 1. Advances Received in a <b>Liability Account</b> instead of the <b>Asset Account</b><br><br>2. Advances Paid in an <b>Asset Account</b> instead of the <b> Liability Account</b>"
@@ -22479,6 +22595,10 @@ msgstr "結束時間"
 #: frappe/integrations/doctype/connected_app/connected_app.json
 msgid "Endpoints"
 msgstr "端點"
+
+#: erpnext/accounts/doctype/bank_transaction_rule_description_conditions/bank_transaction_rule_description_conditions.json
+msgid "Ends With"
+msgstr "結尾為"
 
 #: frappe/desk/doctype/event/event.json
 msgid "Ends on"
@@ -24674,6 +24794,10 @@ msgstr "財務經理"
 msgid "Financial Ratios"
 msgstr "財務指標"
 
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Financial Report Row"
+msgstr "財務報表列"
+
 #: erpnext/accounts/doctype/financial_report_template/financial_report_template.json
 #: erpnext/workspace_sidebar/financial_reports.json
 msgid "Financial Report Template"
@@ -24699,6 +24823,9 @@ msgstr "財務報表"
 #: erpnext/public/js/setup_wizard.js:143
 msgid "Financial Year Begins On"
 msgstr "財年開始日"
+
+msgid "Financial reports will be generated using GL Entry doctypes (should be enabled if Period Closing Voucher is not posted for all years sequentially or missing)"
+msgstr "財務報表將以總帳分錄產生（若所選年度並非全部都已過帳期末結轉憑單，應啟用此項）"
 
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "Financial reports will be generated using GL Entry doctypes (should be enabled if Period Closing Voucher is not posted for all years sequentially or missing) "
@@ -27251,6 +27378,10 @@ msgstr "毛利率"
 msgid "Gross Profit Ratio"
 msgstr "毛利率"
 
+#: erpnext/accounts/doctype/tax_withholding_category/tax_withholding_category.json
+msgid "Gross Total"
+msgstr "總額"
+
 #: erpnext/stock/doctype/packing_slip/packing_slip.json
 msgid "Gross Weight"
 msgstr "毛重"
@@ -28027,6 +28158,10 @@ msgstr "在帳號註冊頁隱藏頁尾"
 msgid "Hide navbar"
 msgstr "隱藏導航欄"
 
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Hide this line if amount is zero"
+msgstr "金額為零時隱藏此列"
+
 #: erpnext/projects/doctype/project_user/project_user.json
 msgid "Hide timesheets"
 msgstr "隱藏工時表"
@@ -28210,6 +28345,14 @@ msgstr "公司／專案的銷售資料更新頻率"
 #: frappe/geo/doctype/currency/currency.json
 msgid "How should this currency be formatted? If not set, will use system defaults"
 msgstr "貨幣應該如何格式化？未設定將使用系統預設"
+
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "How this line gets its data"
+msgstr "此列取得資料的方式"
+
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "How to format and present values in the financial report (only if different from column fieldtype)"
+msgstr "財務報表中數值的格式與呈現方式（僅在與欄位型別不同時才需設定）"
 
 #: erpnext/projects/doctype/timesheet_detail/timesheet_detail.json
 msgid "Hrs"
@@ -28434,6 +28577,13 @@ msgstr "如果勾選，則新客戶將自動被分配該積分方案"
 msgid "If Checked workflow status will not override status in list view"
 msgstr "如勾選，工作流程狀態不會覆蓋列表檢視中的狀態欄位"
 
+msgid ""
+"If Enabled - Reconciliation happens on the Advance Payment posting date\n"
+"If Disabled - Reconciliation happens on oldest of 2 Dates: Invoice Date or the Advance Payment posting date"
+msgstr ""
+"啟用 — 以預付款的過帳日期進行沖銷。\n"
+"停用 — 以發票日期與預付款日期兩者中較早者進行沖銷。"
+
 #: erpnext/accounts/doctype/journal_entry_account/journal_entry_account.json
 msgid "If Income or Expense"
 msgstr "收入或費用"
@@ -28474,6 +28624,10 @@ msgstr "若勾選，執行工作流程操作前將需要確認。"
 #: frappe/workflow/doctype/workflow/workflow.json
 msgid "If checked, all other workflows become inactive."
 msgstr "如果勾選，本單據類型其他工作流程將變為失效狀態。"
+
+#: erpnext/accounts/doctype/bank_account/bank_account.json
+msgid "If checked, journal entries made using bank reconciliation will be of type \"Credit Card Entry\""
+msgstr "勾選後，經由銀行調節產生的日記帳分錄類型將為「信用卡分錄」"
 
 #: frappe/printing/doctype/print_format/print_format.json
 msgid "If checked, negative numeric values of Currency, Quantity or Count would be shown as positive"
@@ -28624,6 +28778,10 @@ msgstr "如勾選，則為POS交易中的找零自動生成日記帳憑證"
 msgid "If enabled, only System Managers can upload public files. Other users can't see the checkbox <i>Is Private</i> in the upload dialog."
 msgstr "如果啟用，只有系統管理員可以上傳公共檔案。其他使用者在上傳對話方塊中看不到 <i>私有？</i> 核取方塊。"
 
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "If enabled, rule matching algorithm will run every hour"
+msgstr "啟用後，規則比對演算法將每小時執行一次"
+
 #: erpnext/stock/doctype/item/item.json
 msgid "If enabled, sales from this item will be included in Sales Person and Sales Partner commission calculations"
 msgstr "啟用後，本物料的銷售將計入業務人員與銷售夥伴的佣金計算"
@@ -28695,6 +28853,10 @@ msgstr "啟用後，系統將採用移動平均計價法計算批次物料計價
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.json
 msgid "If enabled, then system will only validate the pricing rule and not apply automatically. User has to manually set the discount percentage / margin / free items to validate the pricing rule"
 msgstr "如果勾選，僅用於驗證使用者手動設定的折扣、上浮、贈品是否符合本定價規則"
+
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "If enabled, this row's values will be displayed on financial charts"
+msgstr "啟用後，此列的數值將顯示於財務圖表上"
 
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "If enabled, user will be alerted before resetting posting date to current date in relevant transactions"
@@ -29973,6 +30135,10 @@ msgstr "上層需求"
 #: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
 msgid "Indent Level"
 msgstr "縮排層級"
+
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Indentation level: 0 = Main heading, 1 = Sub-category, 2 = Individual accounts, etc."
+msgstr "縮排層級：0 ＝ 主標題，1 ＝ 次分類，2 ＝ 個別科目，依此類推"
 
 #: frappe/core/doctype/docfield/docfield.json
 #: frappe/core/doctype/recorder_query/recorder_query.json
@@ -32061,6 +32227,10 @@ msgstr "總金額為零時無法按金額分攤費用，請將'費用分攤基�
 #: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
 msgid "Italic Text"
 msgstr "斜體文字"
+
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Italic text for subtotals or notes"
+msgstr "小計或註記使用斜體文字"
 
 #: erpnext/accounts/doctype/pos_invoice_item/pos_invoice_item.json
 #: erpnext/accounts/doctype/purchase_invoice_item/purchase_invoice_item.json
@@ -34345,6 +34515,9 @@ msgstr "認識委外作業"
 msgid "Learn about <a href=\"https://docs.frappe.io/erpnext/user/manual/en/common_party_accounting\" rel=\"noopener noreferrer\">Common Party</a>"
 msgstr "瞭解 <a href=\"https://docs.frappe.io/erpnext/user/manual/en/common_party_accounting\" rel=\"noopener noreferrer\">合併記帳功能</a>"
 
+msgid "Learn about Common Party"
+msgstr "了解共同往來對象"
+
 #: frappe/core/doctype/security_settings/security_settings.js:14
 #: frappe/public/js/frappe/legacy_gravatar_cleanup.js:20
 #: frappe/website/web_template/section_with_features/section_with_features.html:26
@@ -36352,6 +36525,11 @@ msgstr "主資料"
 msgid "Match transfers within 'N' days"
 msgstr "比對 N 日內的轉帳"
 
+#: banking/src/components/features/ActionLog/ActionLogDialogBody.tsx:73
+#: erpnext/accounts/doctype/bank_transaction_payments/bank_transaction_payments.json
+msgid "Matched"
+msgstr "已比對"
+
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.json
 msgid "Matched Transaction Rule"
 msgstr "已比對的交易規則"
@@ -37829,6 +38007,10 @@ msgstr "多貨幣"
 #: erpnext/manufacturing/doctype/bom_creator/bom_creator.js:42
 msgid "Multi-level BOM Creator"
 msgstr "多級物料清單建立工具"
+
+#: erpnext/accounts/doctype/bank_transaction_rule/bank_transaction_rule.json
+msgid "Multiple Accounts"
+msgstr "多個科目"
 
 #: erpnext/selling/doctype/customer/customer.py:454
 #, python-brace-format
@@ -40394,6 +40576,10 @@ msgstr "可提前預約的天數"
 msgid "Number of days that the subscriber has to pay invoices generated by this subscription"
 msgstr "發票日與付款到期日之間的帳期天數"
 
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "Number of days to consider for matching transfers across bank accounts"
+msgstr "跨銀行帳戶轉帳比對所採計的天數"
+
 #: erpnext/accounts/doctype/subscription_plan/subscription_plan.json
 msgid "Number of intervals for the interval field e.g if Interval is 'Days' and Billing Interval Count is 3, invoices will be generated every 3 days"
 msgstr "按計費頻率計費次數，例如，如果頻率為&#39;天數&#39;並且計費計數為3，則會每3天生成一次發票"
@@ -40734,6 +40920,10 @@ msgstr "在或之後"
 #: frappe/public/js/frappe/ui/filters/filter.js:71
 msgid "On or Before"
 msgstr "在或之前"
+
+#: erpnext/accounts/doctype/bank_transaction/bank_transaction.json
+msgid "On save, the Excluded Fee will be converted to an Included Fee."
+msgstr "儲存時，排除的手續費將轉換為內含的手續費。"
 
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "On submission of the stock transaction, system will auto create the Serial and Batch Bundle based on the Serial No / Batch fields."
@@ -41260,6 +41450,10 @@ msgstr "起始金額"
 #: erpnext/accounts/report/customer_ledger_summary/customer_ledger_summary.py:187
 msgid "Opening Balance"
 msgstr "期初餘額"
+
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Opening Balance = Start of period, Closing Balance = End of period, Period Movement = Net change during period"
+msgstr "期初餘額 ＝ 期間開始，期末餘額 ＝ 期間結束，本期變動 ＝ 期間內的淨變動"
 
 #: erpnext/accounts/doctype/pos_opening_entry/pos_opening_entry.json
 #: erpnext/selling/page/point_of_sale/pos_controller.js:81
@@ -43145,6 +43339,10 @@ msgstr "部分已收貨"
 msgid "Partially Reconciled"
 msgstr "部分對帳"
 
+#: erpnext/accounts/doctype/repost_accounting_ledger/repost_accounting_ledger.json
+msgid "Partially Reposted"
+msgstr "部分已重新過帳"
+
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.json
 msgid "Partially Reserved"
 msgstr "部分已預留"
@@ -43282,6 +43480,10 @@ msgstr "往來單位科目"
 msgid "Party Account Currency"
 msgstr "往來單位科目貨幣"
 
+#: erpnext/accounts/doctype/bank_statement_import_log_column_map/bank_statement_import_log_column_map.json
+msgid "Party Account No."
+msgstr "往來對象帳號"
+
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.json
 msgid "Party Account No. (Bank Statement)"
 msgstr "往來單位銀行帳號(銀行對帳)"
@@ -43303,6 +43505,10 @@ msgstr "往來單位資訊"
 #: erpnext/crm/doctype/contract/contract.json
 msgid "Party Full Name"
 msgstr "交易方全稱"
+
+#: erpnext/accounts/doctype/bank_statement_import_log_column_map/bank_statement_import_log_column_map.json
+msgid "Party IBAN"
+msgstr "往來對象 IBAN"
 
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.json
 msgid "Party IBAN (Bank Statement)"
@@ -43339,6 +43545,10 @@ msgstr "交易方不匹配"
 #: erpnext/selling/report/address_and_contacts/address_and_contacts.js:22
 msgid "Party Name"
 msgstr "往來單位名稱"
+
+#: erpnext/accounts/doctype/bank_statement_import_log_column_map/bank_statement_import_log_column_map.json
+msgid "Party Name/Account Holder"
+msgstr "往來對象名稱／帳戶持有人"
 
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.json
 msgid "Party Name/Account Holder (Bank Statement)"
@@ -43527,6 +43737,10 @@ msgstr "密碼長度超過允許最大值"
 #: frappe/core/doctype/user/user.py:942
 msgid "Password size exceeded the maximum allowed size."
 msgstr "密碼長度超過允許最大值"
+
+#: erpnext/accounts/doctype/bank_account/bank_account.json
+msgid "Password used to open password-protected PDF statements for this account. Stored encrypted."
+msgstr "用於開啟此帳戶受密碼保護之 PDF 對帳單的密碼，以加密方式儲存。"
 
 #: frappe/www/update-password.html:115
 msgid "Passwords do not match"
@@ -43977,6 +44191,10 @@ msgstr "付款請求回應超時，請重試"
 msgid "Payment Requests cannot be created against: {0}"
 msgstr "無法針對以下類型建立付款請求：{0}"
 
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "Payment Requests made from Sales / Purchase Invoice will be put in Draft explicitly"
+msgstr "由銷售／採購發票產生的付款要求將明確置於草稿狀態"
+
 #: erpnext/accounts/doctype/overdue_payment/overdue_payment.json
 #: erpnext/accounts/doctype/payment_reference/payment_reference.json
 #: erpnext/accounts/doctype/payment_schedule/payment_schedule.json
@@ -44296,6 +44514,10 @@ msgstr "每年"
 msgid "Per-Company Accounts"
 msgstr "各公司科目設定"
 
+#: erpnext/accounts/doctype/bank_statement_import_log/bank_statement_import_log.json
+msgid "Per-table extraction data for PDF statements (rows, bbox, page image, column mapping). Edited via the banking app."
+msgstr "PDF 對帳單的逐表擷取資料（列、邊界框、頁面影像、欄位對應）。由 banking app 編輯。"
+
 #: frappe/core/doctype/docfield/docfield.json
 #: frappe/custom/doctype/custom_field/custom_field.json
 #: frappe/custom/doctype/customize_form_field/customize_form_field.json
@@ -44383,6 +44605,10 @@ msgstr "期末結束日期"
 #: erpnext/accounts/doctype/period_closing_voucher/period_closing_voucher.py:81
 msgid "Period End Date cannot be greater than Fiscal Year End Date"
 msgstr "期間結束日期不可超過財年結束日期"
+
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Period Movement (Debits - Credits)"
+msgstr "本期變動（借方 － 貸方）"
 
 #: erpnext/accounts/doctype/accounting_period/accounting_period.json
 msgid "Period Name"
@@ -47832,6 +48058,10 @@ msgstr "收付款核銷日誌分派"
 #: erpnext/accounts/doctype/process_period_closing_voucher/process_period_closing_voucher.json
 msgid "Process Period Closing Voucher"
 msgstr "期末結轉處理"
+
+#: erpnext/accounts/doctype/process_period_closing_voucher_detail/process_period_closing_voucher_detail.json
+msgid "Process Period Closing Voucher Detail"
+msgstr "期末結轉處理明細"
 
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts.json
 msgid "Process Statement Of Accounts"
@@ -51308,6 +51538,11 @@ msgstr "此致，"
 msgid "Regenerate Stock Closing Entry"
 msgstr "重新生成庫存結帳分錄"
 
+#: banking/src/components/features/BankReconciliation/Rules/RuleForm.tsx:204
+#: erpnext/accounts/doctype/bank_transaction_rule_description_conditions/bank_transaction_rule_description_conditions.json
+msgid "Regex"
+msgstr "正規表示式"
+
 #: erpnext/buying/workspace/buying/buying.json
 msgid "Regional"
 msgstr "區域性"
@@ -52134,6 +52369,10 @@ msgstr "在背景任務執行重過帳"
 #: erpnext/accounts/doctype/repost_payment_ledger/repost_payment_ledger.py:118
 msgid "Repost started in the background"
 msgstr "重過帳已在背景任務中執行"
+
+#: erpnext/accounts/doctype/repost_accounting_ledger_items/repost_accounting_ledger_items.json
+msgid "Reposted"
+msgstr "已重新過帳"
 
 #: erpnext/stock/doctype/repost_item_valuation/repost_item_valuation.json
 msgid "Reposting Data File"
@@ -53405,6 +53644,10 @@ msgstr "角色複製"
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "Role allowed to bypass credit limit"
 msgstr "可略過信用額度限制的角色"
+
+#: erpnext/accounts/doctype/accounting_period/accounting_period.json
+msgid "Role allowed to bypass period restrictions."
+msgstr "可略過期間限制的角色。"
 
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "Role allowed to create/edit back-dated transactions"
@@ -55075,6 +55318,9 @@ msgstr "在工作站中執行並行作業卡"
 #: frappe/core/doctype/system_settings/system_settings.json
 msgid "Run scheduled jobs only if checked"
 msgstr "只有勾選後，才會執行計畫任務"
+
+msgid "Running"
+msgstr "執行中"
 
 #: banking/src/components/features/Settings/Rules/RuleList.tsx:75
 msgid "Running..."
@@ -57640,6 +57886,10 @@ msgstr "已傳送或已接收"
 msgid "Sent/Received Email"
 msgstr "收/發電子郵件"
 
+#: erpnext/accounts/doctype/bank_statement_import_log/bank_statement_import_log.json
+msgid "Separate columns for withdrawal and deposit"
+msgstr "支出與存入分為不同欄位"
+
 #: frappe/core/doctype/navbar_item/navbar_item.json
 msgid "Separator"
 msgstr "分隔符"
@@ -59537,6 +59787,10 @@ msgstr "顯示列表"
 msgid "Show more details"
 msgstr "顯示更多詳情"
 
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Show negative values as positive (for expenses in P&L)"
+msgstr "將負值以正值顯示（適用於損益表中的費用）"
+
 #: erpnext/accounts/report/consolidated_trial_balance/consolidated_trial_balance.js:91
 #: erpnext/accounts/report/trial_balance/trial_balance.js:111
 msgid "Show net values in opening and closing columns"
@@ -59776,6 +60030,11 @@ msgstr "由於{0}為序號/批次號物料，您無法在重新計算物料估�
 #: erpnext/setup/doctype/employee/employee.json
 msgid "Single"
 msgstr "單身"
+
+#: banking/src/components/features/BankReconciliation/Rules/RuleForm.tsx:283
+#: erpnext/accounts/doctype/bank_transaction_rule/bank_transaction_rule.json
+msgid "Single Account"
+msgstr "單一科目"
 
 #: frappe/custom/doctype/customize_form/customize_form.py:130
 msgid "Single DocTypes cannot be customized."
@@ -60668,6 +60927,10 @@ msgstr "從左邊起始位置"
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json
 msgid "Starting position from top edge"
 msgstr "起價頂邊位置"
+
+#: erpnext/accounts/doctype/bank_transaction_rule_description_conditions/bank_transaction_rule_description_conditions.json
+msgid "Starts With"
+msgstr "開頭為"
 
 #: frappe/desk/doctype/event/event.json
 msgid "Starts on"
@@ -63097,6 +63360,13 @@ msgstr "預設允許系統管理員"
 msgid "System will automatically create the serial numbers / batch for the Finished Good on submission of work order"
 msgstr "在工單提交時系統自動生成序號/批號"
 
+msgid ""
+"System will do an implicit conversion using the pegged currency. \n"
+"Ex: Instead of AED -&gt; INR, system will do AED -&gt; USD -&gt; INR using the pegged exchange rate of AED against USD."
+msgstr ""
+"系統將透過釘住的幣別進行隱含換算。\n"
+"例如：不直接 AED → INR，而是 AED → USD → INR"
+
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid ""
 "System will do an implicit conversion using the pegged currency. <br>\n"
@@ -63120,6 +63390,13 @@ msgstr "系統會通知增加或減少數量或金額"
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.json
 msgid "System will notify to increase or decrease quantity or amount "
 msgstr "系統將通知增減數量或金額"
+
+msgid ""
+"System will use the latest saved Currency Exchange rate on or before the transaction date, however old it is. \n"
+"Uncheck to ignore rates older than Stale Days and fetch a fresh rate from the exchange rate provider instead."
+msgstr ""
+"系統將採用交易日當日或之前最近一次儲存的匯率，不論其時間多久遠。\n"
+"取消勾選則忽略舊匯率，改為即時擷取。"
 
 #: frappe/public/js/frappe/utils/number_systems.js:5
 msgctxt "Number system"
@@ -63718,6 +63995,10 @@ msgstr ""
 "稅務細節表已作為字串從專案主中取得並儲存在此欄位。\n"
 "用於稅收和費用"
 
+#: erpnext/accounts/doctype/tax_withholding_category/tax_withholding_category.json
+msgid "Tax withheld only for amount exceeding cumulative threshold"
+msgstr "僅就超過累計門檻的金額扣繳"
+
 #: erpnext/accounts/doctype/item_wise_tax_detail/item_wise_tax_detail.json
 #: erpnext/accounts/report/tax_withholding_details/tax_withholding_details.py:237
 #: erpnext/controllers/taxes_and_totals.py:1253
@@ -64145,6 +64426,10 @@ msgstr "文字內容"
 #: frappe/website/doctype/web_form_field/web_form_field.json
 msgid "Text Editor"
 msgstr "文字編輯器"
+
+#: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
+msgid "Text displayed on the financial statement (e.g., 'Total Revenue', 'Cash and Cash Equivalents')"
+msgstr "顯示於財務報表上的文字（例如「營業收入合計」、「現金及約當現金」）"
 
 #: frappe/templates/emails/password_reset.html:9
 msgid "Thank you"
@@ -64604,6 +64889,9 @@ msgstr "計畫{0}中的支付閘道器帳戶與此收付款申請中的支付閘
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
 msgid "The percentage by which you are allowed to order more on a Purchase Order than the quantity requested on the originating Material Request. For example, if the Material Request has 100 units and the allowance is 10%, you can order up to 110 units"
 msgstr "採購訂單可超出原請購單數量的百分比。例如：請購 100 件、容許值 10%，則最多可採購 110 件。"
+
+msgid "The percentage you are allowed to bill more against the amount ordered. For example, if the order value is $100 for an item and tolerance is set as 10%, then you are allowed to bill up to $110"
+msgstr "可超出訂購金額請款的百分比。例如訂單金額為 100 元、容許值為 10%，則最多可請款 110 元。"
 
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "The percentage you are allowed to bill more against the amount ordered. For example, if the order value is $100 for an item and tolerance is set as 10%, then you are allowed to bill up to $110 "
@@ -65821,6 +66109,10 @@ msgstr "超時"
 #: frappe/core/doctype/report/report.json
 msgid "Timeout (In Seconds)"
 msgstr "超時時間（秒）"
+
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "Timeout (in seconds) for each background job enqueued by Process Period Closing Voucher"
+msgstr "期末結轉處理所排入的每個背景作業的逾時秒數"
 
 #: erpnext/manufacturing/doctype/workstation/workstation_job_card.html:36
 #: erpnext/public/js/projects/timer.js:5
@@ -67441,6 +67733,18 @@ msgstr "生產工單 {0} 已停止，不允許操作"
 msgid "Transaction reference no {0} dated {1}"
 msgstr "交易參考編號 {0} 日期 {1}"
 
+#: erpnext/accounts/doctype/bank_statement_import_log/bank_statement_import_log.json
+msgid "Transaction type column has \"C\"/\"D\" values"
+msgstr "交易類型欄含 \"C\"／\"D\" 值"
+
+#: erpnext/accounts/doctype/bank_statement_import_log/bank_statement_import_log.json
+msgid "Transaction type column has \"CR\"/\"DR\" values"
+msgstr "交易類型欄含 \"CR\"／\"DR\" 值"
+
+#: erpnext/accounts/doctype/bank_statement_import_log/bank_statement_import_log.json
+msgid "Transaction type column has \"Deposit\"/\"Withdrawal\" values"
+msgstr "交易類型欄含 \"Deposit\"／\"Withdrawal\" 值"
+
 #: erpnext/accounts/doctype/bank_account/bank_account.json
 #: erpnext/accounts/doctype/bank_reconciliation_tool/bank_reconciliation_tool.py:1058
 #: erpnext/accounts/doctype/purchase_taxes_and_charges_template/purchase_taxes_and_charges_template_dashboard.py:12
@@ -67859,6 +68163,10 @@ msgstr "庫存變動類型(收/發)"
 #: erpnext/utilities/doctype/rename_tool/rename_tool.json
 msgid "Type of document to rename."
 msgstr "需重新命名的單據類型。"
+
+#: erpnext/accounts/doctype/financial_report_template/financial_report_template.json
+msgid "Type of financial statement this template generates"
+msgstr "此範本所產生的財務報表類型"
 
 #: frappe/templates/includes/search_template.html:51
 msgid "Type something in the search box to search"
@@ -69071,6 +69379,9 @@ msgstr "使用POST"
 msgid "Use Posting Datetime for Naming Documents"
 msgstr "以過帳日期時間編製單據編號"
 
+msgid "Use Python filters to get Accounts"
+msgstr "使用 Python 篩選條件取得科目"
+
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.json
 msgid "Use Report Chart"
 msgstr "使用報表圖表"
@@ -69197,6 +69508,10 @@ msgstr "用於在儲存商品時建立包含估值率的期初庫存條目。"
 #: erpnext/buying/doctype/supplier/supplier.json
 msgid "Used to pick the correct rate row inside the Tax Withholding Category for this supplier (e.g. Company vs Individual rates)"
 msgstr "用於在扣繳類別中挑選適用於此供應商的稅率列（例如公司與個人適用不同稅率）"
+
+#: erpnext/accounts/doctype/account/account.json
+msgid "Used with Financial Report Template"
+msgstr "搭配財務報表範本使用"
 
 #: frappe/automation/doctype/assignment_rule_user/assignment_rule_user.json
 #: frappe/automation/doctype/auto_repeat_user/auto_repeat_user.json
@@ -69594,6 +69909,14 @@ msgstr "此角色的使用者可新建超出容差的發票"
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "Users with this role are allowed to over deliver/receive against orders above the allowance percentage"
 msgstr "此角色的使用者可超訂單數量容差出入庫"
+
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "Users with this role can still submit invoices for customers who have crossed their Overdue Limit."
+msgstr "具有此角色的使用者，仍可為已超過逾期上限的客戶提交發票。"
+
+#: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
+msgid "Users with this role will be notified if the asset depreciation gets failed"
+msgstr "資產折舊失敗時將通知具有此角色的使用者"
 
 #: frappe/public/js/frappe/ui/theme_switcher.js:70
 msgid "Uses system's theme to switch between light and dark mode"
@@ -70557,6 +70880,10 @@ msgstr "憑證"
 msgid "Voucher #"
 msgstr "憑證號"
 
+#: erpnext/accounts/doctype/bank_transaction_payments/bank_transaction_payments.json
+msgid "Voucher Created"
+msgstr "已建立憑單"
+
 #: erpnext/accounts/doctype/gl_entry/gl_entry.json
 #: erpnext/accounts/doctype/payment_ledger_entry/payment_ledger_entry.json
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.json
@@ -71496,6 +71823,14 @@ msgstr "車輪數"
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json
 msgid "When a parent warehouse is chosen, the system conducts Project Qty checks against the associated child warehouses"
 msgstr "選擇父倉庫時，系統將對關聯子倉庫執行預計數量檢查。"
+
+#: erpnext/accounts/doctype/tax_withholding_category/tax_withholding_category.json
+msgid "When checked, only cumulative threshold will be applied"
+msgstr "勾選後僅套用累計門檻"
+
+#: erpnext/accounts/doctype/tax_withholding_category/tax_withholding_category.json
+msgid "When checked, only transaction threshold will be applied for transaction individually"
+msgstr "勾選後僅就個別交易套用單筆交易門檻"
 
 #: erpnext/stock/doctype/item/item.js:1303
 msgid "When creating an Item, entering a value for this field will automatically create an Item Price at the backend."

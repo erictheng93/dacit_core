@@ -13,11 +13,20 @@ def un(s):
 
 # 目標 DocType 集合：Stock 模組 + Stock Workspace 連結到的
 targets=set(d.name for d in frappe.get_all("DocType", filters={"module":MODULE}, limit_page_length=0))
-w=frappe.get_doc("Workspace", MODULE)
+# 一個模組可能對應多個 Workspace，且名稱不一定等於模組名
+# （例如 Accounts 模組的 Workspace 是 Financial Reports 與 Invoicing）。
+# 因此依 module 欄位查詢，而非以模組名當 Workspace 名。
+ws_names=[w.name for w in frappe.get_all("Workspace", filters={"module":MODULE},
+                                         fields=["name"], limit_page_length=0)]
+if not ws_names:
+    print(f"  (模組 {MODULE} 沒有對應的 Workspace，僅掃描其 DocType)")
+print(f"  Workspace: {', '.join(ws_names) if ws_names else '無'}")
 reports=set()
-for l in w.links:
-    if l.link_type=="DocType" and l.link_to: targets.add(l.link_to)
-    elif l.link_type=="Report" and l.link_to: reports.add(l.link_to)
+for wn in ws_names:
+    w=frappe.get_doc("Workspace", wn)
+    for l in w.links:
+        if l.link_type=="DocType" and l.link_to: targets.add(l.link_to)
+        elif l.link_type=="Report" and l.link_to: reports.add(l.link_to)
 # 含子表
 for dt in list(targets):
     for f in frappe.get_all("DocField", filters={"parent":dt,"fieldtype":["in",["Table","Table MultiSelect"]]},

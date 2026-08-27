@@ -2397,3 +2397,262 @@ msgstr "啟用後，訂購數量的計算公式為：\n物料清單需求量 －
 msgid "If enabled, formula for Required Qty: \nRequired Qty (BOM) - Projected Qty.  This helps avoid over-ordering."
 msgstr "啟用後，需求數量的計算公式為：\n物料清單需求量 － 預計數量。這有助於避免過量訂購。"
 
+
+# ==========================================================
+# Accounts 會計模組深度掃描
+# Workspace: Financial Reports, Invoicing（模組有兩個工作區，名稱皆非 'Accounts'）
+# 200 個 DocType / 23 個 Report
+#
+# 刻意未翻譯：
+#   服務商名稱 frankfurter.dev / frankfurter.dev - v2
+#   規格與演算法 A4 / DFS
+#   隱藏欄位 Lft / old_parent，國際標準 IBAN
+#   naming_series 單據編號格式 15 條
+# ==========================================================
+
+msgid "Bank Statement Import Log Column Map"
+msgstr "銀行對帳單匯入紀錄欄位對應"
+
+msgid "Bank Transaction Rule Accounts"
+msgstr "銀行交易規則科目"
+
+msgid "Bank Transaction Rule Description Conditions"
+msgstr "銀行交易規則摘要條件"
+
+msgid "Financial Report Row"
+msgstr "財務報表列"
+
+msgid "Process Period Closing Voucher Detail"
+msgstr "期末結轉處理明細"
+
+msgid "Running"
+msgstr "執行中"
+
+msgid "Gross Total"
+msgstr "總額"
+
+msgid "Account Data"
+msgstr "科目資料"
+
+msgid "Calculated Amount"
+msgstr "計算金額"
+
+msgid "Custom API"
+msgstr "自訂 API"
+
+msgid "Blank Line"
+msgstr "空白列"
+
+msgid "Period Movement (Debits - Credits)"
+msgstr "本期變動（借方 － 貸方）"
+
+msgid "Any"
+msgstr "不限"
+
+msgid "Single Account"
+msgstr "單一科目"
+
+msgid "Multiple Accounts"
+msgstr "多個科目"
+
+msgid "Contains"
+msgstr "包含"
+
+msgid "Starts With"
+msgstr "開頭為"
+
+msgid "Ends With"
+msgstr "結尾為"
+
+msgid "Regex"
+msgstr "正規表示式"
+
+msgid "Separate columns for withdrawal and deposit"
+msgstr "支出與存入分為不同欄位"
+
+msgid "Amount column has \"CR\"/\"DR\" values"
+msgstr "金額欄含 \"CR\"／\"DR\" 值"
+
+msgid "Amount column has positive/negative values"
+msgstr "金額欄以正負值表示"
+
+msgid "Transaction type column has \"CR\"/\"DR\" values"
+msgstr "交易類型欄含 \"CR\"／\"DR\" 值"
+
+msgid "Transaction type column has \"Deposit\"/\"Withdrawal\" values"
+msgstr "交易類型欄含 \"Deposit\"／\"Withdrawal\" 值"
+
+msgid "Transaction type column has \"C\"/\"D\" values"
+msgstr "交易類型欄含 \"C\"／\"D\" 值"
+
+msgid "Reposted"
+msgstr "已重新過帳"
+
+msgid "Partially Reposted"
+msgstr "部分已重新過帳"
+
+msgid "Do not import"
+msgstr "不匯入"
+
+msgid "Debit/Credit"
+msgstr "借方／貸方"
+
+msgid "Party Name/Account Holder"
+msgstr "往來對象名稱／帳戶持有人"
+
+msgid "Party Account No."
+msgstr "往來對象帳號"
+
+msgid "Party IBAN"
+msgstr "往來對象 IBAN"
+
+msgid "Matched"
+msgstr "已比對"
+
+msgid "Voucher Created"
+msgstr "已建立憑單"
+
+msgid "Tax withheld only for amount exceeding cumulative threshold"
+msgstr "僅就超過累計門檻的金額扣繳"
+
+msgid "When checked, only cumulative threshold will be applied"
+msgstr "勾選後僅套用累計門檻"
+
+msgid "When checked, only transaction threshold will be applied for transaction individually"
+msgstr "勾選後僅就個別交易套用單筆交易門檻"
+
+msgid "Check if this tax is not applicable to items (distinct from 0% rate)"
+msgstr "若此稅別不適用於物料請勾選（與稅率 0% 不同）"
+
+msgid "Financial reports will be generated using GL Entry doctypes (should be enabled if Period Closing Voucher is not posted for all years sequentially or missing)"
+msgstr "財務報表將以總帳分錄產生（若所選年度並非全部都已過帳期末結轉憑單，應啟用此項）"
+
+msgid "Enable cost center, projects and other custom accounting dimensions"
+msgstr "啟用成本中心、專案及其他自訂會計維度"
+
+msgid "Enable Subscription tracking in invoice"
+msgstr "在發票中啟用訂閱追蹤"
+
+msgid "System will use the latest saved Currency Exchange rate on or before the transaction date, however old it is. \nUncheck to ignore rates older than Stale Days and fetch a fresh rate from the exchange rate provider instead."
+msgstr "系統將採用交易日當日或之前最近一次儲存的匯率，不論其時間多久遠。\n取消勾選則忽略舊匯率，改為即時擷取。"
+
+msgid "Payment Requests made from Sales / Purchase Invoice will be put in Draft explicitly"
+msgstr "由銷售／採購發票產生的付款要求將明確置於草稿狀態"
+
+msgid "Books Purchase Expense and Expenses Added To Stock account pairs against stock value. On enabling this, the accounts become mandatory in Company or Item Defaults for Purchase Receipt, Purchase Invoice, Stock Entry, Stock Reconciliation and Landed Cost Voucher"
+msgstr "以庫存價值對應入帳「採購費用」與「計入庫存的費用」兩個科目。啟用後這些科目將成為必填。"
+
+msgid "Changing the account in any transaction of the DocTypes listed below will trigger a repost. To prevent reposting, remove the relevant DocType from the list."
+msgstr "變更下列單據類型中任一交易的科目時，將觸發重新過帳。若不希望重新過帳，請移除對應的單據類型。"
+
+msgid "Used with Financial Report Template"
+msgstr "搭配財務報表範本使用"
+
+msgid "Learn about Common Party"
+msgstr "了解共同往來對象"
+
+msgid "Users with this role will be notified if the asset depreciation gets failed"
+msgstr "資產折舊失敗時將通知具有此角色的使用者"
+
+msgid "Enabling this option prevents the creation of a new Sales Invoice when the customer has an overdue limit set and their outstanding overdue amount exceeds that limit."
+msgstr "啟用後，當客戶已設定逾期上限且其未結逾期金額超過該上限時，將禁止建立新的銷售發票。"
+
+msgid "Users with this role can still submit invoices for customers who have crossed their Overdue Limit."
+msgstr "具有此角色的使用者，仍可為已超過逾期上限的客戶提交發票。"
+
+msgid "If enabled, rule matching algorithm will run every hour"
+msgstr "啟用後，規則比對演算法將每小時執行一次"
+
+msgid "The percentage you are allowed to bill more against the amount ordered. For example, if the order value is $100 for an item and tolerance is set as 10%, then you are allowed to bill up to $110"
+msgstr "可超出訂購金額請款的百分比。例如訂單金額為 100 元、容許值為 10%，則最多可請款 110 元。"
+
+msgid "System will do an implicit conversion using the pegged currency. \nEx: Instead of AED -&gt; INR, system will do AED -&gt; USD -&gt; INR using the pegged exchange rate of AED against USD."
+msgstr "系統將透過釘住的幣別進行隱含換算。\n例如：不直接 AED → INR，而是 AED → USD → INR"
+
+msgid "Timeout (in seconds) for each background job enqueued by Process Period Closing Voucher"
+msgstr "期末結轉處理所排入的每個背景作業的逾時秒數"
+
+msgid "Apply discounts and margins on products"
+msgstr "對產品套用折扣與加成"
+
+msgid "Enable this if you are experiencing issues with the new budget controller. Uses the older budget validation logic"
+msgstr "若新版預算控管邏輯發生問題請啟用此項，改用舊版預算驗證邏輯"
+
+msgid "Number of days to consider for matching transfers across bank accounts"
+msgstr "跨銀行帳戶轉帳比對所採計的天數"
+
+msgid "Indentation level: 0 = Main heading, 1 = Sub-category, 2 = Individual accounts, etc."
+msgstr "縮排層級：0 ＝ 主標題，1 ＝ 次分類，2 ＝ 個別科目，依此類推"
+
+msgid "Italic text for subtotals or notes"
+msgstr "小計或註記使用斜體文字"
+
+msgid "How this line gets its data"
+msgstr "此列取得資料的方式"
+
+msgid "If enabled, this row's values will be displayed on financial charts"
+msgstr "啟用後，此列的數值將顯示於財務圖表上"
+
+msgid "Opening Balance = Start of period, Closing Balance = End of period, Period Movement = Net change during period"
+msgstr "期初餘額 ＝ 期間開始，期末餘額 ＝ 期間結束，本期變動 ＝ 期間內的淨變動"
+
+msgid "Bold text for emphasis (totals, major headings)"
+msgstr "強調用粗體文字（合計、主要標題）"
+
+msgid "Color to highlight values (e.g., red for exceptions)"
+msgstr "用於標示數值的顏色（例如以紅色標示異常）"
+
+msgid "Code to reference this line in formulas (e.g., REV100, EXP200, ASSET100)"
+msgstr "在公式中參照此列所用的代碼（例如 REV100、EXP200、ASSET100）"
+
+msgid "Hide this line if amount is zero"
+msgstr "金額為零時隱藏此列"
+
+msgid "Use Python filters to get Accounts"
+msgstr "使用 Python 篩選條件取得科目"
+
+msgid "Text displayed on the financial statement (e.g., 'Total Revenue', 'Cash and Cash Equivalents')"
+msgstr "顯示於財務報表上的文字（例如「營業收入合計」、「現金及約當現金」）"
+
+msgid "Show negative values as positive (for expenses in P&L)"
+msgstr "將負值以正值顯示（適用於損益表中的費用）"
+
+msgid "How to format and present values in the financial report (only if different from column fieldtype)"
+msgstr "財務報表中數值的格式與呈現方式（僅在與欄位型別不同時才需設定）"
+
+msgid "Calculate but don't show on final report"
+msgstr "計算但不顯示於最終報表"
+
+msgid "On save, the Excluded Fee will be converted to an Included Fee."
+msgstr "儲存時，排除的手續費將轉換為內含的手續費。"
+
+msgid "Role allowed to bypass period restrictions."
+msgstr "可略過期間限制的角色。"
+
+msgid "Per-table extraction data for PDF statements (rows, bbox, page image, column mapping). Edited via the banking app."
+msgstr "PDF 對帳單的逐表擷取資料（列、邊界框、頁面影像、欄位對應）。由 banking app 編輯。"
+
+msgid "Password used to open password-protected PDF statements for this account. Stored encrypted."
+msgstr "用於開啟此帳戶受密碼保護之 PDF 對帳單的密碼，以加密方式儲存。"
+
+msgid "If checked, journal entries made using bank reconciliation will be of type \"Credit Card Entry\""
+msgstr "勾選後，經由銀行調節產生的日記帳分錄類型將為「信用卡分錄」"
+
+msgid "Type of financial statement this template generates"
+msgstr "此範本所產生的財務報表類型"
+
+msgid "Descriptive name for your template (e.g., 'Standard P&L', 'Detailed Balance Sheet')"
+msgstr "範本的描述性名稱（例如「標準損益表」、「詳細資產負債表」）"
+
+msgid "Disable template to prevent use in reports"
+msgstr "停用範本以避免在報表中被使用"
+
+msgid "Enabling this option will allow you to record -  1. Advances Received in a Liability Account instead of the Asset Account2. Advances Paid in an Asset Account instead of the  Liability Account"
+msgstr "啟用後可記錄 — 1. 收到的預收款計入負債科目而非資產科目；2. 支付的預付款計入資產科目而非負債科目"
+
+msgid "Accounting entries are frozen up to this date. Only users with the specified role can create or modify entries before this date."
+msgstr "會計分錄凍結至此日期為止。僅指定角色的使用者可建立或修改此日期之前的分錄。"
+
+msgid "If Enabled - Reconciliation happens on the Advance Payment posting date\nIf Disabled - Reconciliation happens on oldest of 2 Dates: Invoice Date or the Advance Payment posting date"
+msgstr "啟用 — 以預付款的過帳日期進行沖銷。\n停用 — 以發票日期與預付款日期兩者中較早者進行沖銷。"
+
